@@ -48,7 +48,7 @@ for (const viewport of viewports) {
     await page.setViewportSize(viewport.size);
     await page.goto("/#search");
 
-    await expect(page.getByRole("heading", { name: /Vegan, vegetarian, Lacto-vegetarian, or non-veg\?/ })).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Jaano Awareness/, level: 1 })).toBeVisible();
     await expect(page.locator("#home")).toBeVisible();
     await expect(page.locator("#tiles .tile").first()).toBeVisible();
     await capture(page, `search-home-${viewport.name}.png`);
