@@ -1,0 +1,205 @@
+# Ingredients that can hide an animal source
+# name | aliases | type | verdict | sources | what to know | source keys
+Natural flavouring|natural flavour, natural flavor, natural flavors, flavouring|Flavouring|C|plant, microbial or animal material|US law (21 CFR 101.22) lets 'natural flavor' come from meat, seafood, poultry, eggs or dairy; EU law allows vegetable, animal or microbial source material. Only 'natural vegetable flavouring' or a vegan claim rules out animals.|FDA101,EU1334,VRG
+Flavouring (unspecified)|flavourings, flavoring, artificial flavour|Flavouring|C|synthetic, plant or animal carriers|The flavouring substance may be synthetic, but carriers and preparations can include dairy, egg or gelatin.|EU1334,VRG
+Smoke flavouring|liquid smoke, smoke flavour|Flavouring|V|wood smoke condensate|Made from burnt or distilled wood.|EU1334
+Natural beef flavouring|beef flavour, natural beef flavour|Flavouring|C|beef extract or vegetable proteins|Some 'beef flavour' is beef extract; some is made from hydrolysed wheat and dairy (US fries were once flavoured with beef).|FDA101,VRG
+Chicken flavouring|chicken flavour, chicken-flavoured|Flavouring|C|chicken fat/extract or plant-based reaction flavours|Many noodle seasonings are vegetarian reaction flavours, but some contain chicken extract or fat. Check the list.|FDA101,VRG
+Cheese flavouring|natural cheese flavour, cheddar flavour|Flavouring|C|cheese (possibly animal rennet), whey, or synthetic|Usually contains cheese or enzyme-modified cheese.|VRG
+Butter flavouring|natural butter flavour, diacetyl|Flavouring|C|dairy or synthetic|Natural butter flavour is usually from butter or starter distillate; artificial butter flavour is synthetic.|VRG
+Castoreum|beaver castor|Flavouring|N|beaver castor sacs|Rare today; only 'natural flavouring' on the label.|VRG
+Gelatine (food)|gelatin, beef gelatine, pork gelatine, fish gelatine, E441|Gelling agent|N|skin, bones and connective tissue of cattle, pigs or fish|In sweets, marshmallows, jelly, mousse, yoghurt, cheesecake, aspic and capsules.|VRG,SPS
+Isinglass|fish bladder, finings|Fining agent|N|dried fish swim bladders|Used to clear cask ale and some wines; residues are not labelled.|VRG
+Wine finings (casein, albumen, gelatin)|egg white fining, casein fining, gelatin fining|Fining agent|C|egg, milk, gelatin, isinglass or bentonite/pea protein|EU wine labels must declare egg and milk allergens from fining (Reg. 1169/2011 rules); gelatin and isinglass need no declaration.|EU1169,VRG
+Beer (cask ale finings)|real ale, cask ale|Drink|C|isinglass finings in traditional cask ale|Most keg and bottled beer is unfined or uses non-animal finings; cask ale is often fined with isinglass.|VRG
+Bone char (sugar refining)|bone charcoal, natural carbon, char|Processing aid|C|cattle bones|Some US cane sugar refineries decolourise sugar through bone char; beet sugar and EU/Indian cane sugar are not refined this way.|VRG
+Refined cane sugar|white sugar, cane sugar, granulated sugar|Sweetener|C|cane sugar possibly filtered through bone char|Depends on the refinery; organic and beet sugar avoid bone char.|VRG
+Brown sugar|soft brown sugar, light brown sugar|Sweetener|C|refined sugar plus molasses|If made from bone-char refined white sugar, same issue.|VRG
+Icing sugar|powdered sugar, confectioner's sugar|Sweetener|C|refined sugar|Same refining question.|VRG
+Carmine / cochineal (food)|cochineal, carmine, crimson lake, natural red 4, E120|Colour|N|cochineal insects|In red sweets, yoghurts, drinks, sausages, lipstick.|VRG
+Shellac (food glaze)|confectioner's glaze, resinous glaze, E904|Glazing agent|N|lac insect resin|On coated sweets, chocolate panned goods, apples and citrus.|VRG
+Beeswax (food)|E901|Glazing agent|G|honeybees|On fruit, cheese coatings, sweets.|VRG
+Lanolin (food / gum base)|wool grease, E913|Gum base / emollient|G|sheep's wool|In some chewing gum bases and vitamin D3.|VRG
+L-cysteine (food)|cysteine, E920|Flour treatment|C|feathers or hair, or fermentation|In some commercial bread, bagels and pizza dough.|VRG
+Mono- and diglycerides (food)|E471, glyceryl monostearate|Emulsifier|C|vegetable or animal fat|In bread, ice cream, margarine, peanut butter.|VRG,SPS
+Glycerine (food)|glycerol, E422|Humectant|C|vegetable or animal fat|In icing, sweets, dried fruit, toothpaste.|VRG
+Stearic acid (food)|stearin, E570|Anticaking|C|vegetable or animal fat|In chewing gum, sweets.|VRG,SPS
+Magnesium stearate (supplements)|vegetable magnesium stearate|Lubricant|C|plant or tallow|Common in supplements.|SPS,VSOC
+Lecithin (unspecified)|lecithin, E322|Emulsifier|C|soy, sunflower or egg yolk|Plain 'lecithin' may be egg-derived.|VRG
+Lard|pork fat, rendered pork fat|Fat|N|pig fat|In pastry, refried beans, tortillas, some biscuits.|VRG
+Tallow|beef dripping, beef fat, mutton fat|Fat|N|cattle or sheep fat|In chips/fries frying, pastry, suet puddings, soaps.|VRG
+Suet|beef suet, shredding suet|Fat|N|fat around cattle kidneys|In dumplings, Christmas pudding, mincemeat; vegetable suet exists.|VRG
+Schmaltz|chicken fat, goose fat, duck fat|Fat|N|poultry fat|In Jewish and Central European cooking, roast potatoes.|VRG
+Dripping|beef dripping, pork dripping|Fat|N|meat fat|Traditional frying fat.|VRG
+Animal fat (unspecified)|animal fat, edible fat (animal)|Fat|N|slaughtered animals|Any listed 'animal fat'.|VRG
+Ghee|clarified butter, desi ghee|Fat|L|cow or buffalo milk|Lacto-vegetarian; vanaspati is the vegetable alternative.|VRG
+Butter|butterfat, milk fat, anhydrous milk fat|Fat|L|milk|In pastry, biscuits, sauces.|VRG
+Whey|whey powder, demineralised whey, sweet whey|Dairy|C|cheese by-product (animal, microbial or FPC rennet)|Lacto-vegetarian by origin, but sweet whey from animal-rennet cheese is a slaughter by-product; acid whey (yogurt, paneer) is rennet-free.|VRG
+Whey protein|whey protein concentrate, whey protein isolate, WPC, WPI|Dairy|C|cheese whey|Same rennet question as whey; native milk-filtered whey avoids it.|VRG
+Casein|caseinate, sodium caseinate, calcium caseinate, milk protein|Dairy|L|milk|Found in 'non-dairy' creamers and some vegan-looking cheeses and soy cheeses.|VRG
+Lactose (food)|milk sugar|Dairy|L|milk whey|In crisps flavourings, bread, sausages, sweets.|VRG
+Milk solids|milk powder, skimmed milk powder, whole milk powder|Dairy|L|milk|In chocolate, bakery, sauces.|VRG
+Buttermilk powder|buttermilk solids|Dairy|L|milk|In pancake mixes, crisps.|VRG
+Cheese powder|cheese powder, dried cheese|Dairy|C|cheese (rennet type unknown)|In crisps, crackers, pasta sauces.|VRG
+Rennet (unspecified)|rennet, enzymes (in cheese)|Coagulant|C|calf stomach, microbial or FPC|Only 'microbial', 'vegetable' or 'non-animal' rennet confirms it is not from calves.|VRG
+Animal rennet|calf rennet, lamb rennet, kid rennet|Coagulant|N|stomach of young calves, lambs or kids|Required for Parmigiano Reggiano, Grana Padano and Pecorino Romano.|VRG
+Pepsin (food)|pepsin|Enzyme|N|pig stomach|Used with rennet in some cheese.|VRG
+Lipase (cheese)|lipase, animal lipase, pregastric esterase|Enzyme|C|calf, kid or lamb glands, or microbial|Animal lipase gives Italian cheeses their 'piccante' flavour; microbial lipase exists.|VRG
+Egg white|albumen, egg albumin, ovalbumin|Egg|E|hen's eggs|In meringue, marshmallow (some), glazes, wine fining, Quorn.|VRG,EU1169
+Egg yolk|yolk, egg lecithin|Egg|E|hen's eggs|In mayonnaise, custard, fresh pasta, ice cream.|VRG,EU1169
+Dried egg|egg powder, whole egg powder|Egg|E|hen's eggs|In cake mixes, noodles, batters.|VRG,EU1169
+Egg wash|egg glaze|Egg|E|hen's eggs|Brushed on bread, pastries, naan and pies; often not in the ingredient list in bakeries.|VRG
+Lysozyme (food)|E1105|Preservative|E|egg white|In some hard cheeses (Grana Padano) and wine.|VRG
+Fresh egg pasta|pasta all'uovo, egg noodles, egg fettuccine|Food|E|egg|Most fresh pasta and many noodles contain egg; dried durum pasta usually does not.|VRG
+Mayonnaise|mayo, aioli, tartare sauce|Sauce|E|egg yolk|Vegan mayo uses aquafaba or soy.|VRG
+Custard|crème anglaise, crème pâtissière|Dessert|E|egg yolks and milk|Custard powder is usually egg-free (cornflour).|VRG
+Hollandaise / béarnaise|hollandaise, bearnaise|Sauce|E|egg yolk and butter|Egg-based.|VRG
+Meringue|pavlova, macaron|Dessert|E|egg white|Egg-based.|VRG
+Marshmallow|marshmallows, mallow|Sweet|N|gelatine (most), egg white (some)|Vegan marshmallows use agar or carrageenan.|VRG
+Gummy sweets|gummy bears, jelly babies, wine gums, fruit gums|Sweet|N|gelatine; sometimes beeswax, shellac, carmine|Pectin or starch gums are the vegetarian alternatives.|VRG
+Jelly / jello|jelly, gelatine dessert, Jell-O|Dessert|N|gelatine|Agar or carrageenan jellies are vegetarian.|VRG
+Panna cotta|panna cotta|Dessert|N|gelatine and cream|Usually set with gelatine.|VRG
+Cheesecake (set)|no-bake cheesecake|Dessert|C|gelatine (some), cream cheese|No-bake versions often use gelatine.|VRG
+Mousse|chocolate mousse, fruit mousse|Dessert|C|egg white, cream, sometimes gelatine|Varies.|VRG
+Yoghurt (some)|low-fat yoghurt, fruit yoghurt|Dairy|C|milk; some add gelatine or carmine|Check for gelatine (thickener) and carmine (pink colour).|VRG
+Aspic|meat jelly|Food|N|meat stock gelatine|Savoury jelly from meat.|VRG
+Fish sauce|nam pla, nuoc mam, patis|Condiment|N|fermented anchovies|In Thai and Vietnamese curries, salads, kimchi.|VRG
+Shrimp paste|belacan, kapi, terasi, bagoong|Condiment|N|fermented shrimp|In Thai, Malaysian and Indonesian curry pastes and sambals.|VRG
+Oyster sauce|oyster sauce|Condiment|N|oyster extract|In Chinese stir-fries; vegetarian 'mushroom oyster sauce' exists.|VRG
+Worcestershire sauce|Worcester sauce|Condiment|N|anchovies|Classic recipe contains anchovy; vegan versions exist.|VRG
+Anchovy|anchovies, anchovy paste|Fish|N|fish|In Caesar dressing, puttanesca, pizza, tapenade (some).|VRG
+Caesar dressing|Caesar salad|Sauce|N|anchovy, parmesan, egg|Classic dressing.|VRG
+Pesto (traditional)|pesto alla genovese|Sauce|N|Parmigiano Reggiano / Pecorino (animal rennet)|Traditional pesto uses animal-rennet cheese; check for vegetarian hard cheese.|VRG
+Parmesan|Parmigiano Reggiano, Grana Padano|Cheese|N|calf rennet (PDO rule)|PDO rules require animal rennet.|VRG
+Dashi|katsuobushi stock, hondashi|Stock|N|bonito fish flakes|Base of miso soup and many Japanese dishes; kombu-only dashi is vegan.|VRG
+Bonito flakes|katsuobushi|Fish|N|dried skipjack tuna|Topping and stock base.|VRG
+Kimchi (traditional)|kimchi|Food|C|fish sauce, salted shrimp|Many recipes include jeotgal (salted seafood); vegan kimchi exists.|VRG
+Thai curry paste|red curry paste, green curry paste|Condiment|C|shrimp paste in most commercial pastes|Check the label.|VRG
+XO sauce|XO sauce|Condiment|N|dried scallops, shrimp, ham|Seafood-based.|VRG
+Hoisin sauce|hoisin|Condiment|V|soybeans, sugar, garlic|Usually vegan; check brand.|VRG
+Stock cubes / bouillon|stock cube, bouillon, gravy granules|Stock|C|meat extract or vegetable|Vegetable stock cubes may still contain lactose or chicken fat.|VRG
+Gravy|gravy, jus|Sauce|C|meat juices or vegetable|Restaurant gravy is usually meat-based.|VRG
+Meat extract|beef extract, chicken extract, chicken essence|Flavouring|N|meat|Any meat essence or extract is meat (the essence rule).|VRG
+Bone broth|bone broth|Stock|N|animal bones|Meat-based.|VRG
+Chicken stock|chicken broth|Stock|N|chicken|Used in rice, risotto, soups.|VRG
+Refried beans|frijoles refritos|Food|C|lard in many traditional recipes|Vegetarian versions use oil.|VRG
+Flour tortillas|tortillas|Bread|C|lard in some recipes|Most supermarket tortillas use vegetable fat.|VRG
+Pie crust / shortcrust|pastry, hot water crust|Pastry|C|lard or butter|Traditional British hot water crust uses lard.|VRG
+Naan|naan, butter naan|Bread|C|yoghurt, milk, egg, ghee|Many restaurant naans contain egg and dairy.|VRG
+Brioche|brioche|Bread|E|egg and butter|Egg-enriched bread.|VRG
+Challah|challah|Bread|E|egg|Egg-enriched bread.|VRG
+Doughnuts|donuts|Pastry|C|egg, milk; some fried in lard; L-cysteine|Varies by bakery.|VRG
+Bread (commercial)|sliced bread|Bread|C|E471, L-cysteine, milk powder, honey|Most supermarket bread is vegan, but check emulsifiers and dough conditioners.|VRG
+Bagels|bagel|Bread|C|L-cysteine, egg (some)|Check.|VRG
+Crisps / chips (flavoured)|potato chips, crisps|Snack|C|cheese, whey, lactose, meat flavourings|Flavourings often contain dairy or animal derivatives.|VRG
+French fries (restaurant)|chips, fries|Snack|C|beef tallow frying or beef flavouring|Some chains fry in beef fat or add beef flavour.|VRG
+Instant noodles|ramen, instant noodles|Food|C|egg in noodles, meat or fish in seasoning|Check both the noodles and the sachet.|VRG
+Gnocchi|gnocchi|Pasta|C|egg (some), cheese|Many supermarket gnocchi are vegan; homemade often has egg.|VRG
+Pasta (dried)|spaghetti, penne|Pasta|C|durum wheat; some contain egg|Dried durum pasta is usually egg-free.|VRG
+Chocolate (dark)|dark chocolate|Sweet|C|cocoa, sugar; may contain milk fat|'May contain milk' warnings and milk fat are common.|VRG
+Milk chocolate|milk chocolate|Sweet|L|milk|Lacto-vegetarian.|VRG
+White chocolate|white chocolate|Sweet|L|milk|Lacto-vegetarian.|VRG
+Caramel (confectionery)|toffee, fudge, dulce de leche|Sweet|L|butter, cream, condensed milk|Dairy-based.|VRG
+Ice cream|gelato, kulfi|Dessert|C|milk, cream, egg yolk; some gelatine|Check for egg and gelatine.|VRG
+Sorbet|sorbet|Dessert|C|fruit, sugar; some use egg white or gelatine|Usually vegan.|VRG
+Vitamin D3 (food)|cholecalciferol, vitamin D3|Fortificant|C|lanolin or lichen|In fortified milk alternatives, cereals, orange juice.|SPS,VSOC
+Omega-3 (food)|omega-3, DHA, EPA, fish oil|Fortificant|N|fish oil (unless algal)|In fortified bread, juice, milk; algal oil is vegan.|VRG
+Vitamin A palmitate (food)|retinyl palmitate|Fortificant|C|synthetic, sometimes on gelatin beadlets|In fortified milk and cereals.|VRG
+Beta-carotene beadlets|beta-carotene (colour)|Colour|C|gelatin carrier|Water-dispersible beta-carotene often uses gelatin.|VRG
+Gelatin (vitamin coatings)|coated vitamins|Coating|N|gelatin|Vitamin premixes in cereals may be gelatin-coated.|VRG
+Honey|honey|Sweetener|G|honeybees|In cereals, granola, sauces, 'honey roast' products.|VRG
+Royal jelly|royal jelly|Supplement|G|honeybees|Bee secretion.|VRG
+Propolis|bee propolis|Supplement|G|honeybees|Bee resin.|VRG
+Bee pollen|bee pollen|Supplement|G|honeybees|Collected by bees.|VRG
+Collagen (food)|collagen peptides, hydrolysed collagen|Supplement|N|bovine, porcine or fish skin|In protein bars, coffee creamers, beauty drinks.|VRG
+Bone phosphate|bone phosphate, E542, edible bone phosphate|Anticaking|N|cattle bones|No longer authorised in the EU, still seen in some imports and supplements.|VRG
+Calcium (bone meal)|bone meal|Supplement|N|cattle bones|Supplement form.|VRG
+Keratin (food)|keratin|Protein|N|feathers, hair|Source of L-cysteine.|VRG
+Elastin|elastin|Protein|N|bovine ligaments|Cosmetic and supplement protein.|VRG
+Ambergris|ambergris|Fragrance|C|sperm whale|Rare; mostly synthetic.|VRG
+Musk (natural)|deer musk, civet|Fragrance|N|musk deer, civet cats|Synthetic musks are common.|VRG
+Squalene (food / cosmetics)|squalene|Oil|C|shark liver or olive|Check source.|VRG
+Guanine (pearl essence)|pearl essence, CI 75170|Pigment|C|fish scales or synthetic|In cosmetics and some coatings.|VRG
+Oleic acid (food)|oleic acid|Fatty acid|C|plant or animal fat|Usually olive or sunflower.|VRG
+Palmitic acid|palmitate|Fatty acid|C|palm oil or animal fat|Usually palm.|VRG
+Fatty acid esters (unspecified)|esters of fatty acids|Emulsifier|C|plant or animal fat|Source rarely given.|VRG
+Hydrolysed animal protein|HAP, hydrolysed protein|Flavour enhancer|N|meat, bones, skin|Different from hydrolysed vegetable protein (HVP).|VRG
+Hydrolysed vegetable protein|HVP|Flavour enhancer|V|soy, wheat, maize|Vegan.|VRG
+Disodium inosinate (food)|E631, IMP|Flavour enhancer|C|fermentation, meat or fish|Often paired with guanylate in crisps.|VRG
+Natural casings|sausage casings, hog casings, sheep casings|Casing|N|pig, sheep or cattle intestines|Collagen casings are also animal; cellulose and alginate casings are not.|VRG
+Collagen casing|collagen casing|Casing|N|bovine hide collagen|Animal-derived.|VRG
+Sausage|sausages, banger, hot dog, frankfurter|Meat|N|meat|Vegetarian sausages are labelled as such.|VRG
+Salami / chorizo / pepperoni|salami, chorizo, pepperoni|Meat|N|meat|Cured meats.|VRG
+Bacon bits|bacon bits|Meat|C|bacon or soy imitation|Many shelf-stable 'bacon bits' are soy.|VRG
+Pork rinds|crackling, chicharrón|Meat|N|pig skin|Meat snack.|VRG
+Foie gras|foie gras|Meat|N|duck or goose liver|Fattened liver.|VRG
+Pâté|pate, terrine|Meat|N|liver and meat|Vegetarian pâtés exist.|VRG
+Black pudding|blood sausage, morcilla, boudin noir|Meat|N|blood and fat|Contains animal blood.|VRG
+Haggis|haggis|Meat|N|sheep offal|Vegetarian haggis exists.|VRG
+Caviar / roe|caviar, roe, tobiko, masago, ikura|Fish|N|fish eggs|Fish product.|VRG
+Taramasalata|tarama|Dip|N|cod roe|Fish product.|VRG
+Surimi|crab sticks, seafood sticks|Fish|N|fish paste, often egg white|Fish product.|VRG
+Fish gelatine|fish gelatin|Gelling agent|N|fish skin|Fish product.|VRG
+Cod liver oil|cod liver oil|Supplement|N|fish|Fish product.|VRG
+Chitosan (food)|chitosan|Supplement|N|crustacean shells|Usually shellfish-derived.|VRG
+Glucosamine (supplement)|glucosamine|Supplement|C|shellfish or fermentation|Check.|VRG
+Edible insects|cricket flour, mealworm powder, insect protein|Protein|N|insects|EU novel foods.|VRG
+Silver leaf (varak)|varak, vark, chandi ka warq|Decoration|C|silver; traditionally beaten between animal-gut membranes|Machine-made varak beaten between paper or plastic is now standard in India; ask the shop.|VRG
+Paneer|paneer, chhena|Dairy|L|milk set with acid|Acid-set, no rennet.|VRG
+Cottage cheese|cottage cheese|Dairy|C|milk; some use rennet|Check for 'microbial rennet' or 'no rennet'.|VRG
+Cream cheese|cream cheese|Dairy|C|milk; some add rennet or gelatine|Most is acid-set.|VRG
+Ricotta|ricotta|Dairy|C|whey from other cheese (rennet type follows the source)|Whole-milk ricotta set with acid is fine for lacto-vegetarians.|VRG
+Mozzarella|mozzarella, burrata|Dairy|C|rennet type varies|Check for microbial rennet.|VRG
+Feta / halloumi|feta, halloumi|Dairy|C|traditionally animal rennet|Some brands use microbial rennet.|VRG
+Cheddar|cheddar cheese|Dairy|C|animal, microbial or FPC rennet|Check the label.|VRG
+Quorn|mycoprotein|Protein|C|fungal protein, often egg white and milk|Vegan range uses potato protein.|VRG
+Veggie burger|veggie burger, vegetable patty|Food|C|may contain egg, cheese or milk|Check for egg binders.|VRG
+Mock meat (restaurant)|soy chicken, mock duck|Food|C|may contain egg white or dairy|Usually vegan, but some Chinese mock meats use egg white.|VRG
+Ladyfingers|savoiardi, sponge fingers|Biscuit|E|egg|Egg-based biscuit (tiramisu).|VRG
+Tiramisu|tiramisu|Dessert|E|egg, mascarpone|Egg and dairy.|VRG
+Sponge cake|sponge, Victoria sponge|Cake|E|egg|Egg-based.|VRG
+Eggless cake|eggless cake, egg-free cake|Cake|C|milk, condensed milk, butter|Egg-free does not mean dairy-free.|VRG
+Mince pies / mincemeat|mincemeat|Food|C|beef suet or vegetable suet|Check the suet type.|VRG
+Christmas pudding|plum pudding|Dessert|C|suet|Traditional recipes use beef suet.|VRG
+Dumplings (British)|suet dumplings|Food|C|suet|Beef or vegetable suet.|VRG
+Yorkshire pudding|Yorkshire pudding|Food|E|egg, milk; often cooked in beef dripping|Egg-based; fat may be meat dripping.|VRG
+Pakora / bhaji (restaurant)|pakora, onion bhaji|Snack|C|fried in shared oil|Sometimes fried in oil also used for meat or fish.|VRG
+Tempura batter|tempura|Batter|E|egg (often)|Japanese batter often contains egg.|VRG
+Batter (fish and chips)|batter|Batter|C|egg or milk in some; shared fryer with fish|Fryer often shared with fish; some shops fry in beef dripping.|VRG
+Worcestershire crisps / flavours|worcester sauce flavour|Snack|C|may contain anchovy or fish|Flavouring may include fish.|VRG
+Vegetarian cheese (claim only)|suitable for vegetarians cheese|Dairy|C|coagulant not always named|A vegetarian claim alone does not name the coagulant.|VRG
+Microbial rennet|microbial enzyme, vegetable rennet, non-animal rennet|Coagulant|V|mould enzymes (Rhizomucor miehei)|Confirms non-animal coagulant.|VRG
+Fermentation-produced chymosin|FPC, recombinant chymosin|Coagulant|V|genetically engineered microorganisms|No animal killed; listed separately from microbial rennet.|VRG
+Plant rennet|thistle rennet, cardoon, cyprosin|Coagulant|V|cardoon thistle (Cynara cardunculus)|Plant coagulant.|VRG
+Transglutaminase|meat glue, TG|Enzyme|C|microbial; historically animal blood plasma|Most is microbial (Streptomyces mobaraensis).|VRG
+Albumin (blood)|blood albumin, plasma protein|Protein|N|animal blood|In some processed meats.|VRG
+Blood plasma|plasma powder|Protein|N|animal blood|Binding agent in processed meats.|VRG
+Heme (animal)|haemoglobin|Colour / protein|N|animal blood|Different from soy leghemoglobin (plant-based burgers).|VRG
+Soy leghemoglobin|leghemoglobin, heme (Impossible)|Colour / protein|V|genetically engineered yeast|Plant protein made by yeast.|VRG
+Gelatin (cereal marshmallows)|marshmallow pieces|Sweet|N|gelatine|In some breakfast cereals.|VRG
+Frosted cereals (vitamin D3)|fortified cereal|Food|C|vitamin D3 from lanolin|Check fortificants.|VRG
+Orange juice (fortified)|juice with omega-3|Drink|C|fish oil omega-3, D3|Plain juice is vegan.|VRG
+Sports drinks / energy drinks|energy drink|Drink|C|taurine (synthetic), colours, D3|Taurine is synthetic; check colours and vitamins.|VRG
+Taurine|taurine|Supplement|V|synthesis|Commercial taurine is synthetic, not from bull bile.|VRG
+Creatine|creatine monohydrate|Supplement|V|synthesis|Commercial creatine is synthetic.|VRG
+Carnitine|L-carnitine|Supplement|V|synthesis or fermentation|Commercial carnitine is synthetic.|VRG
+Gelatin capsules (supplements)|softgels|Capsule|N|gelatine|Look for HPMC or pullulan capsules.|SPS
+Chewing gum|gum base|Sweet|C|gum base may contain lanolin, gelatine, stearic acid|Ingredients of 'gum base' are rarely listed.|VRG
+Coffee creamer (non-dairy)|non-dairy creamer, whitener|Drink|L|sodium caseinate (milk protein)|'Non-dairy' in the US can still contain casein.|VRG
+Margarine|margarine, spread|Fat|C|vegetable oils; some contain whey, buttermilk, fish oil, D3|Check.|VRG
+Vegetable shortening|shortening|Fat|V|vegetable oils|Vegan unless blended with lard.|VRG
+Omega-3 eggs|omega-3 eggs|Egg|E|hen's eggs|Egg product.|VRG
+Egg substitutes|egg replacer|Food|V|starch, aquafaba, flax|Usually vegan; some 'egg substitutes' are egg whites.|VRG
+Aquafaba|chickpea water|Food|V|chickpeas|Vegan egg-white substitute.|VRG
+Agar (food)|agar-agar, China grass|Gelling agent|V|red seaweed|Vegetarian gelatine alternative.|VRG
+Carrageenan (food)|Irish moss|Thickener|V|red seaweed|Vegan.|VRG
+Pectin (food)|fruit pectin|Gelling agent|V|fruit|Vegan.|VRG
+Natural colour (unspecified)|natural colour, colour|Colour|C|plant, mineral or insect (carmine)|Red/pink 'natural colour' may be carmine.|VRG
+Red colour in sweets and drinks|red colour, pink colour|Colour|C|beetroot, anthocyanins, or carmine|Check for E120.|VRG
+Gold leaf / edible glitter|edible glitter, lustre dust|Decoration|C|mica, shellac or carmine in some|Check the brand.|VRG
+Wax coating (fruit)|fruit wax|Coating|C|shellac, beeswax, carnauba or synthetic waxes|Apples and citrus are often waxed with shellac.|VRG
+Candles / incense (household)|tallow candles|Household|C|paraffin, soy, beeswax or tallow|Non-food; check if relevant.|VRG
+Soap|soap, sodium tallowate|Household|C|vegetable oils or tallow|Sodium tallowate is beef fat.|VRG
+Lipstick|lipstick, lip gloss|Cosmetic|C|carmine, beeswax, lanolin|Common animal ingredients in cosmetics.|VRG
+Toothpaste|toothpaste|Household|C|glycerine (plant or animal); some contain calcium from bone (rare)|Check glycerine source.|VRG
+Worcestershire-style vegetarian sauces|vegan worcestershire|Condiment|V|soy, tamarind|Vegan when labelled.|VRG

@@ -157,3 +157,13 @@ Data © Open Food Facts contributors (ODbL), © OpenStreetMap contributors (ODbL
 - **One scrolling page:** hero (logo, search, three quick actions) → three steps → Label checker → Find food → Guide (with the cheese & whey rennet finder) → Ingredient index. The header links jump to each section and light up as you scroll.
 - **Diet switch in the header** (Vegan · Vegetarian · Lacto-veg) on wide screens. It's the same setting as the profile dialog.
 - Calm green palette with Inter type, and dark mode kept.
+
+## Verified Index (v5)
+
+827 entries, each with how it's made, what it's made from, whether an animal is killed, a confidence level and cited sources:
+
+- **332 food additives**: every E-number on the EU Union list (Reg. 1333/2008 Annex II), with specifications from Reg. 231/2012. EFSA re-evaluation opinions and Wikipedia links come from the Open Food Facts additives taxonomy (ODbL).
+- **292 medicine excipients and vaccine components**, sourced from NHS SPS, UKMi, the EMA excipients annex, the FDA Inactive Ingredient Database, UKHSA, the CDC Pink Book and the Gloucestershire NHS drugs-of-animal-origin guide.
+- **203 hidden-source ingredients**: natural flavourings, finings, bone char, gelatine desserts, fish sauces and the like, sourced from the VRG Guide to Food Ingredients, 21 CFR 101.22 and EU Reg. 1334/2008.
+
+Where Open Food Facts and this index disagree, the stricter verdict is used. Edit the TSV files in `tools/verified/`, then run `python3 tools/build-verified.py`. That writes `data/verified-index.json` and inlines the index into `index.html`.

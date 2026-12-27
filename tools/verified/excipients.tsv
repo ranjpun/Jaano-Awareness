@@ -1,0 +1,294 @@
+# Medicine excipients (inactive ingredients) and vaccine components
+# name | aliases (comma) | function | verdict | sources | how made / what to know | source keys
+Lactose monohydrate|lactose, anhydrous lactose, spray-dried lactose, milk sugar, Tablettose, Pharmatose|Tablet filler / diluent|L|cow's milk whey|Crystallised from whey left over from cheese making; whey from animal-rennet cheese makes it a by-product of calf rennet for strict vegetarians. The most common animal-derived excipient.|SPS,BMJ,PJ,IID
+Magnesium stearate|magnesium octadecanoate, vegetable magnesium stearate|Tablet lubricant|C|stearic acid from palm/cottonseed oil or from beef, pork or mutton tallow|Magnesium soap of stearic acid. Plant-sourced grades exist ('vegetable magnesium stearate'), but leaflets rarely say which was used.|SPS,VSOC,PJ,BMJ,IID
+Stearic acid|octadecanoic acid, stearin|Lubricant / coating|C|plant oils or animal fats (cow, pig, sheep)|Hydrolysis of fats. NHS SPS lists it as plant or animal derived.|SPS,VSOC,IID
+Calcium stearate|calcium octadecanoate|Lubricant|C|stearic acid (plant or animal)|Calcium soap of stearic acid.|SPS,IID
+Sodium stearate|sodium octadecanoate|Emulsifier / gelling agent|C|stearic acid (plant or animal)|Sodium soap of stearic acid.|SPS,IID
+Zinc stearate|zinc octadecanoate|Lubricant|C|stearic acid (plant or animal)|Zinc soap of stearic acid.|SPS,IID
+Sodium stearyl fumarate|Pruv|Tablet lubricant|C|stearyl alcohol (plant or animal fat) and fumaric acid|Synthetic ester; stearyl alcohol is usually from palm or coconut but can be tallow-derived.|IID
+Gelatin (hard capsule shell)|gelatine, hard gelatin capsule, two-piece capsule|Capsule shell|N|bovine or porcine skin and bone collagen; sometimes fish|Partial hydrolysis of collagen from slaughtered animals. HPMC or pullulan capsules are the vegetarian alternative.|SPS,GEL,PJ,BMJ,IID
+Gelatin (soft capsule shell)|softgel, soft gelatin capsule|Capsule shell|N|bovine, porcine or fish collagen|Gelatin plasticised with glycerol and water. Vegetarian softgels use carrageenan and starch.|SPS,PJ,IID
+Hydrolysed porcine gelatin (vaccine stabiliser)|porcine gelatine, hydrolyzed gelatin, gelatin hydrolysate|Vaccine stabiliser|N|pig collagen|Highly purified gelatin peptides used in some live vaccines (e.g. MMR VaxPro, the nasal flu vaccine, live shingles vaccine).|GEL,UKHSA,CDC
+Succinylated gelatin|succinylated gelatine, Gelofusine|Plasma substitute|N|bovine gelatin|Gelatin modified with succinic anhydride, used as an IV colloid.|GLOS,IID
+Polygeline|Haemaccel|Plasma substitute / vaccine stabiliser|N|bovine gelatin|Urea-linked degraded gelatin.|GLOS
+Shellac (pharmaceutical glaze)|pharmaceutical glaze, lac resin, E904|Tablet coating|N|secretion of the lac insect (Kerria lacca)|Purified insect resin used for enteric and moisture-barrier coatings.|SPS,VSOC,IID
+Carmine (in medicines)|cochineal, carminic acid, CI 75470, E120|Colourant|N|cochineal insects|Insect-derived red colour in some tablets, syrups and capsule shells.|SPS,IID
+Beeswax|white wax, yellow wax, cera alba, E901|Coating / ointment base|G|honeybee comb|Purified bee wax; animal product without killing.|SPSQA,IID
+Lanolin|wool fat, wool alcohols, adeps lanae, lanolin alcohols, E913|Ointment base / emollient|G|sheep's wool grease|Extracted from shorn wool; no killing, but an animal product. Listed by the EMA as an excipient with known effect.|SPS,VSOC,EMA,IID
+Cholesterol (pharmaceutical)|cholesterin, wool-derived cholesterol|Liposome and lipid-nanoparticle component|C|lanolin (sheep wool) or plant-derived synthetic|Most pharmaceutical cholesterol is purified from lanolin; plant-derived synthetic cholesterol is also made (some mRNA vaccines use it).|UKHSA,IID
+Cholecalciferol (vitamin D3)|vitamin D3, colecalciferol|Vitamin (active or fortificant)|C|lanolin from sheep's wool; lichen for vegan D3|Made by UV-irradiating 7-dehydrocholesterol extracted from lanolin. Vegan D3 comes from lichen; vitamin D2 is plant/fungal.|SPS,VSOC
+Ergocalciferol (vitamin D2)|vitamin D2|Vitamin|V|yeast or fungi (ergosterol)|UV irradiation of ergosterol from yeast; vegan.|SPS
+Hyaluronic acid / sodium hyaluronate|hyaluronan, HA|Viscosity agent / active|C|rooster combs or bacterial fermentation|Older grades are extracted from rooster combs; most modern grades are made by Streptococcus fermentation.|GLOS
+Chondroitin sulfate|chondroitin|Active / supplement|N|cartilage of cattle, pigs, sharks or chickens|Extracted from animal cartilage.|GLOS
+Glucosamine|glucosamine sulfate, glucosamine hydrochloride|Supplement|C|crustacean shells or corn fermentation|Usually made from shrimp/crab chitin; vegan versions are made by fermentation.|GLOS
+Heparin|heparin sodium, unfractionated heparin|Anticoagulant (active)|N|pig intestinal mucosa|Extracted from porcine intestine; low-molecular-weight heparins (enoxaparin, dalteparin, tinzaparin) are also porcine.|GLOS,SPS
+Heparin (flush / lock solutions and catheter coatings)|heparin lock flush, heparinised saline|Device / catheter coating|N|pig intestinal mucosa|Porcine heparin used to keep lines open.|GLOS
+Protamine sulfate|protamine|Heparin reversal / insulin retardant|N|salmon sperm (milt)|Protein extracted from fish milt; also used in isophane (NPH) insulins.|GLOS
+Pancreatin|pancrelipase, Creon, pancreatic enzymes|Enzyme (active)|N|pig pancreas|Extracted from porcine pancreas; no non-animal equivalent is licensed.|GLOS,SPS
+Pepsin (pharmaceutical)|pepsin|Enzyme|N|pig stomach lining|Animal stomach enzyme.|GLOS
+Trypsin (porcine, vaccine manufacture)|porcine trypsin|Processing enzyme|N|pig pancreas|Used to grow cells in some flu, rotavirus, chickenpox and polio vaccines and removed afterwards.|UKHSA
+Thyroid (desiccated)|Armour Thyroid, porcine thyroid|Hormone (active)|N|pig thyroid glands|Dried animal thyroid.|GLOS
+Conjugated oestrogens (equine)|Premarin, conjugated estrogens|Hormone (active)|C|pregnant mares' urine|Extracted from horse urine collected from pregnant mares; synthetic oestradiol is the alternative.|GLOS
+Insulin (animal)|porcine insulin, bovine insulin, Hypurin|Hormone (active)|N|pig or cow pancreas|Most insulin today is human-sequence recombinant (yeast or E. coli), which contains no animal tissue.|GLOS
+Human serum albumin|albumin (human), HSA|Stabiliser|C|donated human plasma, or recombinant (yeast, rice)|Human-derived, not animal; recombinant versions exist. Listed for some vaccines and biologics.|CDC,UKHSA
+Bovine serum albumin|BSA|Cell-culture component|N|cow blood|Trace from vaccine cell culture.|CDC
+Fetal bovine serum|calf serum, FBS|Cell-culture medium|N|blood of calf fetuses at slaughter|Used to grow cells for some vaccines; traces may remain.|CDC,UKHSA
+Egg protein (ovalbumin)|ovalbumin, egg protein, chick embryo|Vaccine production residue|E|hen's eggs|Egg-grown influenza and yellow fever vaccines can contain traces of egg protein.|CDC,UKHSA
+Chick embryo cell culture|chick embryo fibroblasts|Vaccine production|E|fertilised chicken eggs|Used to grow measles/mumps virus and rabies vaccines.|CDC,UKHSA
+Squalene (MF59, AS03 adjuvants)|squalene|Vaccine adjuvant|N|shark liver oil (most commercial); some from olive or amaranth|Oil-in-water adjuvant in some flu vaccines; the shark-liver source is standard.|UKHSA,CDC
+Egg lecithin|egg phospholipids, egg phosphatides, purified egg lecithin|Emulsifier (IV lipid emulsions, propofol)|E|egg yolk|Phospholipids from egg yolk used in propofol and parenteral nutrition lipid emulsions.|IID,GLOS
+Soy lecithin (pharmaceutical)|soya lecithin, soybean phospholipids|Emulsifier|V|soybeans|Phospholipids from soybean oil refining.|IID
+Hydrogenated phosphatidylcholine (HSPC)|hydrogenated soy phosphatidylcholine|Liposome lipid|V|soybeans|Hydrogenated soy phospholipid.|IID
+DSPC (distearoylphosphatidylcholine)|distearoyl phosphatidylcholine|Lipid-nanoparticle lipid|C|synthetic or semi-synthetic (glycerophosphocholine from egg or soy, plus stearic acid)|Stearic acid source and glycerophosphocholine backbone can be animal or plant; manufacturers rarely state it.|IID
+Lactitol (excipient)|lactitol monohydrate|Filler / laxative|L|lactose from milk|Hydrogenated lactose.|IID
+Lactulose|Duphalac|Laxative (active)|L|lactose from milk|Made by isomerising lactose from whey.|IID
+Galactose|D-galactose|Excipient / diagnostic|L|lactose hydrolysis (milk) or plant gums|Usually split from milk lactose.|IID
+Casein / caseinates (medical nutrition)|sodium caseinate, calcium caseinate|Protein|L|cow's milk|Milk protein in enteral feeds and some tablets.|IID
+Whey protein (medical nutrition)|whey protein concentrate, whey protein isolate|Protein|L|cow's milk whey|Cheese by-product; whey from animal-rennet cheese for strict vegetarians.|IID
+Milk powder (excipient)|skimmed milk powder, milk solids|Filler|L|cow's milk|Dried milk.|IID
+Lanolin alcohols|wool alcohols, cetyl wool alcohols|Emulsifier|G|sheep's wool grease|Alcohol fraction of lanolin.|SPS,EMA,IID
+Cetyl alcohol|hexadecanol, palmityl alcohol|Emollient / emulsifier|C|palm or coconut oil; historically sperm whale oil (spermaceti); rarely tallow|Reduction of fatty acids; modern supply is mostly vegetable.|IID
+Cetostearyl alcohol|cetearyl alcohol, cetylstearyl alcohol|Emulsifier|C|palm or coconut oil, or tallow|Mixture of cetyl and stearyl alcohols.|EMA,IID
+Stearyl alcohol|octadecanol|Emulsifier|C|plant oils or tallow|Reduction of stearic acid.|EMA,IID
+Glyceryl monostearate|GMS, glycerol monostearate|Emulsifier / lubricant|C|glycerol and stearic acid (plant or animal)|Glycerolysis of fats.|IID
+Glyceryl behenate|Compritol|Lubricant / sustained-release matrix|V|rapeseed (behenic acid) and glycerol|Esterification of behenic acid, mainly from rapeseed oil.|IID
+Glyceryl palmitostearate|Precirol|Lubricant|C|palmitic/stearic acid (plant or animal)|Glycerol esters of fatty acids.|IID
+Glycerol (pharmaceutical)|glycerin, glycerine, E422|Solvent / humectant / plasticiser|C|vegetable oils, animal fats or synthesis|Pharmacopoeial glycerol may come from any source unless labelled vegetable.|SPS,IID
+Oleic acid|cis-9-octadecenoic acid|Solvent / penetration enhancer|C|olive, sunflower or tallow|Fatty acid from plant oils or animal fats.|IID
+Isopropyl myristate|IPM|Emollient|V|myristic acid (coconut/palm) and isopropanol|Synthetic ester; myristic acid is from coconut or palm.|IID
+Isopropyl palmitate|IPP|Emollient|C|palmitic acid (palm or tallow)|Ester of palmitic acid.|IID
+Polysorbate 80|Tween 80, E433, polyoxyethylene sorbitan monooleate|Surfactant|C|sorbitol, ethylene oxide and oleic acid (plant or animal)|Used widely in injections and vaccines; oleic acid is usually vegetable.|CDC,IID
+Polysorbate 20|Tween 20, E432|Surfactant|C|sorbitol, ethylene oxide and lauric acid|Lauric acid usually from coconut or palm.|IID
+Sorbitan monooleate|Span 80, E494|Surfactant|C|sorbitol and oleic acid (plant or animal)|Esterification.|IID
+Polyoxyl 35 castor oil|Kolliphor EL, Cremophor EL|Solubiliser|V|castor oil and ethylene oxide|Ethoxylated castor oil.|IID
+Polyoxyl 40 hydrogenated castor oil|Kolliphor RH 40, Cremophor RH 40|Solubiliser|V|castor oil|Ethoxylated hydrogenated castor oil.|IID
+Polyoxyl 40 stearate|Myrj 52, E431|Surfactant|C|stearic acid (plant or animal)|Ethoxylated stearic acid.|IID
+Macrogol / polyethylene glycol|PEG, PEG 400, PEG 3350, PEG 6000, E1521|Solvent / laxative / coating plasticiser|V|petrochemical|Synthetic ethylene oxide polymer.|IID
+Macrogol cetostearyl ether|cetomacrogol 1000|Emulsifier|C|cetostearyl alcohol (plant or animal)|Ethoxylated fatty alcohol.|IID
+Sodium lauryl sulfate|sodium dodecyl sulfate, SLS|Surfactant / wetting agent|V|lauryl alcohol from coconut or palm, or petrochemical|Sulfation of lauryl alcohol.|IID
+Docusate sodium|dioctyl sodium sulfosuccinate|Surfactant / laxative|V|synthesis|Synthetic.|IID
+Poloxamer 188 / 407|Pluronic, Kolliphor P|Surfactant|V|synthesis|Block copolymer of ethylene and propylene oxide.|IID
+Microcrystalline cellulose|MCC, Avicel, E460|Filler / binder|V|wood pulp|Purified partially depolymerised cellulose.|IID
+Powdered cellulose|cellulose powder, E460(ii)|Filler|V|wood pulp|Mechanically processed cellulose.|IID
+Silicified microcrystalline cellulose|Prosolv|Filler|V|wood pulp and silica|Co-processed MCC and colloidal silica.|IID
+Hypromellose|HPMC, hydroxypropyl methylcellulose, E464|Binder / coating / capsule shell|V|wood pulp cellulose|Modified cellulose; standard vegetarian capsule material.|IID,PJ
+Hypromellose phthalate|HPMCP|Enteric coating|V|cellulose and phthalic anhydride|Modified cellulose.|IID
+Hypromellose acetate succinate|HPMCAS|Enteric coating / solid dispersion|V|cellulose|Modified cellulose.|IID
+Hydroxypropyl cellulose|HPC, E463|Binder|V|cellulose|Modified cellulose.|IID
+Low-substituted hydroxypropyl cellulose|L-HPC|Disintegrant|V|cellulose|Modified cellulose.|IID
+Methylcellulose|E461|Binder / thickener|V|cellulose|Modified cellulose.|IID
+Ethylcellulose|E462, Aquacoat, Surelease|Coating|V|cellulose|Modified cellulose for sustained release.|IID
+Carmellose sodium|carboxymethylcellulose sodium, CMC, E466|Thickener / binder|V|cellulose|Modified cellulose.|IID
+Croscarmellose sodium|Ac-Di-Sol, cross-linked CMC, E468|Disintegrant|V|cellulose|Cross-linked modified cellulose.|IID
+Cellulose acetate|cellulose acetate|Osmotic membrane / coating|V|cellulose and acetic acid|Acetylated cellulose.|IID
+Cellulose acetate phthalate|CAP, cellacefate|Enteric coating|V|cellulose|Modified cellulose.|IID
+Povidone|polyvinylpyrrolidone, PVP, E1201|Binder|V|synthesis|Synthetic polymer.|IID
+Crospovidone|cross-linked PVP, E1202|Disintegrant|V|synthesis|Synthetic polymer.|IID
+Copovidone|PVP-VA copolymer, Kollidon VA 64, E1208|Binder|V|synthesis|Synthetic copolymer.|IID
+Polyvinyl alcohol|PVA, E1203|Film coating|V|synthesis|Synthetic polymer.|IID
+PVA-PEG graft copolymer|Kollicoat IR, E1209|Film coating|V|synthesis|Synthetic copolymer.|IID
+Methacrylic acid copolymers|Eudragit L, Eudragit S, E1207|Enteric coating|V|synthesis|Synthetic acrylic polymers.|IID
+Ammonio methacrylate copolymer|Eudragit RL, Eudragit RS|Sustained-release coating|V|synthesis|Synthetic acrylic polymer.|IID
+Basic butylated methacrylate copolymer|Eudragit E, E1205|Taste-masking coating|V|synthesis|Synthetic acrylic polymer.|IID
+Polyvinyl acetate phthalate|PVAP|Enteric coating|V|synthesis|Synthetic polymer.|IID
+Pullulan (capsules)|Plantcaps, pullulan capsule, E1204|Capsule shell|V|fungal fermentation of starch|Vegetarian capsule material.|IID
+Carrageenan (softgel)|vegetarian softgel shell|Capsule shell|V|red seaweed|Plant-based alternative to gelatin softgels.|IID
+Maize starch|corn starch, starch|Filler / disintegrant|V|maize|Gluten-free.|IID
+Potato starch|starch (potato)|Filler / disintegrant|V|potato|Gluten-free.|IID
+Wheat starch|starch (wheat)|Filler|V|wheat|Contains gluten unless specified gluten-free (EMA lists wheat starch as an excipient with known effect).|EMA,IID
+Rice starch|starch (rice)|Filler|V|rice|Gluten-free.|IID
+Pregelatinised starch|Starch 1500, pregelatinized starch|Binder / disintegrant|V|maize or potato starch|'Gelatinised' means cooked; there is no gelatin in it.|IID
+Sodium starch glycolate|Explotab, Primojel|Disintegrant|V|potato or maize starch|Carboxymethylated starch.|IID
+Maltodextrin|dextrin|Filler / binder|V|maize or wheat starch|Partial hydrolysis of starch.|IID
+Dextrates|Emdex|Filler|V|starch|Purified starch hydrolysate.|IID
+Dextrose / glucose|glucose monohydrate, anhydrous glucose|Filler / sweetener / IV fluid|V|maize or wheat starch|Starch hydrolysis.|IID
+Sucrose (pharmaceutical)|sugar, saccharose|Sweetener / coating|C|cane or beet|Cane sugar may be decolourised with bone char outside the EU; pharmaceutical sucrose rarely states the route.|VRG,IID
+Sugar spheres|non-pareil seeds, sugar beads|Pellet core|C|sucrose and maize starch|Sucrose source not usually stated.|IID
+Mannitol (pharmaceutical)|E421, Pearlitol|Filler / sweetener|V|fructose or glucose hydrogenation|Plant-derived polyol.|IID
+Sorbitol (pharmaceutical)|E420, sorbitol solution|Sweetener / humectant|V|glucose hydrogenation|Plant-derived polyol.|IID
+Xylitol (pharmaceutical)|E967|Sweetener|V|birch or corn xylose|Plant-derived polyol.|IID
+Isomalt (pharmaceutical)|E953|Filler / sweetener|V|beet sugar|Plant-derived polyol.|IID
+Maltitol (pharmaceutical)|E965|Sweetener|V|starch|Plant-derived polyol.|IID
+Erythritol (pharmaceutical)|E968|Sweetener|V|fermentation|Plant-derived polyol.|IID
+Trehalose|mycose|Stabiliser (biologics)|V|starch (enzymatic)|Enzymatic conversion of starch.|IID
+Fructose|fruit sugar|Sweetener|V|maize or sucrose|Plant-derived.|IID
+Invert sugar syrup|inverted sugar|Sweetener|C|sucrose (cane may be bone-char refined)|Hydrolysed sucrose.|VRG,IID
+Aspartame (pharmaceutical)|E951|Sweetener|V|synthesis|Contains a source of phenylalanine (EMA known-effect excipient).|EMA,IID
+Sucralose (pharmaceutical)|E955|Sweetener|V|sucrose|Chlorinated sucrose.|IID
+Saccharin sodium|E954|Sweetener|V|synthesis|Synthetic.|IID
+Acesulfame potassium|E950|Sweetener|V|synthesis|Synthetic.|IID
+Sodium cyclamate|E952|Sweetener|V|synthesis|Synthetic.|IID
+Neohesperidin dihydrochalcone|E959|Sweetener|V|citrus|Plant-derived.|IID
+Glycyrrhizin / ammonium glycyrrhizinate|liquorice extract|Sweetener / flavour|V|liquorice root|Plant extract.|IID
+Talc (pharmaceutical)|E553b|Glidant|V|mineral|Mined magnesium silicate.|IID
+Colloidal silicon dioxide|Aerosil, silica, E551|Glidant|V|synthesis|Fumed silica.|IID
+Titanium dioxide (pharmaceutical)|E171, CI 77891|Opacifier / colour|V|mineral|Still permitted in medicines although removed from EU food.|IID
+Iron oxides (pharmaceutical)|E172, red/yellow/black iron oxide|Colour|V|synthetic mineral|Mineral pigment.|IID
+Calcium carbonate (pharmaceutical)|E170, chalk|Filler / antacid|C|limestone, or oyster/egg shell in some supplements|Pharmaceutical grade is usually mineral, but 'oyster shell calcium' supplements are animal-derived.|IID
+Calcium phosphate dibasic|dicalcium phosphate, DCP, E341(ii)|Filler|V|phosphate rock|Mineral; not bone (bone phosphate is a separate material).|IID
+Tricalcium phosphate|E341(iii)|Filler / glidant|C|phosphate rock, or bone ash in some supplements|Pharmaceutical grade is mineral; 'bone meal' calcium supplements are not.|IID
+Magnesium carbonate|E504|Filler / antacid|V|mineral|Mineral.|IID
+Magnesium oxide|E530|Antacid / filler|V|mineral|Mineral.|IID
+Sodium bicarbonate|baking soda, E500(ii)|Effervescent base|V|mineral|Mineral.|IID
+Citric acid (pharmaceutical)|E330|Acidulant / effervescent|V|fermentation|Aspergillus fermentation.|IID
+Tartaric acid (pharmaceutical)|E334|Acidulant|V|grapes|Wine by-product.|IID
+Sodium citrate|E331|Buffer|V|fermentation-derived citric acid|Salt.|IID
+Sodium chloride|salt, saline|Tonicity agent|V|mineral|Mineral.|IID
+Potassium chloride (pharmaceutical)|E508|Tonicity agent|V|mineral|Mineral.|IID
+Sodium phosphate buffers|disodium phosphate, monosodium phosphate|Buffer|V|mineral|Mineral salts.|IID
+Tromethamine|Tris, trometamol|Buffer|V|synthesis|Synthetic.|CDC,IID
+Histidine|L-histidine|Buffer (biologics)|V|fermentation or synthesis|Amino acid; usually fermentation.|IID
+Arginine|L-arginine|Stabiliser|V|fermentation|Amino acid by fermentation.|IID
+Glycine (pharmaceutical)|aminoacetic acid|Buffer / bulking agent|C|synthesis; historically gelatin|Usually synthetic.|IID
+Methionine|L-methionine|Antioxidant (biologics)|V|synthesis or fermentation|Amino acid.|IID
+Sodium hydroxide (pharmaceutical)|caustic soda|pH adjuster|V|synthesis|Mineral base.|IID
+Hydrochloric acid (pharmaceutical)|HCl|pH adjuster|V|synthesis|Mineral acid.|IID
+Edetate disodium|EDTA, disodium edetate|Chelating agent|V|synthesis|Synthetic.|IID
+Benzyl alcohol (pharmaceutical)|E1519|Preservative|V|synthesis|EMA known-effect excipient (not for neonates).|EMA,IID
+Benzalkonium chloride|BAK, BKC|Preservative (eye drops, nasal sprays)|V|synthesis|Quaternary ammonium compound; alkyl chains from coconut or petrochemical.|EMA,IID
+Chlorobutanol|chlorbutol|Preservative|V|synthesis|Synthetic.|IID
+Methylparaben|methyl hydroxybenzoate, E218|Preservative|V|synthesis|Paraben (EMA known-effect excipient).|EMA,IID
+Propylparaben|propyl hydroxybenzoate|Preservative|V|synthesis|Paraben (EMA known-effect excipient).|EMA,IID
+Phenol (pharmaceutical)|carbolic acid|Preservative (vaccines)|V|synthesis|Synthetic.|CDC,IID
+2-Phenoxyethanol|phenoxyethanol|Preservative (vaccines)|V|synthesis|Synthetic.|CDC,IID
+Thiomersal|thimerosal|Preservative (multidose vaccines)|V|synthesis|Organomercury compound.|CDC
+Sodium benzoate (pharmaceutical)|E211|Preservative|V|synthesis|EMA known-effect excipient.|EMA,IID
+Sorbic acid / potassium sorbate (pharmaceutical)|E200, E202|Preservative|V|synthesis|Synthetic.|EMA,IID
+Butylated hydroxytoluene (pharmaceutical)|BHT, E321|Antioxidant|V|synthesis|Synthetic.|EMA,IID
+Butylated hydroxyanisole (pharmaceutical)|BHA, E320|Antioxidant|V|synthesis|Synthetic.|EMA,IID
+Alpha-tocopherol (pharmaceutical)|vitamin E, E307|Antioxidant|V|synthesis or vegetable oil|Plant or synthetic.|IID
+Ascorbyl palmitate (pharmaceutical)|E304|Antioxidant|C|ascorbic acid and palmitic acid (palm or animal)|Fatty acid source rarely stated.|IID
+Sodium metabisulfite (pharmaceutical)|E223|Antioxidant|V|synthesis|EMA known-effect excipient (sulphites).|EMA,IID
+Propylene glycol (pharmaceutical)|E1520, propane-1,2-diol|Solvent|V|petrochemical|EMA known-effect excipient at higher doses.|EMA,IID
+Ethanol (pharmaceutical)|alcohol, ethyl alcohol|Solvent|V|fermentation or petrochemical|EMA known-effect excipient.|EMA,IID
+Isopropyl alcohol|isopropanol|Solvent|V|petrochemical|Synthetic.|IID
+Dimethyl sulfoxide|DMSO|Solvent|V|wood pulp by-product|From lignin by-products.|IID
+Water for injection|WFI, purified water|Solvent|V|water|—|IID
+Soybean oil (pharmaceutical)|soya oil, refined soybean oil|Oil vehicle / lipid emulsion|V|soybeans|EMA known-effect excipient (soy allergy).|EMA,IID
+Arachis oil|peanut oil, groundnut oil|Oil vehicle|V|peanuts|EMA known-effect excipient (peanut allergy).|EMA,IID
+Sesame oil (pharmaceutical)|sesame seed oil|Oil vehicle|V|sesame seeds|EMA known-effect excipient.|EMA,IID
+Castor oil|ricinus oil|Oil vehicle|V|castor beans|Plant oil.|EMA,IID
+Medium-chain triglycerides|MCT, fractionated coconut oil, caprylic/capric triglyceride|Oil vehicle|V|coconut or palm kernel oil|Esterified plant fatty acids.|IID
+Olive oil (pharmaceutical)|olive oil|Oil vehicle|V|olives|Plant oil.|IID
+Cottonseed oil|cotton seed oil|Oil vehicle|V|cotton seeds|Plant oil.|IID
+Fish oil (pharmaceutical)|omega-3-acid ethyl esters, Omacor, fish oil triglycerides, SMOFlipid component|Active / lipid emulsion|N|fish|Omega-3 from fish; algal oil is the vegan alternative.|GLOS,IID
+Cod liver oil (pharmaceutical)|cod liver oil|Vitamin A and D source|N|cod liver|Fish product.|GLOS
+Hard fat|Witepsol, suppository base, adeps solidus|Suppository base|C|hydrogenated vegetable fats; occasionally animal|Hydrogenated triglycerides, usually palm kernel or coconut.|IID
+Theobroma oil|cocoa butter|Suppository base|V|cocoa beans|Plant fat.|IID
+White soft paraffin|white petrolatum, Vaseline|Ointment base|V|petroleum|Mineral.|IID
+Liquid paraffin|mineral oil|Ointment base / laxative|V|petroleum|Mineral.|IID
+Hard paraffin|paraffin wax|Ointment base|V|petroleum|Mineral.|IID
+Carnauba wax (pharmaceutical)|E903|Tablet polish|V|carnauba palm|Plant wax.|IID
+Candelilla wax (pharmaceutical)|E902|Coating|V|candelilla shrub|Plant wax.|IID
+Microcrystalline wax (pharmaceutical)|E905|Coating|V|petroleum|Mineral wax.|IID
+Emulsifying wax|emulsifying wax BP, polawax|Emulsifier|C|cetostearyl alcohol (plant or animal) and SLS|Fatty alcohol source may be tallow.|IID
+Squalane|squalane|Emollient|C|olive oil or shark liver|Hydrogenated squalene; olive-derived is common in cosmetics.|IID
+Simethicone|simeticone, dimethicone, activated dimeticone|Anti-foam|V|silicon (synthetic)|Silicone with silica.|IID
+Dimethicone|polydimethylsiloxane, E900|Emollient / anti-foam|V|synthetic silicone|Synthetic.|IID
+Carbomer|Carbopol, polyacrylic acid|Gelling agent|V|synthesis|Synthetic acrylic polymer.|IID
+Xanthan gum (pharmaceutical)|E415|Suspending agent|V|bacterial fermentation|Fermentation (medium may contain whey; rarely stated).|IID
+Guar gum (pharmaceutical)|E412|Binder|V|guar seeds|Plant gum.|IID
+Acacia (pharmaceutical)|gum arabic, E414|Binder / emulsifier|V|acacia trees|Plant gum.|IID
+Tragacanth (pharmaceutical)|E413|Suspending agent|V|Astragalus|Plant gum.|IID
+Sodium alginate (pharmaceutical)|E401|Thickener / raft agent|V|brown seaweed|Plant-derived.|IID
+Alginic acid (pharmaceutical)|E400|Disintegrant|V|brown seaweed|Plant-derived.|IID
+Agar (pharmaceutical)|E406|Gelling agent|V|red seaweed|Plant-derived.|IID
+Pectin (pharmaceutical)|E440|Gelling agent|V|citrus or apple|Plant-derived.|IID
+Chitosan|chitosan hydrochloride|Binder / supplement|N|crustacean shells (shrimp, crab); some fungal|Deacetylated chitin, usually from shellfish; fungal chitosan exists.|GLOS
+Zein|corn protein|Coating|V|maize|Plant protein.|IID
+Gellan gum (pharmaceutical)|E418|Gelling agent|V|bacterial fermentation|Fermentation-derived.|IID
+Triacetin (pharmaceutical)|glyceryl triacetate, E1518|Plasticiser|C|glycerol (plant or animal)|Glycerol source rarely stated.|IID
+Triethyl citrate (pharmaceutical)|E1505|Plasticiser|V|citric acid and ethanol|Synthetic.|IID
+Dibutyl sebacate|DBS|Plasticiser|V|castor oil (sebacic acid)|Synthetic from castor oil.|IID
+Diethyl phthalate|DEP|Plasticiser|V|synthesis|Synthetic.|IID
+Opadry (film-coating system)|Opadry, film coating mix|Coating|C|HPMC/PVA plus PEG, talc, colours; some grades contain lactose or carmine|Pre-mixed coating; check the grade (some contain lactose monohydrate, shellac or carmine).|IID
+Tartrazine (pharmaceutical)|E102, FD&C Yellow 5|Colour|V|synthesis|EMA known-effect azo dye.|EMA,IID
+Sunset yellow (pharmaceutical)|E110, FD&C Yellow 6|Colour|V|synthesis|EMA known-effect azo dye.|EMA,IID
+Ponceau 4R (pharmaceutical)|E124|Colour|V|synthesis|EMA known-effect azo dye.|EMA,IID
+Allura red (pharmaceutical)|E129, FD&C Red 40|Colour|V|synthesis|Synthetic dye.|IID
+Erythrosine (pharmaceutical)|E127, FD&C Red 3|Colour|V|synthesis|Synthetic dye.|IID
+Indigo carmine (pharmaceutical)|E132, FD&C Blue 2|Colour|V|synthesis|Synthetic; no insects despite the name.|IID
+Brilliant blue (pharmaceutical)|E133, FD&C Blue 1|Colour|V|synthesis|Synthetic dye.|IID
+Quinoline yellow (pharmaceutical)|E104, D&C Yellow 10|Colour|V|synthesis|Synthetic dye.|IID
+Caramel (pharmaceutical)|E150|Colour|V|sugar|Heated sugar.|IID
+Beta-carotene (pharmaceutical)|E160a|Colour / vitamin|C|synthesis or algae; often in gelatin beadlets|Beadlet formulations commonly contain gelatin.|IID
+Riboflavin (pharmaceutical)|vitamin B2, E101|Colour / vitamin|V|fermentation|Microbial production.|IID
+Cyanocobalamin|vitamin B12|Vitamin|V|bacterial fermentation|All commercial B12 is made by bacteria.|SPS
+Retinyl palmitate|vitamin A palmitate|Vitamin|C|synthesis (palmitic acid plant or animal); historically fish liver oil|Synthetic retinol esterified with palmitic acid; may be carried on gelatin beadlets.|IID
+Omega-3 (algal)|algal oil, DHA from algae|Supplement|V|microalgae (Schizochytrium)|Vegan source of DHA/EPA.|SPS
+Lysozyme (pharmaceutical)|lysozyme hydrochloride, E1105|Enzyme|E|hen egg white|Egg-derived enzyme in some lozenges.|EMA
+Lactase (pharmaceutical)|beta-galactosidase|Enzyme|V|fungal or yeast fermentation|Microbial enzyme.|IID
+Hyaluronidase|Hyalase|Enzyme (active)|C|bovine or ovine testes; recombinant human versions exist|Animal-derived unless recombinant.|GLOS
+Collagenase|Xiapex|Enzyme (active)|V|bacterial fermentation (Clostridium histolyticum)|Microbial enzyme.|GLOS
+Thrombin (topical)|bovine thrombin|Haemostatic|N|bovine plasma|Animal-derived unless human or recombinant.|GLOS
+Aprotinin|Trasylol|Antifibrinolytic|N|bovine lung|Animal-derived protein.|GLOS
+Calcitonin (salmon)|salcatonin|Hormone (active)|V|synthetic peptide with salmon sequence|Made synthetically; only the sequence is from salmon.|GLOS
+Glucagon|GlucaGen|Hormone (active)|V|recombinant (yeast)|Modern glucagon is recombinant.|GLOS
+Ursodeoxycholic acid|ursodiol|Active|C|bovine bile (semi-synthesis) or plant-sterol synthesis|Commonly made from cholic acid from ox bile.|GLOS
+Glycocholic acid|sodium glycocholate|Solubiliser (mixed micelles)|N|cow bile|NHS SPS lists it as derived from cow bile.|SPS
+Deoxycholic acid / sodium deoxycholate|Kybella, deoxycholate|Active / detergent|C|bovine bile or synthetic|Bile acid; synthetic versions exist.|GLOS
+Elastin (cosmetic)|hydrolysed elastin|Conditioning agent|N|bovine neck ligaments|Animal tissue protein.|VRG
+Keratin (hydrolysed)|hydrolysed keratin|Conditioning agent|N|feathers, horns, hooves, wool|Animal protein.|VRG
+Collagen (hydrolysed)|collagen peptides, hydrolysed collagen|Supplement / conditioning agent|N|bovine or porcine hide, fish skin|Animal protein from slaughter by-products.|VRG
+Silk protein (sericin)|hydrolysed silk|Conditioning agent|N|silkworm cocoons|Pupae are killed in processing.|VRG
+Carminic acid (cosmetic)|CI 75470|Colour|N|cochineal insects|Insect-derived red.|VRG
+Guanine (cosmetic pearlescence)|CI 75170, pearl essence|Pearlescent pigment|C|fish scales, or synthetic|Natural guanine comes from fish scales; synthetic versions exist.|VRG
+Tallow derivatives (sodium tallowate)|sodium tallowate, tallow amine|Soap base|N|beef or mutton fat|Rendered animal fat.|VRG
+Ox bile|fel bovis|Digestive aid|N|cattle bile|Animal product.|GLOS
+Bone meal / bone char (supplements)|bone phosphate, calcium from bone|Mineral source|N|cattle bone|Animal bone.|VRG
+Oyster shell calcium|oyster shell|Calcium source|N|oyster shells|Animal (shellfish) by-product.|VRG
+Coral calcium|coral calcium|Calcium source|N|marine coral|Animal skeleton (coral).|VRG
+Pearl powder|nacre powder|Supplement|N|pearl oysters|Animal product.|VRG
+Royal jelly (supplement)|royal jelly|Supplement|G|honeybees|Bee secretion.|VRG
+Propolis (supplement)|bee glue|Supplement / lozenge|G|honeybees|Bee resin.|VRG
+Honey (pharmaceutical)|mel, medical honey|Syrup base / wound care|G|honeybees|Bee product.|VRG
+Mel depuratum|purified honey|Syrup base|G|honeybees|Bee product.|VRG
+Lecithin (pharmaceutical, unspecified)|lecithin|Emulsifier|C|soy, sunflower or egg yolk|Unspecified lecithin can be egg-derived.|IID
+Sodium caseinate (excipient)|caseinate|Emulsifier|L|cow's milk|Milk protein.|IID
+Lactoferrin|bovine lactoferrin|Supplement|L|cow's milk|Milk protein.|IID
+Colostrum (bovine)|bovine colostrum|Supplement|L|cow's milk|First milk.|IID
+Whey (excipient)|dried whey|Filler|L|cow's milk|Cheese by-product.|IID
+Menthol|levomenthol|Flavour|V|mint or synthesis|Plant or synthetic.|IID
+Peppermint oil|mentha oil|Flavour|V|peppermint|Plant.|IID
+Vanillin (pharmaceutical)|vanillin|Flavour|V|synthesis|Synthetic.|IID
+Flavours (pharmaceutical, unspecified)|flavour, flavouring, artificial flavour, natural flavour|Flavour|C|plant, synthetic or animal|Proprietary flavour mixes can include dairy or animal-derived components and are rarely itemised.|IID
+Strawberry flavour (pharmaceutical)|strawberry flavour|Flavour|C|synthetic or natural|Composition proprietary; may contain carmine-coloured carriers.|IID
+Tutti-frutti / bubblegum flavour|bubblegum flavour|Flavour|C|synthetic or natural|Proprietary mixture.|IID
+Gelatin-free capsule (HPMC)|vegetarian capsule, vegicap, V-caps|Capsule shell|V|cellulose|Plant-based capsule.|IID,PJ
+Sodium hyaluronate (eye drops)|hyaluronate eye drops|Lubricant|C|fermentation or rooster comb|Most eye-drop grades are fermented; ask if strict.|GLOS
+Lanolin (nipple creams)|purified lanolin, medical lanolin|Emollient|G|sheep's wool|Animal product without killing.|SPS
+Wool fat (eye ointments)|anhydrous lanolin|Ointment base|G|sheep's wool|Animal product without killing.|SPS,EMA
+Gelatin sponge|absorbable gelatin sponge, Gelfoam|Haemostatic|N|porcine gelatin|Animal-derived.|GLOS
+Catgut sutures|plain catgut, chromic catgut|Suture|N|sheep or cattle intestine|Animal tissue; synthetic absorbable sutures are the alternative.|GLOS
+Porcine heart valves / bovine pericardium|bioprosthetic valve|Implant|N|pig or cow tissue|Animal tissue implant.|GLOS
+Hydroxyapatite (bone graft, bovine)|Bio-Oss, xenograft|Implant|N|bovine bone|Animal bone mineral; synthetic hydroxyapatite exists.|GLOS
+Neomycin / antibiotics in vaccines|neomycin, polymyxin B, gentamicin|Vaccine residue|V|bacterial fermentation|Microbial, not animal.|CDC
+Formaldehyde (vaccine inactivation)|formalin|Inactivating agent|V|synthesis|Synthetic.|CDC
+Aluminium salts (vaccine adjuvant)|aluminium hydroxide, aluminium phosphate, alum|Adjuvant|V|mineral|Mineral.|CDC
+Monosodium glutamate (vaccine stabiliser)|MSG|Stabiliser|V|fermentation|Microbial.|CDC
+Sorbitol (vaccine stabiliser)|sorbitol|Stabiliser|V|glucose|Plant-derived.|CDC
+Sucrose (vaccine stabiliser)|sucrose|Stabiliser|C|cane or beet|Refining route not stated.|CDC
+Yeast protein (vaccine residue)|yeast protein, Saccharomyces cerevisiae|Production residue|V|yeast|Microbial (hepatitis B, HPV vaccines).|CDC
+Vero cells / MRC-5 cells|Vero cells, MRC-5, WI-38|Cell substrate|C|monkey kidney cell line (Vero) or human cell lines|Continuous cell lines; Vero originates from African green monkey kidney.|CDC,UKHSA
+Lipid nanoparticle lipids (ALC-0315, SM-102, PEG-lipids)|ionisable lipid, PEG2000-DMG|mRNA vaccine carrier|V|synthesis|Synthetic lipids (cholesterol listed separately).|CDC
+Medical-grade silicone|polydimethylsiloxane elastomer|Device material|V|synthetic|Synthetic.|IID
+Sodium carboxymethyl starch|carboxymethyl starch|Disintegrant|V|starch|Modified starch.|IID
+Calcium sulfate (pharmaceutical)|E516, gypsum|Filler|V|mineral|Mineral.|IID
+Kaolin (pharmaceutical)|E559, china clay|Adsorbent|V|mineral|Mineral.|IID
+Bentonite|montmorillonite|Suspending agent|V|mineral|Mineral clay.|IID
+Magnesium aluminium silicate|Veegum|Suspending agent|V|mineral|Mineral.|IID
+Activated charcoal (pharmaceutical)|activated carbon, medicinal charcoal|Adsorbent|C|wood, coconut shell or peat; historically bone|Modern medicinal charcoal is plant-based; bone charcoal is a different material.|IID
+Gelatin (tablet binder)|gelatine binder|Binder|N|bovine or porcine collagen|Some older tablet formulations use gelatin solution as a binder.|SPS,IID
+Gelatin (suppository / pessary shell)|gelatin pessary|Shell|N|bovine or porcine collagen|Soft gelatin pessaries and rectal capsules.|SPS
+Stearoyl polyoxylglycerides|Gelucire|Solubiliser|C|hydrogenated vegetable oils and PEG; fatty acid source can vary|Usually vegetable-derived.|IID
+Caprylocaproyl polyoxylglycerides|Labrasol|Solubiliser|V|coconut / palm kernel MCT and PEG|Plant fatty acids.|IID
+Propylene glycol monocaprylate|Capryol|Solubiliser|V|coconut / palm fatty acids|Plant fatty acids.|IID
+Diethylene glycol monoethyl ether|Transcutol|Solvent|V|synthesis|Synthetic.|IID
+Benzyl benzoate|benzyl benzoate|Solvent|V|synthesis|Synthetic.|IID
+Ethyl oleate|ethyl oleate|Oil vehicle|C|oleic acid (plant or animal)|Ester of oleic acid.|IID
+Cyclodextrins (pharmaceutical)|hydroxypropyl betadex, sulfobutylether beta-cyclodextrin, Captisol|Solubiliser|V|starch|Enzymatic starch products.|IID
+Mannose / sucrose for lyophilisation|lyoprotectant|Stabiliser|V|plant sugars|Plant-derived.|IID
+Gelatin (oral dispersible film / gummy)|gummy vitamins|Gelling agent|N|bovine or porcine collagen|Most gummy vitamins use gelatin; pectin gummies are vegan.|SPS
+Shellac-coated probiotics|enteric shellac coating|Coating|N|lac insect|Insect resin.|SPS
+Vitamin D3 in fortified foods|cholecalciferol fortification|Fortificant|C|lanolin or lichen|Unless labelled vegan or lichen-derived, D3 comes from wool grease.|SPS,VSOC

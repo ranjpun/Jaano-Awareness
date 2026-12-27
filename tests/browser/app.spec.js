@@ -503,3 +503,29 @@ test("red-team: negations, hidden animal sources, unsafe OSM links and local ope
   expect(v.web).toBe("https://example.com/menu");
   expect(v.tokyoOpen).toBe(true);
 });
+
+test("Verified Index: EU additives, excipients and hidden sources with cited sources", async ({ page }) => {
+  await page.goto(`${appOrigin}/`);
+  const info = await page.evaluate(() => ({
+    vi: VERIFIED.length,
+    add: VERIFIED.filter(e => e.c === "add").length,
+    excip: VERIFIED.filter(e => e.c === "excip").length,
+    hidden: VERIFIED.filter(e => e.c === "hidden").length,
+    allSourced: VERIFIED.every(e => (e.sources || []).length >= 1),
+    e471: analyze("E471").worst, e476: analyze("E476").worst, lactitol: analyze("E966").worst, insulin: analyze("insulin").worst, omega: analyze("omega-3").worst
+  }));
+  expect(info.add).toBeGreaterThanOrEqual(300);
+  expect(info.excip).toBeGreaterThanOrEqual(200);
+  expect(info.hidden).toBeGreaterThanOrEqual(200);
+  expect(info.allSourced).toBe(true);
+  expect(info.e471).toBe("check");
+  expect(info.e476).toBe("vegan");
+  expect(info.lactitol).toBe("lacto");
+  expect(info.insulin).not.toBe("nonveg");
+  expect(info.omega).toBe("nonveg");
+  await page.getByRole("tab", { name: "Index" }).click();
+  await page.locator('#catchips [data-cat="vi"]').click();
+  const first = page.locator("#ilist .card").first();
+  await expect(first).toContainText("Verified ·");
+  await expect(first).toContainText("EU Reg. 1333/2008");
+});
