@@ -18,7 +18,24 @@ A single static page: no accounts, no analytics or ad trackers, no server of its
 
 **Alternatives:** 179 entries list vegetarian or vegan swaps. Examples: agar or pectin for gelatine, beet red for carmine, microbial rennet cheeses, algal omega-3, lichen D3, HPMC capsules, levothyroxine instead of pig thyroid, egg-free flu vaccines, and Priorix instead of gelatine-containing MMR.
 
-**Cheese is strict:** every cheese counts as non-vegetarian unless the label says microbial, vegetable or "suitable for vegetarians" rennet, because traditional rennet comes from slaughtered calves.
+**Cheese is strict:** every cheese counts as non-vegetarian unless the label or maker names a non-animal coagulant, because traditional rennet comes from slaughtered calves. A "vegetarian" or "suitable for vegetarians" claim on its own is not enough.
+
+**Cheese & whey rennet finder** (Guide tab, or the "Cheese rennet finder" tile) lists brands and cheeses worldwide by coagulant:
+
+| Class | Meaning | Verdict |
+|---|---|---|
+| Microbial rennet | Maker or label names a microbial enzyme (e.g. *Rhizomucor miehei*) | Lacto-vegetarian |
+| FPC | Fermentation-produced chymosin from genetically engineered microbes. Shown separately and never counted as microbial | Lacto-vegetarian, flagged |
+| Plant / thistle | Cardoon (*Cynara cardunculus*) coagulant | Lacto-vegetarian |
+| Acid-set | Paneer, chhena, quark: no rennet | Lacto-vegetarian |
+| Non-animal, type unspecified | "Non-animal" or "vegetarian rennet", with no word on microbial vs FPC | Lacto-vegetarian (type unknown) |
+| Mixed | Varies by product or dairy (e.g. Emmentaler AOP, Fonterra) | Check each product |
+| Animal | Required by the PDO specification (Parmigiano Reggiano, Grana Padano, Pecorino Romano) | Non-vegetarian |
+| Not confirmed | Only "rennet", "enzymes" or a vegetarian claim | Treat as non-veg |
+
+Each entry gives the products covered, any exceptions, the evidence level, a dated source, and where to buy it (brand site, search links for the main supermarkets in your country, and a nearby-shops map). A second list covers **whey**: sweet whey takes the coagulant of the cheese it came from, while acid whey and native (milk-filtered) whey involve no rennet. The scanner also shows a "Cheese coagulant" read-out for pasted labels.
+
+The data lives in `data/cheese-rennet.json`. Run `python3 tools/build-cheese-db.py` to rebuild both `data/cheese-rennet-database.xlsx` and the copy built into `index.html`. Sources are re-checked monthly.
 
 ## What comes first
 

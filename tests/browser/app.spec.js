@@ -443,3 +443,36 @@ test("restaurant distances convert between kilometres and miles without changing
   await expect(page.locator("#distance-unit")).toHaveValue("mi");
   await expect(page.locator("#radius option:checked")).toHaveText("1.9 mi");
 });
+
+test("Cheese rennet finder separates microbial, FPC and unconfirmed, and the scanner follows the evidence ladder", async ({ page }) => {
+  await page.goto(`${appOrigin}/`);
+  await page.locator('.tile', { hasText: "Cheese rennet finder" }).click();
+  const finder = page.locator("#cheesedb");
+  await expect(finder).toBeVisible();
+  await expect(finder.locator("#czlist")).toContainText("1. United States and Canada");
+  const cabot = finder.locator("#czlist .cz-card", { hasText: "Cabot Creamery" });
+  await expect(cabot).toContainText("Microbial rennet");
+  await expect(cabot).toContainText("Seriously Sharp Cheddar");
+  await expect(cabot).toContainText("Where to buy");
+  await finder.locator('[data-cz="fpc"]').click();
+  await expect(finder.locator("#czlist .cz-card")).toHaveCount(1);
+  await expect(finder.locator("#czlist")).toContainText("Tillamook");
+  await expect(finder.locator("#czwhey")).toContainText("Sweet whey");
+
+  // scanner: a vegetarian claim alone is not confirmation; microbial is; FPC is flagged separately
+  await page.locator('.tab[data-view="scan"]').click();
+  await page.fill("#scantext", "Pasteurised milk, salt, cheese cultures, rennet. Suitable for vegetarians.");
+  await page.keyboard.press("Control+Enter").catch(() => {});
+  await page.evaluate(() => runScan(document.querySelector("#scantext").value));
+  await expect(page.locator(".cz-scan")).toContainText("Not confirmed");
+  await page.evaluate(() => runScan("Cheddar cheese (milk, salt, cultures, microbial enzymes)"));
+  await expect(page.locator(".cz-scan")).toContainText("Microbial rennet");
+  await page.evaluate(() => runScan("Cheese (milk, salt, cultures, fermentation-produced chymosin)"));
+  await expect(page.locator(".cz-scan")).toContainText("FPC");
+
+  // search shows matching database cards
+  await page.locator('.tab[data-view="search"]').click();
+  await page.fill("#q", "Old Amsterdam");
+  await page.evaluate(() => runSearch("Old Amsterdam", {immediate:true}));
+  await expect(page.locator(".cz-insearch")).toContainText("Old Amsterdam");
+});
