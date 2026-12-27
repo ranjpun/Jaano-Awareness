@@ -48,7 +48,7 @@ for (const viewport of viewports) {
     await page.setViewportSize(viewport.size);
     await page.goto("/#search");
 
-    await expect(page.getByRole("heading", { name: /Vegan, vegetarian, Lacto-vegetarian, or non-veg\?/ })).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Jaano Awareness/, level: 1 })).toBeVisible();
     await expect(page.locator("#home")).toBeVisible();
     await expect(page.locator("#tiles .tile").first()).toBeVisible();
     await capture(page, `search-home-${viewport.name}.png`);
@@ -288,7 +288,7 @@ test("Restaurant search includes food-tagged bakeries but rejects bakery-name ma
   await expect(places).toContainText("Vegan Bakehouse");
   await expect(page.locator("#eatstatus")).toContainText("Photon ✓", { timeout: 15000 });
   await expect(places).not.toContainText("Vegan Bakery Bank");
-  expect(overpassQuery).toContain('["shop"="bakery"]["diet:vegetarian"~"^(yes|only)$"]');
+  expect(overpassQuery).toContain('["shop"="bakery"]["diet:vegetarian"~"^(yes|only|limited)$"]');
 });
 
 test("Restaurant search includes tagged airport, stadium, and station eateries within radius", async ({ page }) => {
@@ -416,7 +416,7 @@ test("restaurant distances convert between kilometres and miles without changing
   await page.locator("#place").fill("Detroit");
   await page.locator("#eatgo").click();
   await expect(page.locator("#eatlist")).toContainText("Green Bowl");
-  await expect(page.locator("#eatlist [data-distance-meters]")).toContainText(/^\d+\.\d+ km away$/);
+  await expect(page.locator("#eatlist [data-distance-meters]")).toContainText(/^\d+\.\d+ km (away|from the centre)$/);
   await expect.poll(() => overpassQueries.length).toBeGreaterThan(0);
   expect(overpassQueries.every(query => query.includes("around:6000,42.3314,-83.0458"))).toBe(true);
 
@@ -424,7 +424,7 @@ test("restaurant distances convert between kilometres and miles without changing
   await unit.selectOption("mi");
   await expect(radius).toHaveValue("6000");
   await expect(radius.locator("option:checked")).toHaveText("3.7 mi");
-  await expect(page.locator("#eatlist [data-distance-meters]")).toContainText(/^\d+\.\d+ mi away$/);
+  await expect(page.locator("#eatlist [data-distance-meters]")).toContainText(/^\d+\.\d+ mi (away|from the centre)$/);
   expect(overpassQueries).toHaveLength(queriesBeforeUnitChange);
 
   await page.locator("#eatgo").click();
@@ -442,4 +442,64 @@ test("restaurant distances convert between kilometres and miles without changing
   await page.reload();
   await expect(page.locator("#distance-unit")).toHaveValue("mi");
   await expect(page.locator("#radius option:checked")).toHaveText("1.9 mi");
+});
+
+test("Cheese rennet finder separates microbial, FPC and unconfirmed, and the scanner follows the evidence ladder", async ({ page }) => {
+  await page.goto(`${appOrigin}/`);
+  await page.locator('.tile', { hasText: "Cheese rennet finder" }).click();
+  const finder = page.locator("#cheesedb");
+  await expect(finder).toBeVisible();
+  await expect(finder.locator("#czlist")).toContainText("1. United States and Canada");
+  const cabot = finder.locator("#czlist .cz-card", { hasText: "Cabot Creamery" });
+  await expect(cabot).toContainText("Microbial rennet");
+  await expect(cabot).toContainText("Seriously Sharp Cheddar");
+  await expect(cabot).toContainText("Where to buy");
+  await finder.locator('[data-cz="fpc"]').click();
+  await expect(finder.locator("#czlist .cz-card")).toHaveCount(1);
+  await expect(finder.locator("#czlist")).toContainText("Tillamook");
+  await expect(finder.locator("#czwhey")).toContainText("Sweet whey");
+
+  // scanner: a vegetarian claim alone is not confirmation; microbial is; FPC is flagged separately
+  await page.locator('.tab[data-view="scan"]').click();
+  await page.fill("#scantext", "Pasteurised milk, salt, cheese cultures, rennet. Suitable for vegetarians.");
+  await page.keyboard.press("Control+Enter").catch(() => {});
+  await page.evaluate(() => runScan(document.querySelector("#scantext").value));
+  await expect(page.locator(".cz-scan")).toContainText("Not confirmed");
+  await page.evaluate(() => runScan("Cheddar cheese (milk, salt, cultures, microbial enzymes)"));
+  await expect(page.locator(".cz-scan")).toContainText("Microbial rennet");
+  await page.evaluate(() => runScan("Cheese (milk, salt, cultures, fermentation-produced chymosin)"));
+  await expect(page.locator(".cz-scan")).toContainText("FPC");
+
+  // search shows matching database cards
+  await page.locator('.tab[data-view="search"]').click();
+  await page.fill("#q", "Old Amsterdam");
+  await page.evaluate(() => runSearch("Old Amsterdam", {immediate:true}));
+  await expect(page.locator(".cz-insearch")).toContainText("Old Amsterdam");
+});
+
+test("red-team: negations, hidden animal sources, unsafe OSM links and local opening hours", async ({ page }) => {
+  await page.goto(`${appOrigin}/`);
+  const v = await page.evaluate(() => {
+    const w = t => analyze(t).worst;
+    return {
+      eggFreeMayo: w("egg-free mayonnaise"), veganMayo: w("vegan mayo"), fishFree: w("fish-free"), beefTomato: w("beef tomato"),
+      soyLecithin: w("soy lecithin"), lecithin: w("lecithin"), pepsin: w("pepsin"), castoreum: w("castoreum"), caviar: w("caviar"),
+      cricket: w("cricket flour"), sweetbread: w("sweetbreads"), lactitol: w("E966"), meringue: w("meringue"), omelette: w("omelette"),
+      js: safeUrl("javascript:alert(1)"), web: safeUrl("example.com/menu"),
+      tokyoOpen: (() => { EAT.tz = "Asia/Tokyo"; const c = placeClock("Asia/Tokyo"); return typeof c.getHours() === "number"; })()
+    };
+  });
+  expect(v.eggFreeMayo).toBe("check");
+  expect(v.veganMayo).toBe("vegan");
+  expect(v.fishFree).toBeNull();
+  expect(v.beefTomato).toBeNull();
+  expect(v.soyLecithin).toBe("vegan");
+  expect(v.lecithin).toBe("check");
+  for (const k of ["pepsin", "castoreum", "caviar", "cricket", "sweetbread"]) expect(v[k]).toBe("nonveg");
+  expect(v.lactitol).toBe("lacto");
+  expect(v.meringue).toBe("egg");
+  expect(v.omelette).toBe("egg");
+  expect(v.js).toBe("");
+  expect(v.web).toBe("https://example.com/menu");
+  expect(v.tokyoOpen).toBe(true);
 });

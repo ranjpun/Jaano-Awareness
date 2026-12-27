@@ -1,6 +1,6 @@
-# Ingredient Ledger
+# Jaano Awareness
 
-**Is it vegan, vegetarian, lacto-vegetarian or non-vegetarian?** Check any food, drink, ingredient, E-number, medicine or vaccine in seconds. You get the verdict and exactly how each ingredient is derived. The app also finds vegetarian restaurants and grocery stores anywhere in the world.
+*Formerly Jaano Awareness.* **Know what's in your food.** Is it vegan, vegetarian, lacto-vegetarian or non-vegetarian?** Check any food, drink, ingredient, E-number, medicine or vaccine in seconds. You get the verdict and exactly how each ingredient is derived. The app also finds vegetarian restaurants and grocery stores anywhere in the world.
 
 A single static page: no accounts, no analytics or ad trackers, no server of its own. (Web fonts load from Google Fonts; self-host them if you want zero third-party requests on page load.) It works offline for the built-in index and calls free public databases straight from your browser.
 
@@ -18,11 +18,28 @@ A single static page: no accounts, no analytics or ad trackers, no server of its
 
 **Alternatives:** 179 entries list vegetarian or vegan swaps. Examples: agar or pectin for gelatine, beet red for carmine, microbial rennet cheeses, algal omega-3, lichen D3, HPMC capsules, levothyroxine instead of pig thyroid, egg-free flu vaccines, and Priorix instead of gelatine-containing MMR.
 
-**Cheese is strict:** every cheese counts as non-vegetarian unless the label says microbial, vegetable or "suitable for vegetarians" rennet, because traditional rennet comes from slaughtered calves.
+**Cheese is strict:** every cheese counts as non-vegetarian unless the label or maker names a non-animal coagulant, because traditional rennet comes from slaughtered calves. A "vegetarian" or "suitable for vegetarians" claim on its own is not enough.
+
+**Cheese & whey rennet finder** (Guide tab, or the "Cheese rennet finder" tile) lists brands and cheeses worldwide by coagulant:
+
+| Class | Meaning | Verdict |
+|---|---|---|
+| Microbial rennet | Maker or label names a microbial enzyme (e.g. *Rhizomucor miehei*) | Lacto-vegetarian |
+| FPC | Fermentation-produced chymosin from genetically engineered microbes. Shown separately and never counted as microbial | Lacto-vegetarian, flagged |
+| Plant / thistle | Cardoon (*Cynara cardunculus*) coagulant | Lacto-vegetarian |
+| Acid-set | Paneer, chhena, quark: no rennet | Lacto-vegetarian |
+| Non-animal, type unspecified | "Non-animal" or "vegetarian rennet", with no word on microbial vs FPC | Lacto-vegetarian (type unknown) |
+| Mixed | Varies by product or dairy (e.g. Emmentaler AOP, Fonterra) | Check each product |
+| Animal | Required by the PDO specification (Parmigiano Reggiano, Grana Padano, Pecorino Romano) | Non-vegetarian |
+| Not confirmed | Only "rennet", "enzymes" or a vegetarian claim | Treat as non-veg |
+
+Each entry gives the products covered, any exceptions, the evidence level, a dated source, and where to buy it (brand site, search links for the main supermarkets in your country, and a nearby-shops map). A second list covers **whey**: sweet whey takes the coagulant of the cheese it came from, while acid whey and native (milk-filtered) whey involve no rennet. The scanner also shows a "Cheese coagulant" read-out for pasted labels.
+
+The data lives in `data/cheese-rennet.json`. Run `python3 tools/build-cheese-db.py` to rebuild both `data/cheese-rennet-database.xlsx` and the copy built into `index.html`. Sources are re-checked monthly.
 
 ## What comes first
 
-The **diet verdict** always comes first: vegan, vegetarian, lacto-vegetarian or non-vegetarian, with how each ingredient is made and whether an animal was killed. **Gluten and allergens** come second. For packaged food, the **Ledger health rating** (nutrition, processing and additives) is shown underneath as extra information.
+The **diet verdict** always comes first: vegan, vegetarian, lacto-vegetarian or non-vegetarian, with how each ingredient is made and whether an animal was killed. **Gluten and allergens** come second. For packaged food, the **Jaano health rating** (nutrition, processing and additives) is shown underneath as extra information.
 
 ## Gluten-free and allergens
 
@@ -30,7 +47,7 @@ The **diet verdict** always comes first: vegan, vegetarian, lacto-vegetarian or 
 - **The 14 allergens** that EU labels must declare (Regulation (EU) 1169/2011, Annex II; this also covers the US "Big 9"). They are read from the product's declared allergens and traces (Open Food Facts) and from a scan of the ingredient text. The legal exemptions are applied: wheat glucose syrups and maltodextrin, fully refined soya oil, distilled spirits, and fish gelatine used as a fining agent.
 - **My profile** (top right): choose your diet, *I avoid gluten*, and your allergens. Every result then warns "Contains your allergen" or "May contain your allergen". It is saved in your browser only.
 
-## Ledger health rating (our own, evidence-based)
+## Jaano health rating (our own, evidence-based)
 
 For packaged food, a rating out of 100 built from published standards. Each part is weighted by how strong the peer-reviewed evidence behind it is:
 
@@ -133,3 +150,10 @@ Or from a terminal: `npx wrangler pages deploy . --project-name ingredient-ledge
 - Not medical, religious or allergy advice. Never skip a prescribed medicine or vaccine on this basis; ask your pharmacist for an alternative.
 
 Data © Open Food Facts contributors (ODbL), © OpenStreetMap contributors (ODbL), USDA FoodData Central (public domain), openFDA / NLM (public domain), TheMealDB, Wikipedia (CC BY-SA). Code: GPL-3.0 (see LICENSE).
+
+## Design (v5, Jaano Awareness)
+
+- **Name and logo:** "Jaano" is Hindi for "know". The logo is a leaf under a magnifying glass, with a lotus (`icons/logo.svg`; app icons in `icons/`).
+- **One scrolling page:** hero (logo, search, three quick actions) → three steps → Label checker → Find food → Guide (with the cheese & whey rennet finder) → Ingredient index. The header links jump to each section and light up as you scroll.
+- **Diet switch in the header** (Vegan · Vegetarian · Lacto-veg) on wide screens. It's the same setting as the profile dialog.
+- Calm green palette with Inter type, and dark mode kept.
