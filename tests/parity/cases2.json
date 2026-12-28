@@ -1,0 +1,13 @@
+[["honeydew melon",[null,"vegan"]],["chickpeas",[null,"vegan"]],["nutmeg",[null,"vegan"]],["butterscotch",[null,"lacto","check"]],["coconut",[null,"vegan"]],
+ ["marshmallow",["nonveg","check"]],["jelly beans",["nonveg","check",null]],["gummy bears",["nonveg","check"]],["pesto",["nonveg","check","lacto"]],["naan",["check","lacto","egg"]],
+ ["cod liver oil",["nonveg"]],["bone broth",["nonveg"]],["E471 (vegetable)",["vegan","check"]],["vegetable glycerin",["vegan","check"]],["E422 (vegetable origin)",["vegan","check"]],
+ ["mono- and diglycerides (from palm oil)",["vegan","check"]],["sugar (cane)",[null,"check","vegan"]],["white sugar",[null,"check","vegan"]],["brown sugar",[null,"check","vegan"]],
+ ["red 40",[null,"vegan","check"]],["E129",["vegan","check"]],["E904 shellac",["nonveg","check"]],["beeswax (E901)",["veg"]],["carnauba wax",["vegan"]],
+ ["anchovy-free",[null,"vegan"]],["gelatin-free",[null,"vegan"]],["no gelatine",[null,"vegan"]],["contains no egg",[null,"vegan"]],["egg replacer",["vegan",null]],
+ ["lactose-free milk",["lacto"]],["dairy-free cheese (coconut oil, starch)",[null,"vegan"]],["vegan cheese",["vegan",null]],["cheese",["nonveg","check"]],["mozzarella",["nonveg","check"]],
+ ["ricotta",["nonveg","check","lacto"]],["cream cheese",["lacto","check","nonveg"]],["cottage cheese",["lacto","check","nonveg"]],["whey protein isolate",["lacto","check"]],
+ ["vitamin A palmitate",["check","vegan",null]],["omega-3 (algal oil)",["vegan",null]],["algal oil",["vegan",null]],["E160d lycopene",["vegan","check"]],["E120-free",[null,"vegan"]],
+ ["chicken-free",[null,"vegan"]],["meat-free sausages",[null,"vegan","check"]],["veggie burger",[null,"vegan","check","egg"]],["plant-based burger",[null,"vegan","check"]],
+ ["Quorn",["egg","check"]],["egg noodles",["egg"]],["rice noodles",[null,"vegan"]],["glucose syrup",[null,"vegan"]],["maltodextrin",[null,"vegan"]],["yeast extract",["vegan",null]],
+ ["Worcestershire sauce (vegan)",["vegan","check","nonveg"]],["fish sauce (vegan)",["vegan","check","nonveg"]],["lamb's lettuce",[null,"vegan"]],["turkey berry",[null,"vegan"]],["duck sauce",[null,"vegan","check"]],
+ ["cream",["lacto"]],["sour cream",["lacto"]],["ice cream",["lacto","check","egg"]],["kulfi",["lacto"]],["custard powder",["check","vegan","lacto"]],["custard",["egg","lacto","check"]]]

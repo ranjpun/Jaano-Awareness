@@ -529,3 +529,23 @@ test("Verified Index: EU additives, excipients and hidden sources with cited sou
   await expect(first).toContainText("Verified ·");
   await expect(first).toContainText("EU Reg. 1333/2008");
 });
+
+test("label engine: Rust/WebAssembly on the built site, JavaScript fallback otherwise, same answers", async ({ page }) => {
+  await page.goto(`${appOrigin}/`);
+  if (process.env.EXPECT_RUST) {
+    await expect(page.locator("#engineinfo")).toContainText("Rust", { timeout: 15000 });
+    expect(await page.evaluate(() => ENGINE.name)).toBe("rust");
+  } else {
+    await page.waitForTimeout(800);
+    await expect(page.locator("#engineinfo")).toContainText(/JavaScript|Rust/);
+  }
+  const r = await page.evaluate(() => ({
+    worst: analyze("Wheat flour, sugar, gelatine, whey powder (milk), E120").worst,
+    veg: analyze("milk, salt, microbial rennet").worst,
+    coag: coagulantInfo("milk, fermentation-produced chymosin").cls,
+    open: openNow("Mo-Sa 18:00-02:00; Su off", { getDay: () => 0, getHours: () => 1, getMinutes: () => 0 }),
+    url: safeUrl("javascript:alert(1)"),
+    place: classifyPlace({ cuisine: "indian;vegetarian" })
+  }));
+  expect(r).toEqual({ worst: "nonveg", veg: "lacto", coag: "fpc", open: true, url: "", place: "veg_only" });
+});

@@ -107,7 +107,25 @@ Not used: Edamam, API Ninjas, FatSecret and RapidAPI need sign-up. wger re-publi
 
 ## Run it
 
-Open `index.html` in a browser. That's it.
+Open `index.html` in a browser. That's it: it runs on its built-in JavaScript engine.
+
+## Built in Rust
+
+The engine and the build are Rust (a Cargo workspace in `rust/`):
+
+- **`rust/jaano-core`**: the verdict engine. Text normalisation, the negation and compound-word rules, the keyword scanner (longest term first), the six diet classes, the strict cheese-rennet rule and the coagulant evidence ladder, plus opening hours, place classes and safe links for the map.
+- **`rust/jaano-wasm`**: WebAssembly bindings. The page loads `pkg/jaano_wasm.js`, checks on the visitor's device that Rust and JavaScript give the same answers, then lets Rust read every label. If WebAssembly isn't available, the JavaScript engine carries on.
+- **`rust/jaano-build`**: the site builder. `verified` rebuilds the Verified Index, `cheese` rebuilds the cheese workbook (`rust_xlsxwriter`), `site` assembles `dist/`. Its output is byte-identical to the old Python builders it replaced.
+
+```sh
+cargo test --workspace                       # unit tests + parity with the JavaScript engine
+cargo run -p jaano-build -- verified         # Verified Index → data/ and index.html
+cargo run -p jaano-build -- cheese           # cheese database → xlsx and index.html
+wasm-pack build rust/jaano-wasm --release --target web --out-dir ../../pkg --no-typescript
+cargo run -p jaano-build -- site             # dist/ = the deployable site
+```
+
+The parity fixtures in `rust/jaano-core/tests/fixtures/` come from `tools/export-parity.js`, which runs the page in a headless browser over 268 labels (`tests/parity/`), 637 opening-hours cases, link and place checks. The Rust engine must match all of them. `.github/workflows/pages.yml` runs the tests, builds the WebAssembly, runs the browser tests against the built site and deploys it.
 
 ## Browser screenshots
 
@@ -131,7 +149,7 @@ inspect the captured images.
 
 ## Deploy
 
-**GitHub Pages:** in the repo, go to Settings → Pages → *Deploy from a branch* → `main` / root. The site appears at `https://<user>.github.io/ingredient-ledger/`.
+**GitHub Pages (with the Rust engine):** in the repo, go to Settings → Pages → Build and deployment → Source: *GitHub Actions*. Every push to `main` then runs `.github/workflows/pages.yml`, which tests, compiles the Rust engine to WebAssembly and publishes `dist/`. The site appears at `https://<user>.github.io/ingredient-ledger/`. (With *Deploy from a branch* the site still works, on the JavaScript engine.)
 
 **Cloudflare Pages (recommended):** in the Cloudflare dashboard, go to Workers & Pages → Create → Pages → *Connect to Git* and pick this repo. Set build command to *(none)* and output directory to `/`. Cloudflare also runs `functions/api/proxy.js`, which relays the few allow-listed APIs that browsers can't call directly (for example DailyMed, Fruityvice, and USDA) and caches them for an hour. A visitor-entered USDA key is included in USDA request URLs; if a direct request fails, the site may retry through `/api/proxy`, whose request URL contains the key.
 
@@ -153,7 +171,7 @@ Data © Open Food Facts contributors (ODbL), © OpenStreetMap contributors (ODbL
 
 ## Design (v5, Jaano Awareness)
 
-- **Name and logo:** "Jaano" is Hindi for "know". The logo is a leaf under a magnifying glass, with a lotus (`icons/logo.svg`; app icons in `icons/`).
+- **Name and logo:** "Jaano" is Hindi for "know". The logo is a leaf under a gold magnifying glass that enlarges its veins, with a pink lotus, composed from photographs (`icons/logo-*.png`; favicon, app and maskable icons in `icons/`).
 - **One scrolling page:** hero (logo, search, three quick actions) → three steps → Label checker → Find food → Guide (with the cheese & whey rennet finder) → Ingredient index. The header links jump to each section and light up as you scroll.
 - **Diet switch in the header** (Vegan · Vegetarian · Lacto-veg) on wide screens. It's the same setting as the profile dialog.
 - Calm green palette with Inter type, and dark mode kept.
@@ -166,4 +184,4 @@ Data © Open Food Facts contributors (ODbL), © OpenStreetMap contributors (ODbL
 - **292 medicine excipients and vaccine components**, sourced from NHS SPS, UKMi, the EMA excipients annex, the FDA Inactive Ingredient Database, UKHSA, the CDC Pink Book and the Gloucestershire NHS drugs-of-animal-origin guide.
 - **203 hidden-source ingredients**: natural flavourings, finings, bone char, gelatine desserts, fish sauces and the like, sourced from the VRG Guide to Food Ingredients, 21 CFR 101.22 and EU Reg. 1334/2008.
 
-Where Open Food Facts and this index disagree, the stricter verdict is used. Edit the TSV files in `tools/verified/`, then run `python3 tools/build-verified.py`. That writes `data/verified-index.json` and inlines the index into `index.html`.
+Where Open Food Facts and this index disagree, the stricter verdict is used. Edit the TSV files in `tools/verified/`, then run `cargo run -p jaano-build -- verified`. That writes `data/verified-index.json` and inlines the index into `index.html`.

@@ -15,8 +15,9 @@
 <meta name="theme-color" content="#f3f5f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1411" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -889,7 +890,7 @@ h1,h2,h3,h4,.pagehead h2,.rsec h2,.vbanner h3,.method h2,.step__txt h3,.tile.fea
 .top{background:var(--band);border-bottom:1px solid var(--line-soft)}
 .top__in{max-width:1180px}
 .brand{gap:10px}
-.brand .logo{width:40px;height:40px;border-radius:0;background:none;display:block}
+.brand .logo{width:44px;height:44px;border-radius:0;background:none;display:block}
 .brand b{font-family:var(--sans);font-weight:600;font-size:19px;letter-spacing:-.01em;color:var(--brand)}
 .brand b span{color:var(--brand-2)}
 .tabs{gap:4px;margin-left:var(--s5,22px)}
@@ -910,7 +911,7 @@ h1,h2,h3,h4,.pagehead h2,.rsec h2,.vbanner h3,.method h2,.step__txt h3,.tile.fea
   background:radial-gradient(120% 90% at 50% 0%, #e4efe6 0%, #eef3ee 45%, #f2f5f1 100%);box-shadow:var(--shadow)}
 :root[data-theme="dark"] .hero.herocard{background:radial-gradient(120% 90% at 50% 0%, #1c2b21 0%, #151c17 60%, #131814 100%)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero.herocard{background:radial-gradient(120% 90% at 50% 0%, #1c2b21 0%, #151c17 60%, #131814 100%)}}
-.herologo{display:block;margin:0 auto 10px;width:clamp(104px,13vw,150px);height:auto;filter:drop-shadow(0 14px 18px rgba(25,60,35,.22))}
+.herologo{display:block;margin:0 auto 8px;width:clamp(132px,16vw,196px);height:auto;filter:drop-shadow(0 10px 14px rgba(25,60,35,.14))}
 .herocount{margin:0 0 10px;font-size:14px;color:var(--dim)}
 .hero h1{font-family:var(--sans);font-weight:700;font-size:clamp(38px,5.6vw,56px);line-height:1.05;letter-spacing:-.025em;color:var(--brand);margin:0 auto 14px;max-width:none}
 .hero h1 span{color:var(--brand-2)}
@@ -1010,7 +1011,7 @@ h1,h2,h3,h4,.pagehead h2,.rsec h2,.vbanner h3,.method h2,.step__txt h3,.tile.fea
 <header class="top">
   <div class="wrap top__in">
     <a class="brand" href="#search" aria-label="Jaano Awareness home">
-      <img class="logo" src="icons/logo.svg" alt="" width="40" height="40">
+      <img class="logo" src="icons/logo-64.png" srcset="icons/logo-64.png 1x, icons/logo-128.png 2x" alt="" width="40" height="40">
       <b>Jaano <span>Awareness</span></b>
     </a>
     <nav class="tabs" role="tablist" aria-label="Sections">
@@ -1060,7 +1061,7 @@ h1,h2,h3,h4,.pagehead h2,.rsec h2,.vbanner h3,.method h2,.step__txt h3,.tile.fea
 <section class="view" id="view-search">
   <div class="wrap">
     <div class="hero herocard">
-      <img class="herologo" src="icons/logo.svg" alt="Jaano Awareness logo: a leaf under a magnifying glass, with a lotus" width="150" height="150">
+      <img class="herologo" src="icons/logo-256.png" srcset="icons/logo-256.png 1x, icons/logo-512.png 2x" alt="Jaano Awareness logo: a green leaf under a gold magnifying glass that enlarges its veins, with a pink lotus" width="196" height="196" fetchpriority="high">
       <p class="herocount"><span class="n-entries">332</span> ingredients in the ledger · live product, medicine and recipe data</p>
       <h1>Jaano <span>Awareness</span></h1>
       <p class="lede">Know what's in your food: vegan, vegetarian, lacto-vegetarian or non-vegetarian.</p>
@@ -1472,9 +1473,10 @@ h1,h2,h3,h4,.pagehead h2,.rsec h2,.vbanner h3,.method h2,.step__txt h3,.tile.fea
 <footer class="foot">
   <div class="wrap foot__grid">
     <div class="foot__brand">
-      <b><img src="icons/logo.svg" alt="" width="28" height="28"> Jaano Awareness</b>
+      <b><img src="icons/logo-64.png" srcset="icons/logo-64.png 1x, icons/logo-128.png 2x" alt="" width="28" height="28" loading="lazy"> Jaano Awareness</b>
       <p>An independent reference for what is in your food, drink and medicine, and where it came from.</p>
       <p class="foot__meta" id="built"></p>
+      <p class="foot__meta" id="engineinfo" title="Which engine reads labels on this device">Engine: JavaScript</p>
     </div>
     <nav class="foot__col" aria-label="Footer"><h4>Use</h4><a href="#search">Search</a><a href="#scan">Label checker</a><a href="#eat">Find food</a><a href="#index">Ingredient index</a><a href="#guide">Field guide</a></nav>
     <div class="foot__col"><h4>Data</h4><p>Open Food Facts, USDA FoodData Central, openFDA and DailyMed, OpenStreetMap, Wikidata and Wikipedia. Each result names its source.</p><a href="https://github.com/ranjpun/ingredient-ledger" target="_blank" rel="noopener">Source code, GPL-3.0 ↗</a></div>
@@ -4298,6 +4300,41 @@ $("#qgo").addEventListener("click", () => { const v = $("#q").value.trim(); if(v
 { const h = location.hash.slice(1) || "search";
   showView(h, {noHash:true, noScroll:true, noFocus:true});
   if(h !== "search" && VIEWS.includes(h)) requestAnimationFrame(() => showView(h, {noHash:true, noFocus:true})); }
+
+/* ====================================================================== RUST ENGINE
+   The label scanner, diet classes, cheese coagulant rules, opening hours and link checks are written
+   in Rust (rust/jaano-core) and compiled to WebAssembly (pkg/, built by GitHub Actions). The page
+   starts on the JavaScript engine above, loads the Rust one in the background, checks that both give
+   the same answers on this device, then switches. If WebAssembly is unavailable, or pkg/ is missing
+   (opening index.html straight from a folder), the JavaScript engine simply stays in charge. */
+const ENGINE_V = /*ENGINE_V*/"dev"/*ENGINE_V_END*/;
+const ENGINE = {name:"js", version:""};
+(async function loadRustEngine(){
+  if(typeof WebAssembly !== "object" || location.protocol === "file:") return;
+  try{
+    const q = "?v=" + encodeURIComponent(ENGINE_V);
+    const m = await import("./pkg/jaano_wasm.js" + q);
+    await m.default({module_or_path: new URL("pkg/jaano_wasm_bg.wasm" + q, document.baseURI)});
+    const ledger = JSON.stringify(DATA.map(e => ({n:e.n, kw:e.kw || [], v:e.v || "", g:e.g || "", o:e.o, s:e.s, c:e.c, eo:e.eo, ch:e.ch, chv:e.chv})));
+    const eng = new m.Engine(ledger);
+    /* self-check before switching: same classes for every entry, same hits on a probe set */
+    const ks = JSON.parse(eng.klasses());
+    const probe = ["gelatine, sugar, carmine (E120)", "Milk, salt, microbial rennet, whey", "egg-free vegan mayo, no milk", "fish sauce (anchovy)", "honey, beeswax, lanolin", "paneer (milk, citric acid)", "Lamb's lettuce, beefsteak tomato, cocoa butter"];
+    const same = ks.length === DATA.length && ks.every((k, i) => k === DATA[i].k) &&
+      probe.every(t => JSON.stringify(Array.from(eng.scan(t))) === JSON.stringify(scanText(t).map(e => e.i)) &&
+        (m.coagulant(t) ? JSON.parse(m.coagulant(t)).cls : null) === ((coagulantInfo(t) || {}).cls || null));
+    if(!same){ console.warn("Jaano: the Rust engine disagreed with the JavaScript engine on this device; staying on JavaScript."); return; }
+    scanText = text => text ? Array.from(eng.scan(String(text)), i => DATA[i]) : [];
+    splitIngredients = text => JSON.parse(m.split_ingredients(String(text)));
+    coagulantInfo = text => { const j = m.coagulant(String(text || "")); return j ? JSON.parse(j) : null; };
+    safeUrl = u => m.safe_url(String(u || ""));
+    openNow = (oh, d) => { if(!oh) return null; d = d || placeClock(EAT.tz); const r = m.open_now(String(oh), d.getDay(), d.getHours(), d.getMinutes()); return r < 0 ? null : r === 1; };
+    classifyPlace = t => m.classify_place(t["diet:vegan"] || "", t["diet:vegetarian"] || "", t.cuisine || "") || null;
+    ENGINE.name = "rust"; ENGINE.version = m.version();
+    document.documentElement.dataset.engine = "rust";
+    const ei = $("#engineinfo"); if(ei) ei.textContent = "Engine: Rust · WebAssembly v" + ENGINE.version;
+  }catch(err){ /* no pkg/ or no WebAssembly: the JavaScript engine carries on */ }
+})();
 </script>
 </body>
 </html>
