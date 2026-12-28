@@ -1,0 +1,82 @@
+name: Build (Rust) and deploy to GitHub Pages
+
+# Tests the Rust engine, compiles it to WebAssembly, assembles the site with the Rust builder,
+# runs the browser tests against the built site, and (on main) publishes it to GitHub Pages.
+# One-time setting: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rust toolchain with the WebAssembly target
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Rust tests (engine unit tests + parity with the JavaScript engine)
+        run: cargo test --workspace --locked
+
+      - name: Install wasm-pack
+        uses: taiki-e/install-action@v2
+        with:
+          tool: wasm-pack
+
+      - name: Compile the engine to WebAssembly
+        run: wasm-pack build rust/jaano-wasm --release --target web --out-dir ../../pkg --no-typescript
+
+      - name: Check the data builders leave the committed files unchanged
+        run: |
+          cargo run -q -p jaano-build --release --locked -- cheese
+          cargo run -q -p jaano-build --release --locked -- verified --date "$(jq -r .built data/verified-index.json)"
+          git diff --stat --exit-code -- index.html data/verified-index.json data/cheese-rennet.json
+
+      - name: Assemble the site
+        run: cargo run -q -p jaano-build --release --locked -- site --out dist
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Browser tests against the built site (Rust engine)
+        env:
+          SITE_ROOT: dist
+          EXPECT_RUST: "1"
+        run: npx playwright test
+
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

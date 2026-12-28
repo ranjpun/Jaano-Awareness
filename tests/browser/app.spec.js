@@ -503,3 +503,49 @@ test("red-team: negations, hidden animal sources, unsafe OSM links and local ope
   expect(v.web).toBe("https://example.com/menu");
   expect(v.tokyoOpen).toBe(true);
 });
+
+test("Verified Index: EU additives, excipients and hidden sources with cited sources", async ({ page }) => {
+  await page.goto(`${appOrigin}/`);
+  const info = await page.evaluate(() => ({
+    vi: VERIFIED.length,
+    add: VERIFIED.filter(e => e.c === "add").length,
+    excip: VERIFIED.filter(e => e.c === "excip").length,
+    hidden: VERIFIED.filter(e => e.c === "hidden").length,
+    allSourced: VERIFIED.every(e => (e.sources || []).length >= 1),
+    e471: analyze("E471").worst, e476: analyze("E476").worst, lactitol: analyze("E966").worst, insulin: analyze("insulin").worst, omega: analyze("omega-3").worst
+  }));
+  expect(info.add).toBeGreaterThanOrEqual(300);
+  expect(info.excip).toBeGreaterThanOrEqual(200);
+  expect(info.hidden).toBeGreaterThanOrEqual(200);
+  expect(info.allSourced).toBe(true);
+  expect(info.e471).toBe("check");
+  expect(info.e476).toBe("vegan");
+  expect(info.lactitol).toBe("lacto");
+  expect(info.insulin).not.toBe("nonveg");
+  expect(info.omega).toBe("nonveg");
+  await page.getByRole("tab", { name: "Index" }).click();
+  await page.locator('#catchips [data-cat="vi"]').click();
+  const first = page.locator("#ilist .card").first();
+  await expect(first).toContainText("Verified ·");
+  await expect(first).toContainText("EU Reg. 1333/2008");
+});
+
+test("label engine: Rust/WebAssembly on the built site, JavaScript fallback otherwise, same answers", async ({ page }) => {
+  await page.goto(`${appOrigin}/`);
+  if (process.env.EXPECT_RUST) {
+    await expect(page.locator("#engineinfo")).toContainText("Rust", { timeout: 15000 });
+    expect(await page.evaluate(() => ENGINE.name)).toBe("rust");
+  } else {
+    await page.waitForTimeout(800);
+    await expect(page.locator("#engineinfo")).toContainText(/JavaScript|Rust/);
+  }
+  const r = await page.evaluate(() => ({
+    worst: analyze("Wheat flour, sugar, gelatine, whey powder (milk), E120").worst,
+    veg: analyze("milk, salt, microbial rennet").worst,
+    coag: coagulantInfo("milk, fermentation-produced chymosin").cls,
+    open: openNow("Mo-Sa 18:00-02:00; Su off", { getDay: () => 0, getHours: () => 1, getMinutes: () => 0 }),
+    url: safeUrl("javascript:alert(1)"),
+    place: classifyPlace({ cuisine: "indian;vegetarian" })
+  }));
+  expect(r).toEqual({ worst: "nonveg", veg: "lacto", coag: "fpc", open: true, url: "", place: "veg_only" });
+});

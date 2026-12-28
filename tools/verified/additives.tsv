@@ -1,0 +1,334 @@
+# EU Union list of food additives (Reg. (EC) 1333/2008 Annex II; specifications Reg. (EU) 231/2012)
+# code | name | function | verdict (V vegan, C needs checking, L lacto, G vegetarian no dairy, E egg, N non-veg) | sources (plant/synthetic/animal) | how it's made
+E100|Curcumin|Colour|V|turmeric rhizome (Curcuma longa)|Solvent extraction of ground turmeric, then crystallisation of the yellow pigment curcumin.
+E101|Riboflavins (riboflavin, riboflavin-5'-phosphate)|Colour|C|microbial fermentation or chemical synthesis|Vitamin B2 made by fermentation (Bacillus subtilis, Ashbya gossypii) or synthesis; the phosphate is made by phosphorylating riboflavin. Almost always vegan today, but Open Food Facts flags it as possibly animal-derived (historically from milk or liver), so it is kept as Needs checking.
+E102|Tartrazine|Colour|V|chemical synthesis|Synthetic azo dye made from petrochemical intermediates.
+E104|Quinoline Yellow|Colour|V|chemical synthesis|Synthetic dye made by sulphonating quinophthalone.
+E110|Sunset Yellow FCF / Orange Yellow S|Colour|V|chemical synthesis|Synthetic azo dye.
+E120|Cochineal, carminic acid, carmines|Colour|N|female cochineal insects (Dactylopius coccus)|Dried insect bodies are crushed and extracted with water or alcohol; carmine is the aluminium lake of carminic acid. Tens of thousands of insects per kilogram.
+E122|Azorubine / Carmoisine|Colour|V|chemical synthesis|Synthetic azo dye.
+E123|Amaranth|Colour|V|chemical synthesis|Synthetic azo dye (not the amaranth plant).
+E124|Ponceau 4R / Cochineal Red A|Colour|V|chemical synthesis|Synthetic azo dye; despite the name 'Cochineal Red A' it contains no insects.
+E127|Erythrosine|Colour|V|chemical synthesis|Synthetic iodinated xanthene dye.
+E129|Allura Red AC|Colour|V|chemical synthesis|Synthetic azo dye (Red 40 in the US).
+E131|Patent Blue V|Colour|V|chemical synthesis|Synthetic triarylmethane dye.
+E132|Indigotine / Indigo carmine|Colour|V|chemical synthesis|Sulphonated synthetic indigo; 'carmine' in the name has nothing to do with insects.
+E133|Brilliant Blue FCF|Colour|V|chemical synthesis|Synthetic triarylmethane dye.
+E140|Chlorophylls and chlorophyllins|Colour|V|grass, lucerne (alfalfa), nettles|Solvent extraction of green plants; chlorophyllins are made by saponifying the extract.
+E141|Copper complexes of chlorophylls and chlorophyllins|Colour|V|grass, lucerne, nettles plus copper salts|Copper is added to plant chlorophyll extract to stabilise the green colour.
+E142|Green S|Colour|V|chemical synthesis|Synthetic triarylmethane dye.
+E150a|Plain caramel|Colour|V|sugars (glucose, sucrose)|Controlled heating of food-grade carbohydrates.
+E150b|Caustic sulphite caramel|Colour|V|sugars with sulphite compounds|Sugars heated with sulphite reactants.
+E150c|Ammonia caramel|Colour|V|sugars with ammonium compounds|Sugars heated with ammonium compounds.
+E150d|Sulphite ammonia caramel|Colour|V|sugars with sulphite and ammonium compounds|Sugars heated with both sulphite and ammonium compounds (cola colour).
+E151|Brilliant Black BN / Black PN|Colour|V|chemical synthesis|Synthetic azo dye.
+E153|Vegetable carbon|Colour|V|wood, cellulose, peat, coconut and other plant shells|Plant material carbonised at high temperature; the EU specification allows only vegetable sources (not bone char).
+E155|Brown HT|Colour|V|chemical synthesis|Synthetic azo dye.
+E160a|Carotenes (mixed carotenes, beta-carotene, Blakeslea trispora, algal carotenes)|Colour|C|carrots, palm oil, algae (Dunaliella), fungus (Blakeslea trispora) or synthesis|Extracted from plants or algae, fermented, or synthesised. Some colour preparations are sold as gelatine beadlets, which the label may not show.
+E160b(i)|Annatto, bixin|Colour|V|seeds of the achiote tree (Bixa orellana)|Solvent or oil extraction of the seed coat.
+E160b(ii)|Annatto, norbixin|Colour|V|seeds of the achiote tree (Bixa orellana)|Alkaline aqueous extraction of the seed coat.
+E160c|Paprika extract, capsanthin, capsorubin|Colour|V|red pepper pods (Capsicum annuum)|Solvent extraction of ground paprika.
+E160d|Lycopene|Colour|V|tomatoes, fungus (Blakeslea trispora) or synthesis|Extracted from tomatoes, fermented or synthesised.
+E160e|Beta-apo-8'-carotenal (C30)|Colour|V|chemical synthesis|Synthetic carotenoid; may be sold in gelatine beadlets.
+E161b|Lutein|Colour|V|marigold petals (Tagetes erecta)|Solvent extraction of marigold flowers.
+E161g|Canthaxanthin|Colour|V|chemical synthesis|Synthetic carotenoid; formulations can use gelatine as carrier.
+E162|Beetroot Red, betanin|Colour|V|red beetroot|Pressed juice or extract of beetroot.
+E163|Anthocyanins|Colour|V|grape skins, black carrot, red cabbage, elderberry and other fruit and vegetables|Water or acidified extraction of coloured plant material.
+E170|Calcium carbonate|Colour / acidity regulator|V|limestone and other mineral sources|Ground limestone or precipitated calcium carbonate; the EU specification is mineral, not from shells or bone.
+E171|Titanium dioxide (no longer authorised in EU food from 2022)|Colour|V|mineral (ilmenite, rutile)|Purified mineral pigment. Removed from the EU list by Reg. (EU) 2022/63; still allowed in medicines and in some non-EU countries.
+E172|Iron oxides and hydroxides|Colour|V|synthetic mineral pigments|Precipitated iron oxides.
+E173|Aluminium|Colour|V|metal|Metal powder for surface decoration of sugar confectionery.
+E174|Silver|Colour|V|metal|Metal leaf or powder for decoration. Traditional Indian 'varak' silver leaf was once beaten between layers of animal gut; most is now beaten between paper or plastic.
+E175|Gold|Colour|V|metal|Metal leaf or powder for decoration.
+E180|Litholrubine BK|Colour|V|chemical synthesis|Synthetic azo pigment for cheese rind only.
+E200|Sorbic acid|Preservative|V|chemical synthesis|Synthesised from ketene and crotonaldehyde.
+E202|Potassium sorbate|Preservative|V|chemical synthesis|Potassium salt of synthetic sorbic acid.
+E210|Benzoic acid|Preservative|V|chemical synthesis|Oxidation of toluene.
+E211|Sodium benzoate|Preservative|V|chemical synthesis|Sodium salt of benzoic acid.
+E212|Potassium benzoate|Preservative|V|chemical synthesis|Potassium salt of benzoic acid.
+E213|Calcium benzoate|Preservative|V|chemical synthesis|Calcium salt of benzoic acid.
+E214|Ethyl p-hydroxybenzoate|Preservative|V|chemical synthesis|Ester of p-hydroxybenzoic acid (paraben).
+E215|Sodium ethyl p-hydroxybenzoate|Preservative|V|chemical synthesis|Sodium salt of ethylparaben.
+E218|Methyl p-hydroxybenzoate|Preservative|V|chemical synthesis|Methylparaben.
+E219|Sodium methyl p-hydroxybenzoate|Preservative|V|chemical synthesis|Sodium salt of methylparaben.
+E220|Sulphur dioxide|Preservative|V|chemical synthesis|Burning sulphur or roasting sulphide ores.
+E221|Sodium sulphite|Preservative|V|chemical synthesis|Sulphur dioxide reacted with sodium hydroxide or carbonate.
+E222|Sodium hydrogen sulphite|Preservative|V|chemical synthesis|Sulphite salt.
+E223|Sodium metabisulphite|Preservative|V|chemical synthesis|Sulphite salt.
+E224|Potassium metabisulphite|Preservative|V|chemical synthesis|Sulphite salt.
+E226|Calcium sulphite|Preservative|V|chemical synthesis|Sulphite salt.
+E227|Calcium hydrogen sulphite|Preservative|V|chemical synthesis|Sulphite salt.
+E228|Potassium hydrogen sulphite|Preservative|V|chemical synthesis|Sulphite salt.
+E234|Nisin|Preservative|C|bacterial fermentation (Lactococcus lactis)|Antimicrobial peptide made by fermentation; the growth medium is often milk-based, so it may be dairy-derived. Ask the maker if you avoid dairy.
+E235|Natamycin|Preservative|V|bacterial fermentation (Streptomyces natalensis)|Antifungal produced by fermentation.
+E239|Hexamethylene tetramine|Preservative|V|chemical synthesis|Made from formaldehyde and ammonia (Provolone cheese only).
+E242|Dimethyl dicarbonate|Preservative|V|chemical synthesis|Synthetic; breaks down in drinks.
+E243|Ethyl lauroyl arginate|Preservative|V|chemical synthesis from lauric acid (coconut/palm) and arginine|Esterification of arginine with ethanol and lauric acid.
+E249|Potassium nitrite|Preservative|V|chemical synthesis|Mineral salt used in curing meat (the additive itself is vegan).
+E250|Sodium nitrite|Preservative|V|chemical synthesis|Mineral salt used in curing meat.
+E251|Sodium nitrate|Preservative|V|mineral or synthesis|Mineral salt.
+E252|Potassium nitrate|Preservative|V|mineral or synthesis|Mineral salt (saltpetre).
+E260|Acetic acid|Acidity regulator|V|fermentation or synthesis|Vinegar fermentation or methanol carbonylation.
+E261|Potassium acetate|Acidity regulator|V|synthesis|Potassium salt of acetic acid.
+E262|Sodium acetates|Acidity regulator / preservative|V|synthesis|Sodium salts of acetic acid.
+E263|Calcium acetate|Acidity regulator|V|synthesis|Calcium salt of acetic acid.
+E270|Lactic acid|Acidity regulator|V|bacterial fermentation of sugars or starch|Fermentation of glucose, sucrose or starch by lactic bacteria; despite the name it is not made from milk.
+E280|Propionic acid|Preservative|V|synthesis|Petrochemical synthesis.
+E281|Sodium propionate|Preservative|V|synthesis|Sodium salt of propionic acid.
+E282|Calcium propionate|Preservative|V|synthesis|Calcium salt of propionic acid (bread).
+E283|Potassium propionate|Preservative|V|synthesis|Potassium salt of propionic acid.
+E284|Boric acid|Preservative|V|mineral|Mineral acid (sturgeon caviar only).
+E285|Sodium tetraborate (borax)|Preservative|V|mineral|Mineral salt (sturgeon caviar only).
+E290|Carbon dioxide|Packaging gas / carbonation|V|fermentation by-product or industrial capture|Captured from fermentation or industrial processes.
+E296|Malic acid|Acidity regulator|V|synthesis|Synthesised from maleic anhydride.
+E297|Fumaric acid|Acidity regulator|V|synthesis or fermentation|Isomerisation of maleic acid or fermentation.
+E300|Ascorbic acid|Antioxidant|V|fermentation and synthesis from glucose|Vitamin C made from glucose by fermentation and chemical steps.
+E301|Sodium ascorbate|Antioxidant|V|synthesis|Sodium salt of ascorbic acid.
+E302|Calcium ascorbate|Antioxidant|V|synthesis|Calcium salt of ascorbic acid.
+E304|Fatty acid esters of ascorbic acid (ascorbyl palmitate, ascorbyl stearate)|Antioxidant|C|ascorbic acid plus palmitic or stearic acid (palm oil or animal fat)|Ascorbic acid esterified with a fatty acid; the fatty acid is usually from palm oil but can come from animal fat.
+E306|Tocopherol-rich extract|Antioxidant|V|vegetable oils (soy, sunflower, rapeseed)|Distillate from refining vegetable oils.
+E307|Alpha-tocopherol|Antioxidant|V|chemical synthesis or vegetable oil|Synthetic vitamin E or plant-derived.
+E308|Gamma-tocopherol|Antioxidant|V|chemical synthesis|Synthetic tocopherol.
+E309|Delta-tocopherol|Antioxidant|V|chemical synthesis|Synthetic tocopherol.
+E310|Propyl gallate|Antioxidant|V|gallic acid (tannins from galls) and propanol|Esterification of gallic acid from plant galls or synthesis.
+E315|Erythorbic acid|Antioxidant|V|fermentation / synthesis from sugar|Stereoisomer of ascorbic acid made from sucrose or glucose.
+E316|Sodium erythorbate|Antioxidant|V|synthesis|Sodium salt of erythorbic acid.
+E319|Tertiary-butyl hydroquinone (TBHQ)|Antioxidant|V|chemical synthesis|Synthetic phenolic antioxidant.
+E320|Butylated hydroxyanisole (BHA)|Antioxidant|V|chemical synthesis|Synthetic phenolic antioxidant.
+E321|Butylated hydroxytoluene (BHT)|Antioxidant|V|chemical synthesis|Synthetic phenolic antioxidant.
+E322|Lecithins|Emulsifier / antioxidant|C|soya, sunflower, rapeseed; rarely egg yolk|Phospholipids separated during refining of seed oils. The EU specification also allows egg; 'soy lecithin' or 'sunflower lecithin' on the label confirms a plant source.
+E325|Sodium lactate|Acidity regulator|V|fermentation|Sodium salt of fermented lactic acid; not from milk.
+E326|Potassium lactate|Acidity regulator|V|fermentation|Potassium salt of lactic acid.
+E327|Calcium lactate|Acidity regulator|V|fermentation|Calcium salt of lactic acid.
+E330|Citric acid|Acidity regulator|V|fermentation (Aspergillus niger) of sugars|Mould fermentation of molasses or glucose.
+E331|Sodium citrates|Acidity regulator|V|fermentation-derived citric acid|Sodium salts of citric acid.
+E332|Potassium citrates|Acidity regulator|V|fermentation-derived citric acid|Potassium salts of citric acid.
+E333|Calcium citrates|Acidity regulator|V|fermentation-derived citric acid|Calcium salts of citric acid.
+E334|L(+)-Tartaric acid|Acidity regulator|V|wine-making by-products (grape)|Recovered from wine lees and argol.
+E335|Sodium tartrates|Acidity regulator|V|tartaric acid|Sodium salts of tartaric acid.
+E336|Potassium tartrates (cream of tartar)|Acidity regulator|V|wine-making by-products|Potassium hydrogen tartrate crystallised from wine casks.
+E337|Sodium potassium tartrate|Acidity regulator|V|tartaric acid|Mixed salt (Rochelle salt).
+E338|Phosphoric acid|Acidity regulator|V|phosphate rock|Mineral acid from phosphate rock.
+E339|Sodium phosphates|Acidity regulator|V|phosphate rock|Mineral salts.
+E340|Potassium phosphates|Acidity regulator|V|phosphate rock|Mineral salts.
+E341|Calcium phosphates|Acidity regulator / anticaking|V|phosphate rock|Mineral salts. Not bone: bone phosphate (E542) is no longer authorised in the EU.
+E343|Magnesium phosphates|Acidity regulator|V|mineral|Mineral salts.
+E350|Sodium malates|Acidity regulator|V|synthesis|Salts of malic acid.
+E351|Potassium malate|Acidity regulator|V|synthesis|Salt of malic acid.
+E352|Calcium malates|Acidity regulator|V|synthesis|Salts of malic acid.
+E353|Metatartaric acid|Stabiliser (wine)|V|tartaric acid|Heated tartaric acid.
+E354|Calcium tartrate|Acidity regulator|V|tartaric acid|Calcium salt of tartaric acid.
+E355|Adipic acid|Acidity regulator|V|synthesis|Petrochemical synthesis.
+E356|Sodium adipate|Acidity regulator|V|synthesis|Salt of adipic acid.
+E357|Potassium adipate|Acidity regulator|V|synthesis|Salt of adipic acid.
+E363|Succinic acid|Acidity regulator|V|synthesis or fermentation|Petrochemical or fermentation route.
+E380|Triammonium citrate|Acidity regulator|V|citric acid|Ammonium salt of citric acid.
+E385|Calcium disodium EDTA|Sequestrant|V|chemical synthesis|Synthetic chelating agent.
+E392|Extracts of rosemary|Antioxidant|V|rosemary leaves|Solvent extraction of rosemary.
+E400|Alginic acid|Thickener|V|brown seaweed|Extracted from kelp and other brown algae.
+E401|Sodium alginate|Thickener|V|brown seaweed|Sodium salt of alginic acid.
+E402|Potassium alginate|Thickener|V|brown seaweed|Potassium salt of alginic acid.
+E403|Ammonium alginate|Thickener|V|brown seaweed|Ammonium salt of alginic acid.
+E404|Calcium alginate|Thickener|V|brown seaweed|Calcium salt of alginic acid.
+E405|Propane-1,2-diol alginate|Thickener|V|brown seaweed and propylene oxide|Ester of alginic acid.
+E406|Agar|Gelling agent|V|red seaweed (Gelidium, Gracilaria)|Hot-water extraction of red algae; the classic vegetarian alternative to gelatine.
+E407|Carrageenan|Thickener|V|red seaweed (Chondrus, Eucheuma)|Alkaline extraction of red algae.
+E407a|Processed eucheuma seaweed|Thickener|V|red seaweed (Eucheuma)|Alkali-treated whole seaweed.
+E410|Locust bean gum (carob gum)|Thickener|V|carob seeds|Ground endosperm of carob seeds.
+E412|Guar gum|Thickener|V|guar beans (Cyamopsis tetragonoloba)|Ground endosperm of guar seeds.
+E413|Tragacanth|Thickener|V|Astragalus shrubs|Dried sap.
+E414|Acacia gum (gum arabic)|Thickener|V|Acacia trees|Dried exudate of acacia.
+E415|Xanthan gum|Thickener|V|bacterial fermentation (Xanthomonas campestris)|Fermentation of glucose or sucrose; the medium is sometimes whey-based, rarely stated.
+E416|Karaya gum|Thickener|V|Sterculia trees|Dried exudate.
+E417|Tara gum|Thickener|V|tara seeds (Caesalpinia spinosa)|Ground seed endosperm.
+E418|Gellan gum|Gelling agent|V|bacterial fermentation (Sphingomonas elodea)|Fermentation of carbohydrates.
+E420|Sorbitol (sorbitol, sorbitol syrup)|Sweetener / humectant|V|glucose from starch|Catalytic hydrogenation of glucose.
+E421|Mannitol|Sweetener|V|fructose / glucose or fermentation|Hydrogenation of fructose or invert sugar, or fermentation.
+E422|Glycerol|Humectant|C|vegetable oils, animal fats or biodiesel by-product|By-product of soap or biodiesel making from fats and oils; may be from tallow.
+E423|Octenyl succinic acid modified gum arabic|Emulsifier|V|acacia gum|Gum arabic modified with octenyl succinic anhydride.
+E424|Curdlan|Thickener|V|bacterial fermentation (Alcaligenes faecalis)|Fermentation-derived glucan (newly authorised in the EU).
+E425|Konjac (konjac gum, konjac glucomannan)|Thickener|V|konjac tuber (Amorphophallus konjac)|Flour or purified glucomannan from the tuber.
+E426|Soybean hemicellulose|Stabiliser|V|soybean fibre|Water extraction of soy fibre.
+E427|Cassia gum|Thickener|V|Cassia tora seeds|Purified seed endosperm.
+E431|Polyoxyethylene (40) stearate|Emulsifier|C|stearic acid (plant or animal) and ethylene oxide|Stearic acid reacted with ethylene oxide.
+E432|Polysorbate 20|Emulsifier|C|sorbitol, lauric acid (usually coconut/palm) and ethylene oxide|Ethoxylated sorbitan monolaurate.
+E433|Polysorbate 80|Emulsifier|C|sorbitol, oleic acid (plant or animal) and ethylene oxide|Ethoxylated sorbitan monooleate.
+E434|Polysorbate 40|Emulsifier|C|sorbitol, palmitic acid and ethylene oxide|Ethoxylated sorbitan monopalmitate.
+E435|Polysorbate 60|Emulsifier|C|sorbitol, stearic acid and ethylene oxide|Ethoxylated sorbitan monostearate.
+E436|Polysorbate 65|Emulsifier|C|sorbitol, stearic acid and ethylene oxide|Ethoxylated sorbitan tristearate.
+E440|Pectins (pectin, amidated pectin)|Gelling agent|V|citrus peel, apple pomace|Acid extraction of fruit.
+E442|Ammonium phosphatides|Emulsifier|C|edible fats and oils (usually rapeseed) and glycerol|Glycerolysis of edible fat then phosphorylation; the fat is usually rapeseed but the specification allows any edible fat.
+E444|Sucrose acetate isobutyrate|Stabiliser|V|sucrose|Esterification of sucrose.
+E445|Glycerol esters of wood rosins|Stabiliser|V|pine wood rosin and glycerol|Rosin esterified with glycerol (glycerol may be from any source).
+E450|Diphosphates|Raising agent / stabiliser|V|phosphate rock|Mineral salts.
+E451|Triphosphates|Stabiliser|V|phosphate rock|Mineral salts.
+E452|Polyphosphates|Stabiliser|V|phosphate rock|Mineral salts.
+E459|Beta-cyclodextrin|Carrier|V|starch|Enzymatic conversion of starch.
+E460|Cellulose (microcrystalline, powdered)|Bulking agent / anticaking|V|wood pulp, cotton|Purified plant cellulose.
+E461|Methyl cellulose|Thickener|V|wood pulp cellulose|Methylated cellulose.
+E462|Ethyl cellulose|Coating|V|wood pulp cellulose|Ethylated cellulose.
+E463|Hydroxypropyl cellulose|Thickener|V|wood pulp cellulose|Hydroxypropylated cellulose.
+E464|Hydroxypropyl methyl cellulose (HPMC, hypromellose)|Thickener / capsule material|V|wood pulp cellulose|Modified cellulose; used for vegetarian capsules.
+E465|Ethyl methyl cellulose|Thickener|V|wood pulp cellulose|Modified cellulose.
+E466|Sodium carboxymethyl cellulose (cellulose gum)|Thickener|V|wood pulp cellulose|Modified cellulose.
+E468|Cross-linked sodium carboxymethyl cellulose|Disintegrant|V|wood pulp cellulose|Cross-linked modified cellulose.
+E469|Enzymatically hydrolysed carboxymethyl cellulose|Thickener|V|cellulose|Enzyme-treated cellulose gum.
+E470a|Sodium, potassium and calcium salts of fatty acids|Emulsifier / anticaking|C|vegetable or animal fats|Soaps of edible fatty acids; may come from tallow.
+E470b|Magnesium salts of fatty acids (incl. magnesium stearate)|Anticaking / lubricant|C|vegetable or animal fats|Magnesium soap of stearic/palmitic acid, which may come from tallow.
+E471|Mono- and diglycerides of fatty acids|Emulsifier|C|vegetable oils or animal fats|Glycerolysis of fats and oils; commonly palm or soy, but tallow and lard are also used.
+E472a|Acetic acid esters of mono- and diglycerides|Emulsifier|C|fats (plant or animal) and acetic acid|Esterified E471.
+E472b|Lactic acid esters of mono- and diglycerides|Emulsifier|C|fats (plant or animal) and lactic acid|Esterified E471.
+E472c|Citric acid esters of mono- and diglycerides|Emulsifier|C|fats (plant or animal) and citric acid|Esterified E471.
+E472d|Tartaric acid esters of mono- and diglycerides|Emulsifier|C|fats (plant or animal) and tartaric acid|Esterified E471.
+E472e|Mono- and diacetyl tartaric acid esters of mono- and diglycerides (DATEM)|Emulsifier|C|fats (plant or animal)|Esterified E471, used in bread.
+E472f|Mixed acetic and tartaric acid esters of mono- and diglycerides|Emulsifier|C|fats (plant or animal)|Esterified E471.
+E473|Sucrose esters of fatty acids|Emulsifier|C|sucrose and fatty acids (plant or animal)|Esterification of sucrose with fatty acids.
+E474|Sucroglycerides|Emulsifier|C|sucrose and fats (plant or animal)|Reaction of sucrose with edible fats.
+E475|Polyglycerol esters of fatty acids|Emulsifier|C|glycerol and fatty acids (plant or animal)|Polymerised glycerol esterified with fatty acids.
+E476|Polyglycerol polyricinoleate (PGPR)|Emulsifier|V|castor oil and glycerol|Polyglycerol esterified with ricinoleic acid from castor beans (chocolate).
+E477|Propane-1,2-diol esters of fatty acids|Emulsifier|C|propylene glycol and fatty acids (plant or animal)|Esterification of propylene glycol with fatty acids.
+E479b|Thermally oxidised soya bean oil interacted with mono- and diglycerides|Emulsifier|C|soya bean oil and mono-/diglycerides|Oxidised soy oil reacted with E471, whose fat source may vary.
+E481|Sodium stearoyl-2-lactylate|Emulsifier|C|stearic acid (plant or animal) and lactic acid|Stearic acid esterified with lactic acid.
+E482|Calcium stearoyl-2-lactylate|Emulsifier|C|stearic acid (plant or animal) and lactic acid|Stearic acid esterified with lactic acid.
+E483|Stearyl tartrate|Emulsifier|C|stearyl alcohol (plant or animal fat) and tartaric acid|Ester of tartaric acid.
+E491|Sorbitan monostearate|Emulsifier|C|sorbitol and stearic acid (plant or animal)|Esterification of sorbitan.
+E492|Sorbitan tristearate|Emulsifier|C|sorbitol and stearic acid (plant or animal)|Esterification of sorbitan.
+E493|Sorbitan monolaurate|Emulsifier|C|sorbitol and lauric acid|Esterification of sorbitan.
+E494|Sorbitan monooleate|Emulsifier|C|sorbitol and oleic acid (plant or animal)|Esterification of sorbitan.
+E495|Sorbitan monopalmitate|Emulsifier|C|sorbitol and palmitic acid|Esterification of sorbitan.
+E499|Stigmasterol-rich plant sterols|Stabiliser|V|soya bean oil distillate|Plant sterols separated from soy.
+E500|Sodium carbonates (incl. baking soda)|Raising agent|V|mineral / synthesis|Solvay process or trona mineral.
+E501|Potassium carbonates|Acidity regulator|V|synthesis|Mineral salts.
+E503|Ammonium carbonates|Raising agent|V|synthesis|Mineral salts.
+E504|Magnesium carbonates|Anticaking|V|mineral|Mineral salts.
+E507|Hydrochloric acid|Acidity regulator|V|synthesis|Mineral acid.
+E508|Potassium chloride|Salt substitute|V|mineral|Mined potash.
+E509|Calcium chloride|Firming agent|V|mineral / synthesis|Mineral salt.
+E511|Magnesium chloride|Firming agent (tofu nigari)|V|sea water / mineral|Mineral salt.
+E512|Stannous chloride|Antioxidant|V|synthesis|Tin salt.
+E513|Sulphuric acid|Acidity regulator|V|synthesis|Mineral acid.
+E514|Sodium sulphates|Acidity regulator|V|mineral|Mineral salts.
+E515|Potassium sulphates|Salt substitute|V|mineral|Mineral salts.
+E516|Calcium sulphate|Firming agent (tofu)|V|mineral (gypsum)|Mineral salt.
+E517|Ammonium sulphate|Flour treatment|V|synthesis|Mineral salt.
+E520|Aluminium sulphate|Firming agent|V|mineral|Mineral salt.
+E521|Aluminium sodium sulphate|Firming agent|V|mineral|Mineral salt.
+E522|Aluminium potassium sulphate|Firming agent|V|mineral|Mineral salt (alum).
+E523|Aluminium ammonium sulphate|Firming agent|V|mineral|Mineral salt.
+E524|Sodium hydroxide|Acidity regulator|V|synthesis|Electrolysis of brine.
+E525|Potassium hydroxide|Acidity regulator|V|synthesis|Electrolysis.
+E526|Calcium hydroxide|Acidity regulator|V|mineral|Slaked lime.
+E527|Ammonium hydroxide|Acidity regulator|V|synthesis|Ammonia solution.
+E528|Magnesium hydroxide|Acidity regulator|V|mineral|Mineral.
+E529|Calcium oxide|Acidity regulator|V|mineral|Quicklime.
+E530|Magnesium oxide|Anticaking|V|mineral|Mineral.
+E534|Iron tartrate|Anticaking|V|synthesis|Iron complex of tartaric acid.
+E535|Sodium ferrocyanide|Anticaking (salt)|V|synthesis|Synthetic salt.
+E536|Potassium ferrocyanide|Anticaking (salt)|V|synthesis|Synthetic salt.
+E538|Calcium ferrocyanide|Anticaking (salt)|V|synthesis|Synthetic salt.
+E541|Sodium aluminium phosphate, acidic|Raising agent|V|synthesis|Mineral salt.
+E551|Silicon dioxide|Anticaking|V|mineral / synthesis|Synthetic amorphous silica.
+E552|Calcium silicate|Anticaking|V|mineral|Mineral.
+E553a|Magnesium silicate, magnesium trisilicate|Anticaking|V|mineral|Mineral.
+E553b|Talc|Anticaking|V|mineral|Mined mineral.
+E554|Sodium aluminium silicate|Anticaking|V|mineral|Mineral.
+E555|Potassium aluminium silicate|Carrier|V|mineral (mica)|Mineral.
+E556|Calcium aluminium silicate|Anticaking|V|mineral|Mineral.
+E559|Aluminium silicate (kaolin)|Anticaking|V|mineral (clay)|Mineral.
+E570|Fatty acids (stearic, palmitic, oleic and others)|Anticaking / glazing|C|vegetable oils or animal fats (tallow, lard)|Hydrolysis of fats; NHS SPS notes stearic acid may come from plants or the fat of cows, pigs or sheep.
+E574|Gluconic acid|Acidity regulator|V|fermentation of glucose|Microbial oxidation of glucose.
+E575|Glucono-delta-lactone|Acidity regulator / coagulant|V|fermentation of glucose|Lactone of gluconic acid (used in tofu).
+E576|Sodium gluconate|Sequestrant|V|fermentation|Salt of gluconic acid.
+E577|Potassium gluconate|Sequestrant|V|fermentation|Salt of gluconic acid.
+E578|Calcium gluconate|Firming agent|V|fermentation|Salt of gluconic acid.
+E579|Ferrous gluconate|Colour stabiliser (olives)|V|fermentation|Iron salt of gluconic acid.
+E585|Ferrous lactate|Colour stabiliser (olives)|V|fermentation|Iron salt of lactic acid.
+E586|4-Hexylresorcinol|Antioxidant (crustaceans)|V|chemical synthesis|Synthetic; used on shrimp to prevent black spot.
+E620|Glutamic acid|Flavour enhancer|V|bacterial fermentation of sugar or starch|Fermentation (Corynebacterium glutamicum).
+E621|Monosodium glutamate (MSG)|Flavour enhancer|V|bacterial fermentation|Sodium salt of fermented glutamic acid.
+E622|Monopotassium glutamate|Flavour enhancer|V|fermentation|Potassium salt of glutamic acid.
+E623|Calcium diglutamate|Flavour enhancer|V|fermentation|Calcium salt of glutamic acid.
+E624|Monoammonium glutamate|Flavour enhancer|V|fermentation|Ammonium salt of glutamic acid.
+E625|Magnesium diglutamate|Flavour enhancer|V|fermentation|Magnesium salt of glutamic acid.
+E626|Guanylic acid|Flavour enhancer|C|yeast extract or fermentation|Degradation of yeast RNA or fermentation.
+E627|Disodium guanylate|Flavour enhancer|C|yeast extract or fermentation|Sodium salt of guanylic acid, usually from yeast or fermentation; can be made from sardines or other fish.
+E628|Dipotassium guanylate|Flavour enhancer|C|yeast or fermentation|Potassium salt of guanylic acid.
+E629|Calcium guanylate|Flavour enhancer|C|yeast or fermentation|Calcium salt of guanylic acid.
+E630|Inosinic acid|Flavour enhancer|C|fermentation, or meat and fish (historically)|Now mostly made by bacterial fermentation, but can be extracted from meat or fish (sardines, bonito).
+E631|Disodium inosinate|Flavour enhancer|C|fermentation, or meat and fish|Usually fermentation; meat/fish sources exist. Often paired with E627 in crisps and noodles.
+E632|Dipotassium inosinate|Flavour enhancer|C|fermentation, or meat and fish|As E631.
+E633|Calcium inosinate|Flavour enhancer|C|fermentation, or meat and fish|As E631.
+E634|Calcium 5'-ribonucleotides|Flavour enhancer|C|mixture of inosinate and guanylate|Contains inosinate, which may be animal-derived.
+E635|Disodium 5'-ribonucleotides|Flavour enhancer|C|mixture of E627 and E631|Contains inosinate, which may be animal-derived.
+E640|Glycine and its sodium salt|Flavour enhancer|C|chemical synthesis; historically gelatine hydrolysis|Usually synthesised from formaldehyde and ammonia; can be made from gelatine.
+E650|Zinc acetate|Flavour enhancer (chewing gum)|V|synthesis|Mineral salt.
+E900|Dimethyl polysiloxane|Anti-foaming agent|V|silicon (synthetic)|Silicone polymer.
+E901|Beeswax, white and yellow|Glazing agent|G|honeybee comb wax|Wax melted from honeycomb; no killing, but an animal product (not vegan).
+E902|Candelilla wax|Glazing agent|V|candelilla shrub|Plant wax.
+E903|Carnauba wax|Glazing agent|V|carnauba palm leaves|Plant wax.
+E904|Shellac|Glazing agent|N|lac insect secretion (Kerria lacca)|Resin scraped from branches encrusted by lac insects; many insects are killed in harvesting. Used on sweets, fruit and tablets.
+E905|Microcrystalline wax|Glazing agent|V|petroleum|Refined petroleum wax.
+E907|Hydrogenated poly-1-decene|Glazing agent|V|petrochemical|Synthetic polymer.
+E914|Oxidised polyethylene wax|Glazing agent (citrus)|V|petrochemical|Synthetic wax.
+E920|L-cysteine|Flour treatment agent|C|duck or chicken feathers, hog hair, human hair, or bacterial fermentation|Traditionally hydrolysed keratin from feathers or bristles; fermentation-made versions exist. The label rarely says which.
+E927b|Carbamide (urea)|Chewing gum|V|chemical synthesis|Synthetic urea, not from urine.
+E938|Argon|Packaging gas|V|air|Separated from air.
+E939|Helium|Packaging gas|V|natural gas|Separated from natural gas.
+E941|Nitrogen|Packaging gas|V|air|Separated from air.
+E942|Nitrous oxide|Propellant (whipped cream)|V|synthesis|Thermal decomposition of ammonium nitrate.
+E943a|Butane|Propellant|V|petroleum|Petroleum gas.
+E943b|Isobutane|Propellant|V|petroleum|Petroleum gas.
+E944|Propane|Propellant|V|petroleum|Petroleum gas.
+E948|Oxygen|Packaging gas|V|air|Separated from air.
+E949|Hydrogen|Packaging gas|V|synthesis|Industrial hydrogen.
+E950|Acesulfame K|Sweetener|V|chemical synthesis|Synthetic sweetener.
+E951|Aspartame|Sweetener|V|amino acids (phenylalanine, aspartic acid) by fermentation and synthesis|Methyl ester of the aspartyl-phenylalanine dipeptide; contains a source of phenylalanine.
+E952|Cyclamates|Sweetener|V|chemical synthesis|Synthetic sweetener.
+E953|Isomalt|Sweetener|V|beet sugar|Enzymatic rearrangement and hydrogenation of sucrose.
+E954|Saccharins|Sweetener|V|chemical synthesis|Synthetic sweetener.
+E955|Sucralose|Sweetener|V|sucrose|Selective chlorination of sucrose.
+E957|Thaumatin|Sweetener|V|katemfe fruit (Thaumatococcus daniellii)|Protein extracted from the fruit's arils.
+E959|Neohesperidine DC|Sweetener|V|citrus peel flavonoids|Hydrogenation of neohesperidin from bitter orange.
+E960a|Steviol glycosides from Stevia|Sweetener|V|stevia leaves|Water extraction and purification of Stevia rebaudiana leaves.
+E960b|Steviol glycosides from fermentation|Sweetener|V|yeast fermentation|Produced by genetically modified yeast.
+E960c|Enzymatically produced steviol glycosides (rebaudioside M, D, AM)|Sweetener|V|stevia leaf extract and enzymes|Enzyme-catalysed bioconversion of stevia glycosides.
+E960d|Glucosylated steviol glycosides|Sweetener|V|stevia and starch|Steviol glycosides with added glucose units via enzymes.
+E961|Neotame|Sweetener|V|chemical synthesis|Derivative of aspartame.
+E962|Salt of aspartame-acesulfame|Sweetener|V|chemical synthesis|Combined salt of E950 and E951.
+E964|Polyglycitol syrup|Sweetener|V|starch|Hydrogenated starch hydrolysate.
+E965|Maltitols (maltitol, maltitol syrup)|Sweetener|V|starch|Hydrogenated maltose from starch.
+E966|Lactitol|Sweetener|L|lactose from milk whey|Catalytic hydrogenation of lactose; dairy-derived.
+E967|Xylitol|Sweetener|V|birch or corn cob xylose|Hydrogenation of xylose from plant hemicellulose.
+E968|Erythritol|Sweetener|V|fermentation of glucose|Yeast fermentation of starch-derived glucose.
+E969|Advantame|Sweetener|V|chemical synthesis|Derivative of aspartame and vanillin.
+E999|Quillaia extract|Foaming agent|V|quillaia tree bark|Aqueous extraction of Quillaja saponaria bark.
+E1103|Invertase|Enzyme|V|yeast (Saccharomyces cerevisiae)|Enzyme from yeast.
+E1105|Lysozyme|Preservative|E|hen egg white|Enzyme extracted from egg white (cheese, wine). Not vegan; avoid if you exclude egg.
+E1200|Polydextrose|Bulking agent|V|glucose, sorbitol, citric acid|Synthetic polymer of glucose.
+E1201|Polyvinylpyrrolidone (povidone)|Stabiliser|V|synthesis|Synthetic polymer.
+E1202|Polyvinylpolypyrrolidone (crospovidone)|Stabiliser|V|synthesis|Cross-linked synthetic polymer.
+E1203|Polyvinyl alcohol|Coating|V|synthesis|Synthetic polymer.
+E1204|Pullulan|Film / capsule material|V|fungal fermentation (Aureobasidium pullulans)|Polysaccharide from starch fermentation; used for vegetarian capsules.
+E1205|Basic methacrylate copolymer|Coating|V|synthesis|Synthetic polymer.
+E1206|Neutral methacrylate copolymer|Coating|V|synthesis|Synthetic polymer.
+E1207|Anionic methacrylate copolymer|Coating|V|synthesis|Synthetic polymer.
+E1208|Polyvinylpyrrolidone-vinyl acetate copolymer|Coating|V|synthesis|Synthetic polymer.
+E1209|Polyvinyl alcohol-polyethylene glycol graft copolymer|Coating|V|synthesis|Synthetic polymer.
+E1404|Oxidised starch|Thickener|V|maize, potato, wheat or tapioca starch|Chemically modified starch (wheat-based versions contain gluten traces).
+E1410|Monostarch phosphate|Thickener|V|starch|Modified starch.
+E1412|Distarch phosphate|Thickener|V|starch|Modified starch.
+E1413|Phosphated distarch phosphate|Thickener|V|starch|Modified starch.
+E1414|Acetylated distarch phosphate|Thickener|V|starch|Modified starch.
+E1420|Acetylated starch|Thickener|V|starch|Modified starch.
+E1422|Acetylated distarch adipate|Thickener|V|starch|Modified starch.
+E1440|Hydroxypropyl starch|Thickener|V|starch|Modified starch.
+E1442|Hydroxypropyl distarch phosphate|Thickener|V|starch|Modified starch.
+E1450|Starch sodium octenyl succinate|Emulsifier|V|starch|Modified starch.
+E1451|Acetylated oxidised starch|Thickener|V|starch|Modified starch.
+E1452|Starch aluminium octenyl succinate|Carrier|V|starch|Modified starch.
+E1505|Triethyl citrate|Carrier / foam stabiliser|V|citric acid and ethanol|Esterification.
+E1517|Glyceryl diacetate (diacetin)|Carrier|C|glycerol (plant or animal) and acetic acid|Esterification of glycerol.
+E1518|Glyceryl triacetate (triacetin)|Carrier|C|glycerol (plant or animal) and acetic acid|Esterification of glycerol.
+E1519|Benzyl alcohol|Carrier (flavourings)|V|synthesis|Synthetic.
+E1520|Propane-1,2-diol (propylene glycol)|Carrier|V|petrochemical|Synthetic from propylene oxide.
+E1521|Polyethylene glycol|Carrier|V|petrochemical|Synthetic polymer.

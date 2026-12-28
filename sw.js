@@ -1,7 +1,9 @@
 // Minimal offline support: the app shell works without a connection (the built-in index is inside index.html).
 // Live database lookups always go to the network.
-const CACHE = "jaano-awareness-v5";
-const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon.svg", "icons/logo.svg", "icons/icon-192.png", "icons/icon-512.png"];
+const CACHE = "jaano-awareness-v6";
+const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/favicon-32.png", "icons/logo-64.png", "icons/logo-128.png", "icons/logo-256.png", "icons/icon-192.png"];
+// the Rust/WebAssembly engine and the larger images are cached the first time they load
+const RUNTIME = /\/(pkg|icons|data)\//;
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -19,5 +21,8 @@ self.addEventListener("fetch", e => {
       .catch(() => caches.match("index.html")));
     return;
   }
-  e.respondWith(caches.match(req).then(hit => hit || fetch(req)));
+  e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(r => {
+    if (r.ok && RUNTIME.test(url.pathname)) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
+    return r;
+  })));
 });
