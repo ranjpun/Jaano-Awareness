@@ -85,7 +85,7 @@ fn site(root: &Path, out: &Path) {
     }
     std::fs::create_dir_all(out).unwrap();
     let mut n = 0;
-    for f in ["index.html", "404.html", "manifest.webmanifest", "sw.js", "robots.txt", "CNAME", ".nojekyll"] {
+    for f in ["index.html", "404.html", "manifest.webmanifest", "sw.js", "robots.txt", "sitemap.xml", "LICENSE", "CNAME", ".nojekyll"] {
         let p = root.join(f);
         if p.exists() {
             std::fs::copy(&p, out.join(f)).unwrap();
@@ -104,6 +104,12 @@ fn site(root: &Path, out: &Path) {
     }
     if !out.join(".nojekyll").exists() {
         std::fs::write(out.join(".nojekyll"), "").unwrap();
+    }
+    // the sitemap says when the site last changed: the day it was built
+    let sm = out.join("sitemap.xml");
+    if let Ok(x) = std::fs::read_to_string(&sm) {
+        let re = regex::Regex::new(r"<lastmod>[^<]*</lastmod>").unwrap();
+        std::fs::write(&sm, re.replace_all(&x, format!("<lastmod>{}</lastmod>", today()).as_str()).as_ref()).unwrap();
     }
     let wasm = out.join("pkg/jaano_wasm_bg.wasm");
     // stamp the engine version into the page so browsers never pair a new page with a cached old engine

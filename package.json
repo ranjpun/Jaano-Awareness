@@ -1,6 +1,7 @@
 {
-  "name": "ingredient-ledger",
+  "name": "jaano-awareness",
   "private": true,
+  "license": "UNLICENSED",
   "scripts": {
     "test:visual": "playwright test"
   },

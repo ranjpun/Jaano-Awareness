@@ -1,6 +1,8 @@
 # Jaano Awareness
 
-*Formerly Jaano Awareness.* **Know what's in your food.** Is it vegan, vegetarian, lacto-vegetarian or non-vegetarian?** Check any food, drink, ingredient, E-number, medicine or vaccine in seconds. You get the verdict and exactly how each ingredient is derived. The app also finds vegetarian restaurants and grocery stores anywhere in the world.
+**Live at https://ranjpun.github.io/Jaano-Awareness/** (formerly Ingredient Ledger).
+
+**Know what's in your food.** Is it vegan, vegetarian, lacto-vegetarian or non-vegetarian? Check any food, drink, ingredient, E-number, medicine or vaccine in seconds. You get the verdict and exactly how each ingredient is derived. The app also finds vegetarian restaurants and grocery stores anywhere in the world.
 
 A single static page: no accounts, no analytics or ad trackers, no server of its own. (Web fonts load from Google Fonts; self-host them if you want zero third-party requests on page load.) It works offline for the built-in index and calls free public databases straight from your browser.
 
@@ -144,12 +146,12 @@ npm run test:visual
 Named screenshots are saved to `test-results/screenshots/` (for example,
 `search-home-desktop.png` and `reference-index-mobile.png`). The directory is
 generated output and is git-ignored. In GitHub Actions, download the
-`ingredient-ledger-screenshots` artifact from the Visual browser tests run to
+`jaano-awareness-screenshots` artifact from the Visual browser tests run to
 inspect the captured images.
 
 ## Deploy
 
-**GitHub Pages (with the Rust engine):** in the repo, go to Settings → Pages → Build and deployment → Source: *GitHub Actions*. Every push to `main` then runs `.github/workflows/pages.yml`, which tests, compiles the Rust engine to WebAssembly and publishes `dist/`. The site appears at `https://<user>.github.io/ingredient-ledger/`. (With *Deploy from a branch* the site still works, on the JavaScript engine.)
+**GitHub Pages (with the Rust engine):** in the repo, go to Settings → Pages → Build and deployment → Source: *GitHub Actions*. Every push to `main` then runs `.github/workflows/pages.yml`, which tests, compiles the Rust engine to WebAssembly and publishes `dist/`. The site appears at https://ranjpun.github.io/Jaano-Awareness/. (With *Deploy from a branch* the site still works, on the JavaScript engine.)
 
 **Cloudflare Pages (recommended):** in the Cloudflare dashboard, go to Workers & Pages → Create → Pages → *Connect to Git* and pick this repo. Set build command to *(none)* and output directory to `/`. Cloudflare also runs `functions/api/proxy.js`, which relays the few allow-listed APIs that browsers can't call directly (for example DailyMed, Fruityvice, and USDA) and caches them for an hour. A visitor-entered USDA key is included in USDA request URLs; if a direct request fails, the site may retry through `/api/proxy`, whose request URL contains the key.
 
@@ -185,3 +187,12 @@ Data © Open Food Facts contributors (ODbL), © OpenStreetMap contributors (ODbL
 - **203 hidden-source ingredients**: natural flavourings, finings, bone char, gelatine desserts, fish sauces and the like, sourced from the VRG Guide to Food Ingredients, 21 CFR 101.22 and EU Reg. 1334/2008.
 
 Where Open Food Facts and this index disagree, the stricter verdict is used. Edit the TSV files in `tools/verified/`, then run `cargo run -p jaano-build -- verified`. That writes `data/verified-index.json` and inlines the index into `index.html`.
+
+## Search engines
+
+`sitemap.xml` lists the site and `robots.txt` allows every crawler. Search engines read `robots.txt` only from the root of a domain, so on `ranjpun.github.io/Jaano-Awareness/` submit the sitemap in Google Search Console (https://ranjpun.github.io/Jaano-Awareness/sitemap.xml); with a custom domain the robots file is picked up as well.
+
+## Licence
+
+Copyright © 2026 ranjpun. **All rights reserved.** No part of this website, its code, design, logo, text or compiled data may be copied, modified, redistributed or reused without prior written permission. See [LICENSE](LICENSE). Third-party data keeps its own licence (listed in LICENSE).
+

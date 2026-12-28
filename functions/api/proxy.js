@@ -21,7 +21,7 @@ const ALLOWED_HOSTS = new Set([
   "en.wikipedia.org",
 ]);
 
-const UA = "IngredientLedger/1.0 (+https://github.com/ranjpun/ingredient-ledger)";
+const UA = "JaanoAwareness/1.0 (+https://github.com/ranjpun/Jaano-Awareness)";
 const MAX_BYTES = 3 * 1024 * 1024;
 
 const reply = (body, status) =>
@@ -66,7 +66,7 @@ export async function onRequestGet({ request, waitUntil }) {
 
   const out = new Response(res.body, res);
   out.headers.set("access-control-allow-origin", "*");
-  out.headers.set("x-proxied-by", "ingredient-ledger");
+  out.headers.set("x-proxied-by", "jaano-awareness");
   return out;
 }
 

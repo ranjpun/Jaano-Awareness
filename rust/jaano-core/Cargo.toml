@@ -3,7 +3,8 @@ name = "jaano-core"
 description = "Jaano Awareness verdict engine: ingredient scanning, diet classes, cheese coagulant rules, opening hours"
 version.workspace = true
 edition.workspace = true
-license.workspace = true
+license-file = "../../LICENSE"
+publish.workspace = true
 
 [dependencies]
 regex = { version = "1", default-features = false, features = ["std", "unicode-case", "unicode-perl"] }

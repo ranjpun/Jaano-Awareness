@@ -1,0 +1,5 @@
+# Every crawler may index the whole site.
+User-agent: *
+Allow: /
+
+Sitemap: https://ranjpun.github.io/Jaano-Awareness/sitemap.xml

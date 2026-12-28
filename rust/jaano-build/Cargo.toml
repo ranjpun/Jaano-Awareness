@@ -3,7 +3,8 @@ name = "jaano-build"
 description = "Builds the Jaano Awareness site: Verified Index, cheese database, data extraction and the dist folder"
 version.workspace = true
 edition.workspace = true
-license.workspace = true
+license-file = "../../LICENSE"
+publish.workspace = true
 
 [dependencies]
 serde = { version = "1", features = ["derive"] }
