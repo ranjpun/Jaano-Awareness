@@ -614,3 +614,30 @@ test("sugar and bone char: a highlighted footnote pop-up that never changes the 
   await expect(page.locator(".fnpop").last()).toBeVisible();
   await expect(page.locator(".fnpop").last()).toContainText("bone char");
 });
+
+test("starting fresh: clear, New search, logo and Escape all reset the search and nothing old comes back", async ({ page }) => {
+  await page.goto(`${appOrigin}/`);
+  const fresh = async () => expect(await page.evaluate(() => ({ q: document.querySelector("#q").value, results: document.querySelector("#results").hidden, home: document.querySelector("#home").hidden, html: document.querySelector("#results").innerHTML, sq: state.q })))
+    .toEqual({ q: "", results: true, home: false, html: "", sq: "" });
+  // typed and cleared before the debounce fired: the old search must not reappear
+  await page.fill("#q", "gelatin");
+  await page.click("#qclear");
+  await page.waitForTimeout(900);
+  await fresh();
+  // New search button in the sticky results bar, after scrolling down
+  await page.fill("#q", "honey"); await page.keyboard.press("Enter");
+  await expect(page.locator(".jumpnew")).toBeVisible();
+  await page.mouse.wheel(0, 1500); await page.waitForTimeout(200);
+  await page.click(".jumpnew");
+  await page.waitForTimeout(300); await fresh();
+  // logo
+  await page.fill("#q", "carmine"); await page.keyboard.press("Enter");
+  await page.click(".brand"); await page.waitForTimeout(300); await fresh();
+  // Escape after the box lost focus
+  await page.fill("#q", "lard"); await page.keyboard.press("Enter");
+  await page.keyboard.press("Escape"); await page.waitForTimeout(300); await fresh();
+  // a new search shows only the new results
+  await page.fill("#q", "shellac"); await page.keyboard.press("Enter");
+  await expect(page.locator("#sec-local")).toContainText("Shellac");
+  await expect(page.locator("#sec-local")).not.toContainText("Lard");
+});

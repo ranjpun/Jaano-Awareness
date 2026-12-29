@@ -1049,6 +1049,9 @@ h1,h2,h3,h4,.pagehead h2,.rsec h2,.vbanner h3,.method h2,.step__txt h3,.tile.fea
 .fnpop:popover-open{display:block}
 .fnpop.is-open{display:block;position:fixed;inset:auto 16px 16px 16px;margin:auto;z-index:1000}
 .decide__disc{margin:10px 0 0;font-size:12px;font-style:italic;color:var(--text2)}
+
+.jumpnew{flex:none;display:inline-flex;align-items:center;gap:6px;appearance:none;border:0;cursor:pointer;font:inherit;font-size:13px;font-weight:600;padding:7px 13px;border-radius:99px;background:var(--brand);color:#fff}
+.jumpnew:hover{filter:brightness(1.08)}
 </style>
 </head>
 <body>
@@ -2140,7 +2143,14 @@ function runSearch(raw, opts){
   state.q = q;
   $("#qclear").hidden = !q;
   $("#view-search").classList.toggle("is-searching", !!q);
-  if(!q){ $("#results").hidden = true; $("#home").hidden = false; if(liveCtrl) liveCtrl.abort(); return; }
+  if(!q){
+    /* a full reset: pending typing and live lookups are cancelled, so nothing from the last search comes back */
+    clearTimeout(liveTimer); if(typeof runSearchDeb !== "undefined") runSearchDeb.cancel();
+    if(liveCtrl) liveCtrl.abort();
+    state.liveSeq++;
+    $("#results").innerHTML = ""; $("#results").hidden = true; $("#home").hidden = false;
+    return;
+  }
   $("#home").hidden = true; $("#results").hidden = false;
 
   const looksList = (q.match(/,/g) || []).length >= 2 || q.length > 70;
@@ -2180,7 +2190,7 @@ function runSearch(raw, opts){
   if(wantMeal && !isBarcode) secs.push(["meal", "Recipes & cocktails", "TheMealDB · TheCocktailDB"]);
   if(wantCare) secs.push(["care", "Personal care", "Open Beauty Facts"]);
   if(wantWiki && !isBarcode) secs.push(["wiki", "Background", "Wikipedia"]);
-  html = '<nav class="jump" aria-label="Jump to results"><a href="#sec-local">Index<b>' + (isBarcode ? "" : rows.length) + '</b></a>' + secs.map(([id,t]) => '<a href="#sec-' + id + '" id="jump-' + id + '">' + t.split(/[—&(]/)[0].trim() + '<b>…</b></a>').join("") + '</nav>' + html;
+  html = '<nav class="jump" aria-label="Jump to results"><button type="button" class="jumpnew" data-newsearch="1" aria-label="Clear and start a new search"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>New search</button><a href="#sec-local">Index<b>' + (isBarcode ? "" : rows.length) + '</b></a>' + secs.map(([id,t]) => '<a href="#sec-' + id + '" id="jump-' + id + '">' + t.split(/[—&(]/)[0].trim() + '<b>…</b></a>').join("") + '</nav>' + html;
   secs.forEach(([id,t,s]) => {
     html += '<section class="rsec" id="sec-' + id + '"><header><h2>' + t + '</h2><span class="src">Live · ' + s + '</span><span class="st"><span class="spinner"></span>searching</span></header><div class="body"></div></section>';
   });
@@ -4180,7 +4190,16 @@ $("#history").addEventListener("click", e => {
 
 $("#q").addEventListener("input", e => { $("#qclear").hidden = !e.target.value; runSearchDeb(e.target.value); });
 $("#q").addEventListener("keydown", e => { if(e.key === "Enter"){ e.preventDefault(); runSearchDeb.cancel(); runSearch(e.target.value, {immediate:true}); e.target.blur(); } });
-$("#qclear").addEventListener("click", () => { $("#q").value = ""; runSearch(""); $("#q").focus(); });
+function newSearch(){
+  $("#q").value = ""; $("#qclear").hidden = true;
+  runSearch("");
+  if(state.view !== "search") showView("search", {noFocus:true});
+  window.scrollTo({top:0, behavior:"instant"});
+  $("#q").focus({preventScroll:true});
+}
+$("#qclear").addEventListener("click", newSearch);
+document.addEventListener("click", e => { if(e.target.closest("[data-newsearch]")){ e.preventDefault(); newSearch(); } });
+$(".brand").addEventListener("click", e => { e.preventDefault(); newSearch(); });
 $("#tryrow").addEventListener("click", e => { const b = e.target.closest(".trybtn"); if(!b) return; $("#q").value = b.dataset.try; runSearch(b.dataset.try, {immediate:true}); });
 ["s-food","s-med","s-care","s-wiki","s-meal","s-usda","s-sp"].forEach(id => $("#" + id).addEventListener("change", () => { if(state.q) runSearch(state.q); }));
 $("#czchips").addEventListener("click", e => { const b = e.target.closest("[data-cz]"); if(!b) return; CHEESE_ST.cls = b.dataset.cz; renderCheeseDB(); });
@@ -4207,7 +4226,7 @@ $("#results").addEventListener("click", e => {
 });
 document.addEventListener("keydown", e => {
   if(e.key === "/" && !/input|textarea|select/i.test(document.activeElement.tagName)){ e.preventDefault(); showView("search"); $("#q").focus(); $("#q").select(); }
-  if(e.key === "Escape" && document.activeElement === $("#q")){ $("#q").value = ""; runSearch(""); $("#q").blur(); }
+  if(e.key === "Escape" && (document.activeElement === $("#q") || (state.q && state.view === "search" && !(() => { try{ return document.querySelector("dialog[open], :popover-open"); }catch(_){ return document.querySelector("dialog[open], .fnpop.is-open"); } })()))){ newSearch(); $("#q").blur(); }
 });
 
 /* scan */
