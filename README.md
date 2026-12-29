@@ -198,6 +198,8 @@ Every product (barcode, product search, medicines, your own additions) opens wit
 - how much there was to go on (no ingredient list means no "Good to buy");
 - the health rating, ultra-processing and flagged additives, as information.
 
+Sugar that may have been refined with bone char (invert sugar syrup, refined cane sugar) is never used for the decision or the product's verdict. Wherever sugar appears, a highlighted footnote pop-up explains it instead. The decision always ends with: *Your decision to buy, your choice.*
+
 INS numbers written without the E, as on Indian and Codex labels (`emulsifiers [322(i), 471]`, `INS 412`), are read as E-numbers in both engines.
 
 ## Adding products (community research)

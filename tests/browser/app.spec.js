@@ -600,3 +600,17 @@ test("add a product: checked, saved on this device, found by search, ready to se
   await expect(page.locator("#sec-local")).toContainText("Added by people");
   await expect(page.locator("#sec-local")).toContainText("Your addition");
 });
+
+test("sugar and bone char: a highlighted footnote pop-up that never changes the buy decision, plus the disclaimer", async ({ page }) => {
+  await page.goto(`${appOrigin}/`);
+  const r = await page.evaluate(() => {
+    const box = document.createElement("div"); document.body.appendChild(box);
+    box.innerHTML = productCard({ title: "Biscuits", text: "Wheat flour, invert sugar syrup, refined sugar, sunflower oil" });
+    return { title: box.querySelector(".decide__head b").textContent, fn: !!box.querySelector(".fnmark"), disc: box.querySelector(".decide__disc").textContent,
+      plain: (() => { const d = document.createElement("div"); d.innerHTML = productCard({ title: "Crackers", text: "Wheat flour, sunflower oil, salt" }); return [!!d.querySelector(".fnmark"), d.querySelector(".decide__disc").textContent]; })() };
+  });
+  expect(r).toEqual({ title: "Good to buy", fn: true, disc: "Your decision to buy, your choice.", plain: [false, "Your decision to buy, your choice."] });
+  await page.locator(".fnmark").last().click();
+  await expect(page.locator(".fnpop").last()).toBeVisible();
+  await expect(page.locator(".fnpop").last()).toContainText("bone char");
+});

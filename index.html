@@ -1038,6 +1038,17 @@ h1,h2,h3,h4,.pagehead h2,.rsec h2,.vbanner h3,.method h2,.step__txt h3,.tile.fea
 .mineitem{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 .mineitem b{font-size:14px} .mineitem small{display:block;color:var(--text2);font-size:12px}
 @media (max-width:640px){ .addprod .grid2{grid-template-columns:1fr} }
+
+.decide__fn{margin:10px 0 0}
+.fnmark{appearance:none;border:0;cursor:pointer;font:inherit;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#fff3b0;color:#5c4400;box-shadow:inset 0 0 0 1px #e6c94a}
+.fnmark sup{font-size:13px;line-height:0;margin-right:2px}
+.fnpop{max-width:min(420px,calc(100vw - 32px));border:1px solid #e6c94a;border-radius:14px;padding:14px 16px;background:#fffbe6;color:#3d3000;box-shadow:var(--shadow-lg);font-size:14px;line-height:1.5}
+.fnpop p{margin:6px 0 10px}
+.fnpop::backdrop{background:rgba(0,0,0,.18)}
+.fnpop:not(.is-open){display:none}
+.fnpop:popover-open{display:block}
+.fnpop.is-open{display:block;position:fixed;inset:auto 16px 16px 16px;margin:auto;z-index:1000}
+.decide__disc{margin:10px 0 0;font-size:12px;font-style:italic;color:var(--text2)}
 </style>
 </head>
 <body>
@@ -2087,11 +2098,12 @@ const BANNER = {
   egg:    ["Contains egg — non-vegetarian", "An egg or egg derivative was found. Switch to “Lacto-ovo vegetarian” at the top if egg is fine for you."],
   nonveg: ["Non-vegetarian", "At least one ingredient comes from meat, fish, insects, bone, or an animal-rennet source."]
 };
-function banner(a, extra){
-  const k = a.worst || "vegan";
-  const nothing = !a.hits.length;
+function banner(a, extra, text){
+  const dz = deciding(a);
+  const k = dz.worst || "vegan";
+  const nothing = !dz.hits.length;
   const [h, p] = nothing ? ["Nothing flagged", "No animal-derived or uncertain term from the index was found. Unrecognized terms and shared equipment can still matter."] : BANNER[k];
-  return '<div class="vbanner k-' + k + '"><div class="mark k-' + k + '" aria-hidden="true"></div><div><h3>' + h + '</h3><p>' + p + '</p>' + (nothing ? "" : fitHTML(a.fit)) + GUIDANCE_NOTE +
+  return '<div class="vbanner k-' + k + '"><div class="mark k-' + k + '" aria-hidden="true"></div><div><h3>' + h + '</h3><p>' + p + '</p>' + (nothing ? "" : fitHTML(dz.fit)) + (mentionsSugar(a, text) ? sugarFootnote() : "") + GUIDANCE_NOTE + '<p class="decide__disc">Your decision to buy, your choice.</p>' +
     '<p class="evidence-note"><b>Evidence:</b> Recognized terms in the supplied text were matched against Jaano Awareness’s curated reference; unrecognized terms are not verified.</p>' + (extra || "") + '</div></div>';
 }
 
@@ -2697,6 +2709,17 @@ function healthWrap(p){
   return '<details class="healthwrap"><summary>' + sum + '<span><b>Nutrition, processing &amp; additives</b><small>' + (h.score == null ? "No Nutri-Score recorded" : SCORE_LABEL(h.score)[0] + " · Jaano health rating") + (h.adds.length ? " · " + h.adds.length + " additive" + (h.adds.length === 1 ? "" : "s") : "") + (h.adds.some(a => a.level === "high" || a.level === "moderate") ? " · flagged" : "") + '</small></span></summary>' + healthPanel(p) + '</details>';
 }
 /* ---- the buy decision: one line on top of every product, then the few facts that decided it */
+/* sugar that may have been refined with bone char: shown as a footnote, never used for the buy decision */
+const boneCharSugar = e => /sugar/i.test(e.n) && e.k === "check" && !/bone (char|meal)/i.test(e.n);
+const SUGAR_NOTE = "Cane sugar can be refined with bone char (charred animal bone), but plain \u201csugar\u201d on a label isn't checked for this. Jaano doesn't use either for the buy decision. If it matters to you, ask the maker, or choose beet sugar, jaggery or a product labelled vegan.";
+let fnSeq = 0;
+/* the verdict shown on a product or label leaves bone-char sugar out; the ingredient itself still says "check" */
+function deciding(a){ const hits = a.hits.filter(e => !boneCharSugar(e)); return {hits, worst: worstK(hits), fit: overallFit(hits)}; }
+function sugarFootnote(){
+  const id = "fn-sugar-" + (++fnSeq);
+  return '<p class="decide__fn"><button type="button" class="fnmark" popovertarget="' + id + '" data-fn="' + id + '" aria-haspopup="dialog"><sup>*</sup> Sugar and bone char</button></p><div class="fnpop" id="' + id + '" popover role="note"><b>Footnote</b><p>' + esc(SUGAR_NOTE) + '</p><button type="button" class="btn sm ghost" popovertarget="' + id + '" popovertargetaction="hide" data-fn="' + id + '">Close</button></div>';
+}
+const mentionsSugar = (a, text) => a.hits.some(boneCharSugar) || /\bsugars?\b/i.test(text || "");
 function decide(o, a){
   const med = !!o.med;
   const reasons = [];          // [kind, html]   kind: no | check | ok | info
@@ -2706,7 +2729,8 @@ function decide(o, a){
   const hasList = !!o.text && !o.pseudo;
   const diet = DIET_SHORT[state.profile].toLowerCase();
   /* 1. diet */
-  const no = a.hits.filter(e => fit(e) === "no"), strict = a.hits.filter(e => fit(e) === "strict"), maybe = a.hits.filter(e => fit(e) === "maybe");
+  const counted = a.hits.filter(e => !boneCharSugar(e));
+  const no = counted.filter(e => fit(e) === "no"), strict = counted.filter(e => fit(e) === "strict"), maybe = counted.filter(e => fit(e) === "maybe");
   if(no.length){ lower("no"); reasons.push(["no", "Contains <b>" + names(no) + "</b>, which isn't " + diet + "."]); }
   if(strict.length){ lower("no"); reasons.push(["no", "<b>" + names(strict) + "</b> can be animal-derived and the source isn't stated. Strict mode treats that as a no."]); }
   if(maybe.length){ lower("check"); reasons.push(["check", "<b>" + names(maybe) + "</b> can be plant or animal-derived; the label doesn't say which. Check the maker's statement."]); }
@@ -2738,14 +2762,17 @@ function decide(o, a){
   const W = med
     ? {yes:"Suitable for you", no:"Not suitable for you", check:"Ask your pharmacist first", none:"Can't tell yet"}
     : {yes:"Good to buy", no:"Don't buy", check:"Check before you buy", none:"Can't tell yet"};
-  return {v, title: W[v], reasons};
+  const sugar = mentionsSugar(a, o.text);
+  return {v, title: W[v], reasons, sugar};
 }
 function decisionHTML(o, a){
   const d = decide(o, a);
   const ic = {yes: FIT_ICON.ok, no: FIT_ICON.no, check: FIT_ICON.maybe, none: FIT_ICON.maybe}[d.v];
   const who = [DIET_SHORT[state.profile]].concat([...myAlg()].map(id => ALG_BY[id] ? ALG_BY[id].name.toLowerCase() + "-free" : "")).filter(Boolean).join(" · ");
   return '<div class="decide d-' + d.v + '" role="note" aria-label="Decision: ' + esc(d.title) + '"><div class="decide__head"><span class="decide__ic">' + ic + '</span><div><b>' + esc(d.title) + '</b><small>For you: ' + esc(who) + ' · <button type="button" class="linkbtn" data-openprof="1">change</button></small></div></div>' +
-    (d.reasons.length ? '<ul>' + d.reasons.slice(0, 5).map(([k, t]) => '<li class="r-' + k + '">' + t + '</li>').join("") + '</ul>' : '') + '</div>';
+    (d.reasons.length ? '<ul>' + d.reasons.slice(0, 5).map(([k, t]) => '<li class="r-' + k + '">' + t + '</li>').join("") + '</ul>' : '') +
+    (d.sugar ? sugarFootnote() : '') +
+    '<p class="decide__disc">Your decision to buy, your choice.</p></div>';
 }
 function productCard(o){
   const a = analyze(o.text || "");
@@ -2759,15 +2786,16 @@ function productCard(o){
     : "";
   const offV = o.p ? offTag(o.p, "vegan") : null, offG = o.p ? offTag(o.p, "veg") : null;
   const offTxt = (v, w) => v ? '<span class="badge plain">Open Food Facts: ' + w + " " + {yes:"yes", no:"no", maybe:"maybe"}[v] + '</span>' : "";
+  const dz = deciding(a);   // bone-char sugar stays out of the verdict (see SUGAR_NOTE)
   let head;
   if(!o.text) head = '<span class="badge k-none">No ingredient list recorded</span>';
-  else if(!a.hits.length) head = '<span class="badge k-vegan"><i></i>Nothing flagged</span>';
-  else head = '<span class="badge k-' + a.worst + '"><i></i>' + K[a.worst].name + '</span>';
+  else if(!dz.hits.length) head = '<span class="badge k-vegan"><i></i>Nothing flagged</span>';
+  else head = '<span class="badge k-' + dz.worst + '"><i></i>' + K[dz.worst].name + '</span>';
   return '<article class="product">' +
     (o.img ? '<img src="' + esc(o.img) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=PH">' : PH) +
     '<div class="product__body"><h4>' + esc(o.title || "Unnamed product") + '</h4>' +
     '<div class="brandline">' + esc(o.sub || "") + '</div>' + decisionHTML(o, a) +
-    '<div class="verdictrow">' + head + (a.hits.length ? '<span class="fit ' + a.fit + '" style="margin:0">' + FIT_ICON[a.fit] + FIT_TEXT[a.fit] + '</span>' : '') + offTxt(offV, "vegan") + offTxt(offG, "vegetarian") + (o.badges || "") + '</div>' +
+    '<div class="verdictrow">' + head + (dz.hits.length ? '<span class="fit ' + dz.fit + '" style="margin:0">' + FIT_ICON[dz.fit] + FIT_TEXT[dz.fit] + '</span>' : '') + offTxt(offV, "vegan") + offTxt(offG, "vegetarian") + (o.badges || "") + '</div>' +
     '<p class="evidence-note"><b>Evidence:</b> ' + esc(evidence) + '</p>' + unknownNote +
     ((o.text || o.p) && !o.noAllergens ? (al => allergenPanel(al, glutenStatus(o.p, al), !!o.text))(productAllergens(o.p, o.text)) : '') +
     (o.text ? '<div class="ichips">' + a.chips + '</div>' : '') +
@@ -3248,7 +3276,7 @@ function runScan(text){
   if(!text){ out.innerHTML = '<div class="msg">Paste some text first — an ingredient list, menu or leaflet.</div>'; return; }
   const a = analyze(text);
   const sal = productAllergens(null, text);
-  out.innerHTML = banner(a) + coagulantPanel(text) +
+  out.innerHTML = banner(a, "", text) + coagulantPanel(text) +
     '<div class="panel" style="margin-bottom:16px"><h3>Gluten &amp; allergens</h3>' + allergenPanel(sal, glutenStatus(null, sal), true) + excipientHTML(text) + '</div>' +
     '<div class="panel"><h3>Every ingredient, colour-coded <span class="note-sm" style="font-weight:400">· ' + a.count + ' parts read · ' + a.hits.length + ' recognised</span></h3><div class="ichips">' + a.chips + '</div>' +
     '<p class="note-sm" style="margin:10px 0 0"><span class="badge k-vegan">vegan</span> <span class="badge k-veg">vegetarian</span> <span class="badge k-lacto">lacto-veg</span> <span class="badge k-check">check</span> <span class="badge k-egg">egg</span> <span class="badge k-nonveg">non-veg</span> <span class="badge k-none">unlisted = not in index</span></p></div>' +
@@ -4596,6 +4624,9 @@ document.addEventListener("click", e => {
 });
 renderMine();
 loadCommunity();
+if(!HTMLElement.prototype.hasOwnProperty("popover")){
+  document.addEventListener("click", e => { const b = e.target.closest("[data-fn]"); if(!b) return; const p = document.getElementById(b.dataset.fn); if(p) p.classList.toggle("is-open"); });
+}
 
 /* ====================================================================== RUST ENGINE
    The label scanner, diet classes, cheese coagulant rules, opening hours and link checks are written
