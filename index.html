@@ -4457,7 +4457,8 @@ document.addEventListener("click", e => {
 $("#wantprod").addEventListener("input", debounce(e => { EAT.product = e.target.value.trim(); if(EAT.places.length) renderEat(); }, 300));
 
 /* ---------- installable app (only when served over http/https) ---------- */
-if("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+/* not inside the native apps: they already serve every file from the app itself */
+if("serviceWorker" in navigator && /^https?:$/.test(location.protocol) && !(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform())) window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 
 /* ====================================================================== init */
 refreshKeyUI(); checkServerSpoon();
