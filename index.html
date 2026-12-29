@@ -2,7 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jaano">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
 <title>Jaano Awareness — is it vegan, vegetarian or non-veg?</title>
 <meta name="description" content="Instantly check whether any food, drink, medicine, vaccine or ingredient is vegan, lacto-vegetarian or non-vegetarian — with how each ingredient is derived. Plus a worldwide search for vegetarian and vegan restaurants.">
 <meta property="og:type" content="website">
@@ -1052,6 +1057,19 @@ h1,h2,h3,h4,.pagehead h2,.rsec h2,.vbanner h3,.method h2,.step__txt h3,.tile.fea
 
 .jumpnew{flex:none;display:inline-flex;align-items:center;gap:6px;appearance:none;border:0;cursor:pointer;font:inherit;font-size:13px;font-weight:600;padding:7px 13px;border-radius:99px;background:var(--brand);color:#fff}
 .jumpnew:hover{filter:brightness(1.08)}
+
+#toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#1d2a21;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;box-shadow:var(--shadow-lg);transition:opacity .2s,transform .2s;z-index:2000;max-width:calc(100vw - 32px);text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.top{padding-top:env(safe-area-inset-top)}
+.jump{top:calc(62px + env(safe-area-inset-top))}
+@media (max-width:760px){.jump{top:calc(56px + env(safe-area-inset-top))}}
+
+@media (max-width:560px){
+  .vbanner{grid-template-columns:1fr;gap:10px;padding:16px}
+  .vbanner .mark{width:40px;height:40px}
+  .vbanner h3{font-size:26px}
+  .vbanner .fit{display:inline-flex;flex-wrap:wrap;gap:4px}
+}
 </style>
 </head>
 <body>
@@ -1544,9 +1562,11 @@ h1,h2,h3,h4,.pagehead h2,.rsec h2,.vbanner h3,.method h2,.step__txt h3,.tile.fea
       <p>An independent reference for what is in your food, drink and medicine, and where it came from.</p>
       <p class="foot__meta" id="built"></p>
       <p class="foot__meta" id="engineinfo" title="Which engine reads labels on this device">Engine: JavaScript</p>
+      <p class="foot__meta" id="appver"></p>
+      <p class="foot__meta"><button type="button" class="linkbtn" id="installbtn" hidden>Install the app</button></p>
     </div>
     <nav class="foot__col" aria-label="Footer"><h4>Use</h4><a href="#search">Search</a><a href="#scan">Label checker</a><a href="#eat">Find food</a><a href="#index">Ingredient index</a><a href="#guide">Field guide</a></nav>
-    <div class="foot__col"><h4>Data</h4><p>Open Food Facts, USDA FoodData Central, openFDA and DailyMed, OpenStreetMap, Wikidata and Wikipedia. Each result names its source.</p><a href="https://github.com/ranjpun/Jaano-Awareness" target="_blank" rel="noopener">Source code on GitHub ↗</a></div>
+    <div class="foot__col"><h4>Data</h4><p>Open Food Facts, USDA FoodData Central, openFDA and DailyMed, OpenStreetMap, Wikidata and Wikipedia. Each result names its source.</p><a href="https://github.com/ranjpun/Jaano-Awareness" target="_blank" rel="noopener">Source code on GitHub ↗</a> · <a href="privacy.html">Privacy policy</a></div>
     <div class="foot__col"><h4>Honest limits</h4><p>Guidance, not certification. Not medical, religious or allergy advice. Recipes change, so check the pack in your hand.</p><p class="foot__meta">© 2026 ranjpun. All rights reserved. No copying without permission.</p></div>
   </div>
 </footer>
@@ -1677,6 +1697,10 @@ const VERIFIED = /*VI_START*/[{"n":"E100 Curcumin","aka":"Turmeric extract, curc
   /* additives and excipients win wherever the older ledger uses the same term; hidden-source entries come last
      so the curated dish and drink entries keep priority for everyday words */
   const top = VERIFIED.filter(e => e.c !== "hidden"), tail = VERIFIED.filter(e => e.c === "hidden");
+  /* a medicine excipient never takes a word the curated food entries already use ("milk solids", "stearic
+     acid", "baking soda"): on a food label the food entry is the right identity (the classes agree) */
+  const foodKw = new Set(DATA.filter(e => e.c !== "med" && e.c !== "vac").flatMap(e => (e.kw || []).map(k => k.toLowerCase())));
+  top.forEach(e => { if(e.c === "excip") e.kw = e.kw.filter(k => !foodKw.has(k.toLowerCase())); });
   const topKw = new Set(top.flatMap(e => e.kw));
   DATA.forEach(e => { if(e.c === "add" && (e.kw || []).length && e.kw.every(k => topKw.has(k.toLowerCase()))) e.sup = 1; });
   DATA.unshift(...top); DATA.push(...tail);
@@ -2782,7 +2806,7 @@ function decisionHTML(o, a){
   return '<div class="decide d-' + d.v + '" role="note" aria-label="Decision: ' + esc(d.title) + '"><div class="decide__head"><span class="decide__ic">' + ic + '</span><div><b>' + esc(d.title) + '</b><small>For you: ' + esc(who) + ' · <button type="button" class="linkbtn" data-openprof="1">change</button></small></div></div>' +
     (d.reasons.length ? '<ul>' + d.reasons.slice(0, 5).map(([k, t]) => '<li class="r-' + k + '">' + t + '</li>').join("") + '</ul>' : '') +
     (d.sugar ? sugarFootnote() : '') +
-    '<p class="decide__disc">Your decision to buy, your choice.</p></div>';
+    '<p class="decide__disc">Your decision to buy, your choice.' + (canShare() ? ' <button type="button" class="linkbtn" data-share="' + esc(JSON.stringify({t: (o.title || "") + ": " + d.title, r: (d.reasons[0] || [, ""])[1].replace(/<[^>]+>/g, "")})) + '">Share</button>' : '') + '</p></div>';
 }
 function productCard(o){
   const a = analyze(o.text || "");
@@ -4378,8 +4402,9 @@ async function barcodeFromPhoto(file){
     st.textContent = "No barcode found in that photo — try a sharper, closer shot.";
   }catch(err){ st.textContent = "No barcode found in that photo (" + (err.message || "unreadable") + ")."; }
 }
-$("#cambtn").addEventListener("click", startCam);
-$("#camquick").addEventListener("click", startCam);
+const scanBarcode = () => (window.nativeScan || startCam)();
+$("#cambtn").addEventListener("click", scanBarcode);
+$("#camquick").addEventListener("click", scanBarcode);
 $("#camclose").addEventListener("click", () => { stopCam(); $("#camdlg").close(); });
 $("#camdlg").addEventListener("close", stopCam);
 $("#camphoto").addEventListener("click", () => $("#barcodefile").click());
@@ -4645,6 +4670,93 @@ renderMine();
 loadCommunity();
 if(!HTMLElement.prototype.hasOwnProperty("popover")){
   document.addEventListener("click", e => { const b = e.target.closest("[data-fn]"); if(!b) return; const p = document.getElementById(b.dataset.fn); if(p) p.classList.toggle("is-open"); });
+}
+
+/* ====================================================================== APP: install, share, native iOS / Android
+   The same page runs in browsers (installable as an app on Android, iOS, Windows, macOS, Linux and ChromeOS)
+   and inside the native apps in apps/ (Capacitor), where it gets the native barcode scanner, the share
+   sheet and haptics, and fetches reviewed community products and update notices from the live site. */
+const LIVE_SITE = "https://ranjpun.github.io/Jaano-Awareness/";
+const NATIVE = !!(window.Capacitor && typeof Capacitor.isNativePlatform === "function" && Capacitor.isNativePlatform());
+const NATIVE_PLUGIN = name => (NATIVE && typeof Capacitor.registerPlugin === "function") ? Capacitor.registerPlugin(name) : null;
+function canShare(){ return NATIVE || !!navigator.share || !!navigator.clipboard; }
+async function shareText(title, text){
+  const url = LIVE_SITE;
+  try{
+    if(NATIVE){ await NATIVE_PLUGIN("Share").share({title, text, url, dialogTitle: "Share"}); return; }
+    if(navigator.share){ await navigator.share({title, text, url}); return; }
+    await navigator.clipboard.writeText(title + "\n" + text + "\n" + url);
+    toast("Copied, ready to paste.");
+  }catch(_){}
+}
+function toast(msg){
+  let t = document.getElementById("toast");
+  if(!t){ t = document.createElement("div"); t.id = "toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
+  t.textContent = msg; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 2600);
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-share]"); if(!b) return;
+  let d = {}; try{ d = JSON.parse(b.dataset.share); }catch(_){}
+  shareText("Jaano Awareness", [d.t, d.r].filter(Boolean).join("\n") + "\nYour decision to buy, your choice.");
+});
+/* browsers: offer installation where the browser supports it; Safari on iPhone/iPad gets instructions */
+let installEvt = null;
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; $("#installbtn").hidden = false; });
+window.addEventListener("appinstalled", () => { $("#installbtn").hidden = true; installEvt = null; });
+const standalone = () => window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+if(!NATIVE && !standalone() && /iPhone|iPad|iPod/.test(navigator.userAgent) && !/CriOS|FxiOS|EdgiOS/.test(navigator.userAgent)) $("#installbtn").hidden = false;
+$("#installbtn").addEventListener("click", async () => {
+  if(installEvt){ installEvt.prompt(); try{ await installEvt.userChoice; }catch(_){} installEvt = null; $("#installbtn").hidden = true; }
+  else toast("In Safari, tap the Share button, then “Add to Home Screen”.");
+});
+/* the version this page was built as (dist/version.json, written by jaano-build site) */
+async function versionInfo(base){ try{ const r = await fetch(base + "version.json", {cache: "no-store"}); return r.ok ? await r.json() : null; }catch(_){ return null; } }
+(async () => {
+  if(location.protocol === "file:") return;
+  const mine = await versionInfo(NATIVE ? "" : "./");
+  if(mine) $("#appver").textContent = "Version " + mine.version + " · built " + mine.built + (NATIVE ? " · " + Capacitor.getPlatform() + " app" : "");
+  if(!NATIVE || !mine) return;
+  const live = await versionInfo(LIVE_SITE);
+  if(live && live.built > mine.built) {
+    $("#appver").insertAdjacentHTML("beforeend", ' · <a href="' + LIVE_SITE + '" target="_blank" rel="noopener">a newer version (' + esc(live.built) + ') is out ↗</a>');
+  }
+})();
+if(NATIVE){
+  document.documentElement.dataset.native = Capacitor.getPlatform();
+  const BS = NATIVE_PLUGIN("BarcodeScanner"), Haptics = NATIVE_PLUGIN("Haptics");
+  const FORMATS = ["EAN_13", "EAN_8", "UPC_A", "UPC_E", "CODE_128", "ITF"];
+  window.nativeScan = async () => {
+    try{
+      if(Capacitor.getPlatform() === "android"){
+        const m = await BS.isGoogleBarcodeScannerModuleAvailable();
+        if(!m.available){ BS.installGoogleBarcodeScannerModule().catch(() => {}); toast("Getting the barcode scanner ready (one time). The camera opens now instead."); return startCam(); }
+      } else {
+        const p = await BS.checkPermissions();
+        if(p.camera !== "granted" && p.camera !== "limited"){ const q = await BS.requestPermissions(); if(q.camera !== "granted" && q.camera !== "limited"){ toast("Camera access is off. You can type the barcode instead, or allow the camera in Settings."); return; } }
+      }
+      const r = await BS.scan({formats: FORMATS});
+      const b = r && r.barcodes && r.barcodes[0];
+      const code = b && String(b.rawValue || b.displayValue || "").replace(/\D/g, "");
+      if(code){ Haptics.impact({style: "MEDIUM"}).catch(() => {}); gotBarcode(code); }
+    }catch(err){
+      if(/cancel/i.test(String(err && (err.message || err)))) return;
+      startCam();            // anything else: the in-page camera scanner still works
+    }
+  };
+  /* reviewed community products: the live list, not only the one bundled with this build */
+  fetch(LIVE_SITE + "data/community-products.json", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(j => {
+    const ok = j && (j.products || []).filter(p => p && typeof p.name === "string" && typeof p.ingredients === "string");
+    if(ok && ok.length >= COMMUNITY.length){ COMMUNITY.splice(0, COMMUNITY.length, ...ok); if(state.q) runSearch(state.q); }
+  }).catch(() => {});
+  /* Android back button: close a dialog, else go back to the search start, else leave the app */
+  const AppP = NATIVE_PLUGIN("App");
+  if(AppP) AppP.addListener("backButton", () => {
+    const dlg = document.querySelector("dialog[open]");
+    if(dlg){ dlg.close(); return; }
+    if(state.q){ newSearch(); return; }
+    if(state.view !== "search"){ showView("search"); return; }
+    AppP.exitApp();
+  });
 }
 
 /* ====================================================================== RUST ENGINE

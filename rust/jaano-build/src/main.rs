@@ -87,14 +87,14 @@ fn site(root: &Path, out: &Path) {
     }
     std::fs::create_dir_all(out).unwrap();
     let mut n = 0;
-    for f in ["index.html", "404.html", "manifest.webmanifest", "sw.js", "robots.txt", "sitemap.xml", "LICENSE", "CNAME", ".nojekyll"] {
+    for f in ["index.html", "404.html", "manifest.webmanifest", "sw.js", "robots.txt", "sitemap.xml", "privacy.html", "LICENSE", "CNAME", ".nojekyll"] {
         let p = root.join(f);
         if p.exists() {
             std::fs::copy(&p, out.join(f)).unwrap();
             n += 1;
         }
     }
-    for d in ["icons", "data", "pkg"] {
+    for d in ["icons", "data", "pkg", "store"] {
         let p = root.join(d);
         if p.is_dir() {
             let skip_pkg = |q: &Path| {
@@ -107,6 +107,11 @@ fn site(root: &Path, out: &Path) {
     if !out.join(".nojekyll").exists() {
         std::fs::write(out.join(".nojekyll"), "").unwrap();
     }
+    // version.json: the apps compare their bundled copy with the live site to say when a newer one is out
+    let secs = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).unwrap().as_secs();
+    let built = format!("{}T{:02}:{:02}Z", today(), secs % 86_400 / 3600, secs % 3600 / 60);
+    let version = env!("CARGO_PKG_VERSION");
+    std::fs::write(out.join("version.json"), format!("{{\"version\":\"{version}\",\"built\":\"{built}\"}}\n")).unwrap();
     // the sitemap says when the site last changed: the day it was built
     let sm = out.join("sitemap.xml");
     if let Ok(x) = std::fs::read_to_string(&sm) {

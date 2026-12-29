@@ -213,6 +213,15 @@ The Label checker has an **Add a product** form. The browser:
 
 **Send it in** opens the GitHub form `.github/ISSUE_TEMPLATE/add-product.yml`, already filled in (a free GitHub account is needed; a photo of the label can be attached). `.github/workflows/submission.yml` then runs `jaano-build submission`, which reads the issue only from the event file, validates it, researches it again (engine verdict, Open Food Facts, duplicates), replies on the issue and puts the product on a branch `submission/issue-N`. **Nothing goes live until the owner merges that branch**; the site then loads it from `data/community-products.json`. Verdicts are never stored: the page works them out from the ingredient text with its current rules.
 
+## Apps on every platform
+
+- **Any browser, any OS:** the site installs as an app (manifest with icons, shortcuts and screenshots, offline service worker). "Install the app" in the footer; on iPhone and iPad, Safari → Share → Add to Home Screen; on a Mac, Safari → File → Add to Dock.
+- **iOS, iPadOS, Apple-silicon Macs and Android:** native apps in `apps/` (Capacitor). The whole site and its reference are bundled, so they work offline; barcodes are scanned with the native ML Kit scanner; sharing uses the system share sheet. They read reviewed community products and the update notice from the live site. `.github/workflows/apps.yml` builds an Android APK and a Play App Bundle (signed when the upload-key secrets are set) and checks that the iOS project compiles.
+- **Windows:** the Microsoft Store package is made from the live site with PWABuilder.
+- **Keeping current:** `.github/workflows/refresh.yml` runs every Monday: latest Open Food Facts additives data, Verified Index rebuild, all tests, a check of every cited source link, and an issue with a branch to review.
+
+Store text, privacy answers, screenshots and step-by-step publishing: `store/listing.md`, `store/PUBLISHING.md`. Privacy policy: `privacy.html`.
+
 ## Search engines
 
 `sitemap.xml` lists the site and `robots.txt` allows every crawler. Search engines read `robots.txt` only from the root of a domain, so on `ranjpun.github.io/Jaano-Awareness/` submit the sitemap in Google Search Console (https://ranjpun.github.io/Jaano-Awareness/sitemap.xml); with a custom domain the robots file is picked up as well.

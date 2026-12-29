@@ -606,8 +606,8 @@ test("sugar and bone char: a highlighted footnote pop-up that never changes the 
   const r = await page.evaluate(() => {
     const box = document.createElement("div"); document.body.appendChild(box);
     box.innerHTML = productCard({ title: "Biscuits", text: "Wheat flour, invert sugar syrup, refined sugar, sunflower oil" });
-    return { title: box.querySelector(".decide__head b").textContent, fn: !!box.querySelector(".fnmark"), disc: box.querySelector(".decide__disc").textContent,
-      plain: (() => { const d = document.createElement("div"); d.innerHTML = productCard({ title: "Crackers", text: "Wheat flour, sunflower oil, salt" }); return [!!d.querySelector(".fnmark"), d.querySelector(".decide__disc").textContent]; })() };
+    return { title: box.querySelector(".decide__head b").textContent, fn: !!box.querySelector(".fnmark"), disc: box.querySelector(".decide__disc").firstChild.textContent.trim(),
+      plain: (() => { const d = document.createElement("div"); d.innerHTML = productCard({ title: "Crackers", text: "Wheat flour, sunflower oil, salt" }); return [!!d.querySelector(".fnmark"), d.querySelector(".decide__disc").firstChild.textContent.trim()]; })() };
   });
   expect(r).toEqual({ title: "Good to buy", fn: true, disc: "Your decision to buy, your choice.", plain: [false, "Your decision to buy, your choice."] });
   await page.locator(".fnmark").last().click();
@@ -640,4 +640,38 @@ test("starting fresh: clear, New search, logo and Escape all reset the search an
   await page.fill("#q", "shellac"); await page.keyboard.press("Enter");
   await expect(page.locator("#sec-local")).toContainText("Shellac");
   await expect(page.locator("#sec-local")).not.toContainText("Lard");
+});
+
+test("native app: the camera button uses the native barcode scanner and searches the code", async ({ page }) => {
+  await page.addInitScript(() => {
+    window.__scans = 0;
+    window.Capacitor = {
+      isNativePlatform: () => true, getPlatform: () => "ios",
+      registerPlugin: name => ({
+        BarcodeScanner: { checkPermissions: async () => ({ camera: "granted" }), requestPermissions: async () => ({ camera: "granted" }),
+          scan: async () => { window.__scans++; return { barcodes: [{ rawValue: "4006381333931" }] }; } },
+        Haptics: { impact: async () => {} },
+        Share: { share: async o => { window.__shared = o; } },
+        App: { addListener: () => {}, exitApp: () => {} }
+      })[name]
+    };
+  });
+  await page.goto(`${appOrigin}/`);
+  expect(await page.evaluate(() => document.documentElement.dataset.native)).toBe("ios");
+  await page.click("#cambtn");
+  await expect.poll(() => page.evaluate(() => [window.__scans, document.querySelector("#q").value])).toEqual([1, "4006381333931"]);
+  // share from a decision uses the native share sheet
+  await page.evaluate(() => { const d = document.createElement("div"); d.id = "sharetest"; d.innerHTML = productCard({ title: "Crackers", text: "Wheat flour, salt" }); document.body.appendChild(d); });
+  await page.click("#sharetest [data-share]");
+  await expect.poll(() => page.evaluate(() => window.__shared && window.__shared.text)).toContain("Good to buy");
+});
+
+test("installable everywhere: complete manifest and a privacy policy", async ({ page, request }) => {
+  const m = await (await request.get(`${appOrigin}/manifest.webmanifest`)).json();
+  for (const k of ["id", "name", "short_name", "start_url", "scope", "display", "icons", "shortcuts", "screenshots", "categories"]) expect(m[k], k).toBeTruthy();
+  expect(m.icons.some(i => i.purpose === "maskable")).toBe(true);
+  for (const s of m.screenshots) expect((await request.get(`${appOrigin}/${s.src}`)).status(), s.src).toBe(200);
+  await page.goto(`${appOrigin}/privacy.html`);
+  await expect(page.locator("h1")).toHaveText("Privacy policy");
+  await expect(page.locator("body")).toContainText("No accounts, no ads, no analytics, no tracking");
 });

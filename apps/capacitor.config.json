@@ -1,0 +1,21 @@
+{
+  "appId": "io.github.ranjpun.jaano",
+  "appName": "Jaano Awareness",
+  "webDir": "../dist",
+  "backgroundColor": "#EAF2EA",
+  "loggingBehavior": "debug",
+  "android": {
+    "allowMixedContent": false
+  },
+  "ios": {
+    "contentInset": "never",
+    "limitsNavigationsToAppBoundDomains": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 800,
+      "backgroundColor": "#EAF2EA",
+      "showSpinner": false
+    }
+  }
+}

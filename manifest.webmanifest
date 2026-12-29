@@ -1,12 +1,34 @@
 {
+  "id": "/Jaano-Awareness/",
   "name": "Jaano Awareness — vegan, vegetarian or non-veg?",
   "short_name": "Jaano Awareness",
   "description": "Know what's in your food: check any food, ingredient, medicine or vaccine for vegan, vegetarian, lacto-vegetarian or non-vegetarian, and find veg food anywhere.",
+  "lang": "en",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
   "background_color": "#f3f5f2",
   "theme_color": "#2b5c3b",
+  "categories": [
+    "food",
+    "health",
+    "lifestyle",
+    "shopping",
+    "utilities"
+  ],
+  "launch_handler": {
+    "client_mode": [
+      "navigate-existing",
+      "auto"
+    ]
+  },
   "icons": [
     {
       "src": "icons/icon-192.png",
@@ -25,6 +47,64 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Scan a barcode",
+      "short_name": "Scan",
+      "url": "./#scan",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Check a label",
+      "short_name": "Label",
+      "url": "./#scan",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Find veg food near me",
+      "short_name": "Find food",
+      "url": "./#eat",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "store/screens/phone-1.png",
+      "sizes": "1080x2340",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "The buy decision on top of every product"
+    },
+    {
+      "src": "store/screens/phone-2.png",
+      "sizes": "1080x2340",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Check any ingredient list"
+    },
+    {
+      "src": "store/screens/wide-1.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Jaano Awareness on a computer"
     }
   ]
 }

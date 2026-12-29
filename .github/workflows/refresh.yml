@@ -1,0 +1,109 @@
+name: Weekly data refresh
+
+# Keeps the reference current without anyone remembering to:
+#  1. fetches the latest Open Food Facts additives taxonomy (names, EFSA links, vegan flags);
+#  2. rebuilds the Verified Index with the Rust builder and re-records the engine parity fixtures;
+#  3. runs every test;
+#  4. checks that every cited source link still answers.
+# Changes go to a branch auto/refresh-<date> and an issue is opened (or updated) for review.
+# Nothing reaches the live site until the owner merges it.
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"     # Mondays 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Latest Open Food Facts additives taxonomy
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/additives.txt" \
+            https://raw.githubusercontent.com/openfoodfacts/openfoodfacts-server/main/taxonomies/additives.txt \
+          || curl -fsSL --retry 3 -o "$RUNNER_TEMP/additives.txt" \
+            https://raw.githubusercontent.com/openfoodfacts/openfoodfacts-server/main/taxonomies/food/additives.txt
+          # sanity: a real taxonomy has hundreds of E-number entries
+          test "$(grep -cE '^en: ?E[0-9]' "$RUNNER_TEMP/additives.txt")" -gt 300
+          cp "$RUNNER_TEMP/additives.txt" tools/verified/off-additives.txt
+
+      - name: Rebuild the Verified Index and the parity fixtures
+        run: |
+          # rebuild with the old date first, so a week with no real change leaves no diff
+          cargo run -q -p jaano-build --release --locked -- verified --date "$(jq -r .built data/verified-index.json)"
+          if ! git diff --quiet -- data/verified-index.json index.html; then
+            cargo run -q -p jaano-build --release --locked -- verified
+          fi
+          npm ci
+          npx playwright install --with-deps chromium
+          node tools/export-parity.js
+
+      - name: Tests
+        run: |
+          cargo test --workspace --locked -q
+          npx playwright test
+
+      - name: Check cited source links
+        run: |
+          jq -r '.entries[].sources[].url' data/verified-index.json > "$RUNNER_TEMP/urls"
+          jq -r '.. | objects | select(has("url")) | .url' data/cheese-rennet.json >> "$RUNNER_TEMP/urls"
+          sort -u "$RUNNER_TEMP/urls" | grep '^https://' > "$RUNNER_TEMP/u"
+          : > "$RUNNER_TEMP/dead"
+          while read -r u; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -L --max-time 25 -A "Mozilla/5.0 (compatible; JaanoAwareness-linkcheck/1.0; +https://github.com/ranjpun/Jaano-Awareness)" "$u" || echo 000)
+            case "$code" in 2*|3*|401|403|405|429) ;; *) echo "- $code $u" >> "$RUNNER_TEMP/dead" ;; esac
+          done < "$RUNNER_TEMP/u"
+          echo "checked $(wc -l < "$RUNNER_TEMP/u") links, $(wc -l < "$RUNNER_TEMP/dead") not answering"
+
+      - name: Branch and issue for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          d=$(date -u +%F)
+          changed=$(git status --porcelain | wc -l)
+          {
+            echo "### Weekly data refresh, $d"
+            echo
+            if [ "$changed" -gt 0 ]; then
+              git config user.name "github-actions[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git switch -c "auto/refresh-$d"
+              git add -A
+              git commit -qm "Weekly data refresh $d"
+              git push -qf origin "auto/refresh-$d"
+              echo "Changed files (all tests passed):"
+              git show --stat --format= HEAD | sed 's/^/    /'
+              echo
+              echo "[Review and merge](https://github.com/$GITHUB_REPOSITORY/compare/main...auto/refresh-$d?expand=1). Merging publishes it."
+            else
+              echo "No data changes this week."
+            fi
+            echo
+            if [ -s "$RUNNER_TEMP/dead" ]; then
+              echo "Source links that didn't answer (check them; some sites block automated checks):"
+              cat "$RUNNER_TEMP/dead"
+            else
+              echo "Every cited source link answered."
+            fi
+          } > "$RUNNER_TEMP/report.md"
+          cat "$RUNNER_TEMP/report.md"
+          if [ "$changed" -gt 0 ] || [ -s "$RUNNER_TEMP/dead" ]; then
+            gh label create data-refresh --color 0e8a16 --description "Automatic weekly data refresh" 2>/dev/null || true
+            n=$(gh issue list --label data-refresh --state open --json number --jq '.[0].number')
+            if [ -n "$n" ]; then gh issue comment "$n" --body-file "$RUNNER_TEMP/report.md"
+            else gh issue create --title "Weekly data refresh" --label data-refresh --body-file "$RUNNER_TEMP/report.md"; fi
+          fi

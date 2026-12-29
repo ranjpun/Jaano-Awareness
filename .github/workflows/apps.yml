@@ -1,0 +1,130 @@
+name: Native apps (Android and iOS)
+
+# Builds the store apps from the same site: the Rust engine is compiled to WebAssembly, the site is
+# assembled in dist/, and Capacitor bundles it into the Android and iOS projects in apps/.
+#   Android: a debug APK to install directly, and a release App Bundle (.aab) for Google Play,
+#            signed when the upload key secrets are set (see store/PUBLISHING.md).
+#   iOS:     a simulator build that proves the Xcode project compiles; the App Store build is
+#            archived and uploaded from Xcode on a Mac (see store/PUBLISHING.md).
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: apps-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: wasm-pack
+      - run: wasm-pack build rust/jaano-wasm --release --target web --out-dir ../../pkg --no-typescript
+      - run: cargo run -q -p jaano-build --release --locked -- site --out dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          include-hidden-files: true
+
+  android:
+    needs: web
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: apps
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: apps/package-lock.json
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      - run: npm ci
+      - run: npx cap sync android
+      - name: Upload key (only if the secrets are set)
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+            {
+              echo "JAANO_KEYSTORE=$RUNNER_TEMP/upload.jks"
+              echo "JAANO_KEYSTORE_PASSWORD=$KEYSTORE_PASSWORD"
+              echo "JAANO_KEY_ALIAS=$KEY_ALIAS"
+              echo "JAANO_KEY_PASSWORD=$KEY_PASSWORD"
+            } >> "$GITHUB_ENV"
+            echo "Release bundle will be signed with the upload key."
+          else
+            echo "No upload key secrets: the release bundle is built unsigned."
+          fi
+      - name: Build APK and App Bundle
+        working-directory: apps/android
+        run: ./gradlew --no-daemon assembleDebug bundleRelease -PversionCode=${{ github.run_number }} -PversionName=1.0.${{ github.run_number }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: |
+            apps/android/app/build/outputs/apk/debug/app-debug.apk
+            apps/android/app/build/outputs/bundle/release/app-release.aab
+
+  ios:
+    needs: web
+    runs-on: macos-15
+    defaults:
+      run:
+        working-directory: apps
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: apps/package-lock.json
+      - run: npm ci
+      - run: npx cap sync ios
+      - name: Build for the iOS Simulator (no signing)
+        working-directory: apps/ios/App
+        run: |
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO CURRENT_PROJECT_VERSION=${{ github.run_number }} MARKETING_VERSION=1.0.${{ github.run_number }} \
+            -derivedDataPath build build | tail -40
+      - name: Package the simulator app
+        run: cd ios/App/build/Build/Products/Release-iphonesimulator && zip -qr "$GITHUB_WORKSPACE/JaanoAwareness-simulator.zip" App.app
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios-simulator
+          path: JaanoAwareness-simulator.zip
