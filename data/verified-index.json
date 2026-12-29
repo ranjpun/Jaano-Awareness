@@ -13707,7 +13707,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -13755,7 +13755,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -13794,7 +13794,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -13829,7 +13829,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -13864,7 +13864,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -13899,7 +13899,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -13930,7 +13930,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -13977,7 +13977,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -14016,7 +14016,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -14056,8 +14056,8 @@
      "url": "https://www.gov.uk/government/publications/use-of-human-and-animal-products-in-vaccines/guide-to-the-use-of-human-and-animal-products-in-vaccines"
     },
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     }
    ],
    "vi": {
@@ -14093,7 +14093,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -14163,7 +14163,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -14197,7 +14197,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -14227,12 +14227,12 @@
    "h": "Purified bee wax; animal product without killing.",
    "sources": [
     {
-     "label": "UK Medicines Information Q&A: Excipients, considerations for vegan patients (2019)",
-     "url": "https://www.sps.nhs.uk/wp-content/uploads/2019/07/QA-Vegan-excipients-2019.docx"
+     "label": "NHS Specialist Pharmacy Service: Avoiding animal contents within medicines",
+     "url": "https://sps.nhs.uk/articles/avoiding-animal-contents-within-medicines/"
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -14279,7 +14279,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -14315,7 +14315,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -14804,8 +14804,8 @@
    "h": "Human-derived, not animal; recombinant versions exist. Listed for some vaccines and biologics.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     },
     {
      "label": "UKHSA: Guide to the use of human and animal products in vaccines",
@@ -14839,8 +14839,8 @@
    "h": "Trace from vaccine cell culture.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     }
    ],
    "vi": {
@@ -14871,8 +14871,8 @@
    "h": "Used to grow cells for some vaccines; traces may remain.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     },
     {
      "label": "UKHSA: Guide to the use of human and animal products in vaccines",
@@ -14907,8 +14907,8 @@
    "h": "Egg-grown influenza and yellow fever vaccines can contain traces of egg protein.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     },
     {
      "label": "UKHSA: Guide to the use of human and animal products in vaccines",
@@ -14943,8 +14943,8 @@
    "h": "Used to grow measles/mumps virus and rabies vaccines.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     },
     {
      "label": "UKHSA: Guide to the use of human and animal products in vaccines",
@@ -14983,8 +14983,8 @@
      "url": "https://www.gov.uk/government/publications/use-of-human-and-animal-products-in-vaccines/guide-to-the-use-of-human-and-animal-products-in-vaccines"
     },
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     }
    ],
    "vi": {
@@ -15017,7 +15017,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     },
     {
      "label": "Gloucestershire Hospitals NHS: Drugs of animal origin guidance",
@@ -15054,7 +15054,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15086,7 +15086,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15118,7 +15118,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15148,7 +15148,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15179,7 +15179,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15210,7 +15210,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15243,7 +15243,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15275,7 +15275,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15307,7 +15307,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15345,7 +15345,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15377,7 +15377,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15413,7 +15413,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15448,7 +15448,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15479,7 +15479,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15510,7 +15510,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15541,7 +15541,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15573,7 +15573,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15604,7 +15604,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15635,7 +15635,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15666,7 +15666,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15695,12 +15695,12 @@
    "h": "Used widely in injections and vaccines; oleic acid is usually vegetable.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15728,7 +15728,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15758,7 +15758,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15790,7 +15790,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15822,7 +15822,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15853,7 +15853,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15888,7 +15888,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15919,7 +15919,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15951,7 +15951,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -15982,7 +15982,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16016,7 +16016,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16048,7 +16048,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16079,7 +16079,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16110,7 +16110,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16138,7 +16138,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     },
     {
      "label": "The Pharmaceutical Journal: Going vegan, the rise of animal-free medicines",
@@ -16173,7 +16173,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16204,7 +16204,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16234,7 +16234,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16265,7 +16265,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16293,7 +16293,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16324,7 +16324,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16356,7 +16356,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16388,7 +16388,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16418,7 +16418,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16450,7 +16450,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16480,7 +16480,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16510,7 +16510,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16542,7 +16542,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16572,7 +16572,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16603,7 +16603,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16635,7 +16635,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16667,7 +16667,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16698,7 +16698,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16729,7 +16729,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16760,7 +16760,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16790,7 +16790,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16821,7 +16821,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16851,7 +16851,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16885,7 +16885,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16915,7 +16915,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16947,7 +16947,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -16979,7 +16979,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17009,7 +17009,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17040,7 +17040,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17073,7 +17073,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17105,7 +17105,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17137,7 +17137,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17167,7 +17167,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17197,7 +17197,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17225,7 +17225,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17253,7 +17253,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17281,7 +17281,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17309,7 +17309,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17340,7 +17340,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17371,7 +17371,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17406,7 +17406,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17438,7 +17438,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17466,7 +17466,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17494,7 +17494,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17522,7 +17522,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17550,7 +17550,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17578,7 +17578,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17611,7 +17611,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17639,7 +17639,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17670,7 +17670,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17700,7 +17700,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17731,7 +17731,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17759,7 +17759,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17791,7 +17791,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17821,7 +17821,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17851,7 +17851,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17879,7 +17879,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17910,7 +17910,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17938,7 +17938,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17966,7 +17966,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -17996,7 +17996,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18026,7 +18026,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18054,7 +18054,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18086,7 +18086,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18117,12 +18117,12 @@
    "h": "Synthetic.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18153,7 +18153,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18184,7 +18184,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18215,7 +18215,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18246,7 +18246,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18274,7 +18274,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18304,7 +18304,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18336,7 +18336,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18368,7 +18368,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18404,7 +18404,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18435,7 +18435,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18469,7 +18469,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18504,7 +18504,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18534,12 +18534,12 @@
    "h": "Synthetic.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18569,12 +18569,12 @@
    "h": "Synthetic.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18604,8 +18604,8 @@
    "h": "Organomercury compound.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     }
    ],
    "vi": {
@@ -18637,7 +18637,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18671,7 +18671,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18703,7 +18703,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18735,7 +18735,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18765,7 +18765,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18793,7 +18793,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18825,7 +18825,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18857,7 +18857,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18892,7 +18892,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18923,7 +18923,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18954,7 +18954,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -18986,7 +18986,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19022,7 +19022,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19058,7 +19058,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19093,7 +19093,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19128,7 +19128,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19161,7 +19161,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19191,7 +19191,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19222,7 +19222,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19260,7 +19260,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19323,7 +19323,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19354,7 +19354,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19386,7 +19386,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19417,7 +19417,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19448,7 +19448,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19476,7 +19476,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19504,7 +19504,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19532,7 +19532,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19564,7 +19564,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19594,7 +19594,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19627,7 +19627,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19657,7 +19657,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19689,7 +19689,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19717,7 +19717,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19745,7 +19745,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19775,7 +19775,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19803,7 +19803,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19831,7 +19831,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19859,7 +19859,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19887,7 +19887,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19915,7 +19915,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -19977,7 +19977,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20005,7 +20005,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20033,7 +20033,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20061,7 +20061,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20092,7 +20092,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20123,7 +20123,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20155,7 +20155,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20187,7 +20187,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20219,7 +20219,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20251,7 +20251,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20279,7 +20279,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20307,7 +20307,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20335,7 +20335,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20365,7 +20365,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20395,7 +20395,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20426,7 +20426,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20454,7 +20454,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20484,7 +20484,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20546,7 +20546,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -20638,7 +20638,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -21447,7 +21447,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -21477,7 +21477,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -21508,7 +21508,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -21539,7 +21539,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -21569,7 +21569,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -21600,7 +21600,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -21631,7 +21631,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -21661,7 +21661,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -21693,7 +21693,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -21723,7 +21723,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -21755,7 +21755,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -21788,7 +21788,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     },
     {
      "label": "The Pharmaceutical Journal: Going vegan, the rise of animal-free medicines",
@@ -22050,8 +22050,8 @@
    "h": "Microbial, not animal.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     }
    ],
    "vi": {
@@ -22081,8 +22081,8 @@
    "h": "Synthetic.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     }
    ],
    "vi": {
@@ -22114,8 +22114,8 @@
    "h": "Mineral.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     }
    ],
    "vi": {
@@ -22142,8 +22142,8 @@
    "h": "Microbial.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     }
    ],
    "vi": {
@@ -22170,8 +22170,8 @@
    "h": "Plant-derived.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     }
    ],
    "vi": {
@@ -22198,8 +22198,8 @@
    "h": "Refining route not stated.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     }
    ],
    "vi": {
@@ -22229,8 +22229,8 @@
    "h": "Microbial (hepatitis B, HPV vaccines).",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     }
    ],
    "vi": {
@@ -22263,8 +22263,8 @@
    "h": "Continuous cell lines; Vero originates from African green monkey kidney.",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     },
     {
      "label": "UKHSA: Guide to the use of human and animal products in vaccines",
@@ -22302,8 +22302,8 @@
    "h": "Synthetic lipids (cholesterol listed separately).",
    "sources": [
     {
-     "label": "CDC Pink Book Appendix B: Vaccine excipient summary",
-     "url": "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"
+     "label": "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)",
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"
     }
    ],
    "vi": {
@@ -22334,7 +22334,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22365,7 +22365,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22393,7 +22393,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22423,7 +22423,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22454,7 +22454,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22485,7 +22485,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22517,7 +22517,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22551,7 +22551,7 @@
     },
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22612,7 +22612,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22643,7 +22643,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22674,7 +22674,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22705,7 +22705,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22735,7 +22735,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22765,7 +22765,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22798,7 +22798,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {
@@ -22831,7 +22831,7 @@
    "sources": [
     {
      "label": "US FDA Inactive Ingredient Database (excipients in approved drugs)",
-     "url": "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"
+     "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"
     }
    ],
    "vi": {

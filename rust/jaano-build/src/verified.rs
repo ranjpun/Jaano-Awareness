@@ -16,16 +16,17 @@ static SRC: &[(&str, &str, &str)] = &[
     ("EU1169", "EU Reg. 1169/2011 on food information (allergen labelling of egg, milk, fish)", "https://eur-lex.europa.eu/eli/reg/2011/1169/oj"),
     ("FDA101", "US FDA 21 CFR 101.22: natural flavor may include meat, seafood, poultry, eggs or dairy", "https://www.ecfr.gov/current/title-21/section-101.22"),
     ("SPS", "NHS Specialist Pharmacy Service: Avoiding animal contents within medicines", "https://sps.nhs.uk/articles/avoiding-animal-contents-within-medicines/"),
-    ("SPSQA", "UK Medicines Information Q&A: Excipients, considerations for vegan patients (2019)", "https://www.sps.nhs.uk/wp-content/uploads/2019/07/QA-Vegan-excipients-2019.docx"),
+    // the 2019 UKMi Q&A link no longer resolves; SPS current guidance replaces it (same entry as SPS, listed once)
+    ("SPSQA", "NHS Specialist Pharmacy Service: Avoiding animal contents within medicines", "https://sps.nhs.uk/articles/avoiding-animal-contents-within-medicines/"),
     ("VSOC", "The Vegan Society: Practical considerations for vegan-friendly medicines", "https://www.vegansociety.com/node/130863"),
     ("PJ", "The Pharmaceutical Journal: Going vegan, the rise of animal-free medicines", "https://pharmaceutical-journal.com/article/feature/going-vegan-the-rise-of-animal-free-medicines"),
     ("BMJ", "Tatham & Patel, BMJ 2014: animal-derived excipients in the 100 most prescribed medicines", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4173731"),
     ("UKHSA", "UKHSA: Guide to the use of human and animal products in vaccines", "https://www.gov.uk/government/publications/use-of-human-and-animal-products-in-vaccines/guide-to-the-use-of-human-and-animal-products-in-vaccines"),
     ("GEL", "UKHSA: Vaccines and porcine gelatine", "https://www.gov.uk/government/publications/vaccines-and-porcine-gelatine/vaccines-and-porcine-gelatine"),
     ("GLOS", "Gloucestershire Hospitals NHS: Drugs of animal origin guidance", "https://www.gloshospitals.nhs.uk/documents/26266/Drugs_of_Animal_Origin_Guidance.pdf"),
-    ("IID", "US FDA Inactive Ingredient Database (excipients in approved drugs)", "https://www.accessdata.fda.gov/scripts/cder/iig/index.cfm"),
+    ("IID", "US FDA Inactive Ingredient Database (excipients in approved drugs)", "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-database-download"),
     ("EMA", "EMA: Annex on excipients with known effect in the labelling and package leaflet", "https://www.ema.europa.eu/en/annex-european-commission-guideline-excipients-labelling-and-package-leaflet-medicinal-products-human-use"),
-    ("CDC", "CDC Pink Book Appendix B: Vaccine excipient summary", "https://www.cdc.gov/vaccines/pubs/pinkbook/downloads/appendices/B/excipient-table-2.pdf"),
+    ("CDC", "CDC Pink Book Appendix B: Vaccines (vaccine ingredient tables)", "https://www.cdc.gov/pinkbook/hcp/table-of-contents/appendix-b-vaccines.html"),
     ("VRG", "Vegetarian Resource Group: Guide to Food Ingredients", "https://www.vrg.org/ingredients/index.php"),
 ];
 
@@ -203,7 +204,8 @@ fn entry(name: &str, aka: &str, c: &str, fnc: &str, v: &str, frm: &str, how: &st
     if v == "L" && !DAIRY.is_match(&o) {
         o.push_str(" (dairy)");
     }
-    let sources: Vec<Value> = srcs.iter().map(|k| { let (l, u) = src(k); json!({"label": l, "url": u}) }).collect();
+    let mut seen_urls = HashSet::new();
+    let sources: Vec<Value> = srcs.iter().map(|k| src(k)).filter(|(_, u)| seen_urls.insert(u.clone())).map(|(l, u)| json!({"label": l, "url": u})).collect();
     let mut e = Map::new();
     e.insert("n".into(), json!(name));
     e.insert("aka".into(), json!(aka));

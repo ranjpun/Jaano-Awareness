@@ -64,7 +64,8 @@ jobs:
           sort -u "$RUNNER_TEMP/urls" | grep '^https://' > "$RUNNER_TEMP/u"
           : > "$RUNNER_TEMP/dead"
           while read -r u; do
-            code=$(curl -s -o /dev/null -w '%{http_code}' -L --max-time 25 -A "Mozilla/5.0 (compatible; JaanoAwareness-linkcheck/1.0; +https://github.com/ranjpun/Jaano-Awareness)" "$u" || echo 000)
+            code=$(curl -s -o /dev/null -w '%{http_code}' -L --max-time 25 -A "Mozilla/5.0 (compatible; JaanoAwareness-linkcheck/1.0; +https://github.com/ranjpun/Jaano-Awareness)" "$u") || true
+            code=${code:-000}
             case "$code" in 2*|3*|401|403|405|429) ;; *) echo "- $code $u" >> "$RUNNER_TEMP/dead" ;; esac
           done < "$RUNNER_TEMP/u"
           echo "checked $(wc -l < "$RUNNER_TEMP/u") links, $(wc -l < "$RUNNER_TEMP/dead") not answering"
