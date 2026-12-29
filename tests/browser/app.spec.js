@@ -549,3 +549,54 @@ test("label engine: Rust/WebAssembly on the built site, JavaScript fallback othe
   }));
   expect(r).toEqual({ worst: "nonveg", veg: "lacto", coag: "fpc", open: true, url: "", place: "veg_only" });
 });
+
+test("buy decision summary sits on top of a product and follows diet and allergens", async ({ page }) => {
+  await page.goto(`${appOrigin}/`);
+  const r = await page.evaluate(() => {
+    const t = o => { const d = document.createElement("div"); d.innerHTML = productCard(o); return d.querySelector(".decide__head b").textContent; };
+    const out = {
+      gel: t({ title: "Gummies", text: "Sugar, glucose syrup, gelatine, citric acid" }),
+      plain: t({ title: "Crackers", text: "Wheat flour, sunflower oil, salt" }),
+      e471: t({ title: "Bread", text: "Wheat flour, water, emulsifier (471), yeast" }),
+      none: t({ title: "Mystery" }),
+      first: (() => { const d = document.createElement("div"); d.innerHTML = productCard({ title: "X", sub: "Brand", text: "Wheat flour" }); return d.querySelector(".product__body").children[2].className; })()
+    };
+    state.strict = false;
+    out.e471loose = t({ title: "Bread", text: "Wheat flour, water, emulsifier (471), yeast" });
+    state.strict = true;
+    state.allergens = ["milk"];
+    out.milk = t({ title: "Biscuits", text: "Wheat flour, sugar, milk solids" });
+    state.allergens = [];
+    return out;
+  });
+  expect(r).toEqual({ gel: "Don't buy", plain: "Good to buy", e471: "Don't buy", e471loose: "Check before you buy", none: "Can't tell yet", first: "decide d-yes", milk: "Don't buy" });
+});
+
+test("INS numbers without the E are recognised in Rust and JavaScript alike", async ({ page }) => {
+  await page.goto(`${appOrigin}/`);
+  const names = await page.evaluate(() => analyze("Raising agents [503(ii), 500(ii)], emulsifiers [322(i), 471], colour INS 150d").hits.map(e => e.n.split(" ")[0]));
+  expect(names).toEqual(expect.arrayContaining(["E503", "E500", "E322", "E471", "E150d"]));
+});
+
+test("add a product: checked, saved on this device, found by search, ready to send in", async ({ page }) => {
+  await page.goto(`${appOrigin}/#scan`);
+  await page.fill("#ap-name", "Test Cookies");
+  await page.fill("#ap-brand", "Jaano Test");
+  await page.fill("#ap-code", "4006381333932");
+  await page.fill("#ap-ing", "Wheat flour, sugar, butter, emulsifier (471)");
+  await page.click("#ap-go");
+  await expect(page.locator("#ap-out")).toContainText("barcode whose last digit");
+  await page.fill("#ap-code", "4006381333931");
+  await page.click("#ap-go");
+  await expect(page.locator("#aps-save")).toContainText("Saved", { timeout: 20000 });
+  await expect(page.locator("#ap-card .decide__head b")).toHaveText("Don't buy");
+  await expect(page.locator("#ap-card .decide")).toContainText("Strict mode");
+  const href = await page.locator("[data-apsend]").getAttribute("href");
+  expect(href).toContain("github.com/ranjpun/Jaano-Awareness/issues/new?template=add-product.yml");
+  expect(decodeURIComponent(href.replace(/\+/g, " "))).toContain("Wheat flour, sugar, butter, emulsifier (471)");
+  await expect(page.locator("#ap-mine")).toContainText("Test Cookies");
+  await page.goto(`${appOrigin}/`);
+  await page.fill("#q", "jaano test cookies");
+  await expect(page.locator("#sec-local")).toContainText("Added by people");
+  await expect(page.locator("#sec-local")).toContainText("Your addition");
+});

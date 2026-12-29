@@ -165,8 +165,50 @@ fn ascii_word(p: &str) -> String {
     p.replace(r"\b", r"(?-u:\b)")
 }
 
+
+// ---------------------------------------------------------------------------------------------
+// INS numbers
+
+const INS_CLASS: &str = "(?:emulsifiers?|stabili[sz]ers?|thickeners?|thickening agents?|raising agents?|leavening agents?|acidity regulators?|preservatives?|antioxidants?|colou?rs?|colouring|flavou?r enhancers?|gelling agents?|humectants?|firming agents?|anti-?caking agents?|sweeteners?|glazing agents?|improvers?|flour treatment agents?|acidulants?|bulking agents?|sequestrants?|foaming agents?)";
+const INS_NUM: &str = r"[0-9]{3,4}[a-f]?(?:[ ]*\([ivx]{1,4}\))?";
+const INS_SEP: &str = "[ ]*(?:,|&|and)[ ]*";
+
+static INS_CODE: Lazy<Regex> = Lazy::new(|| Regex::new(r"(?i)(?-u:\b)ins[ ]*(?:no\.?[ ]*)?:?[ ]*([0-9]{3,4}[a-f]?)(?-u:\b)").unwrap());
+static INS_BRACKET: Lazy<Regex> = Lazy::new(|| Regex::new(&format!(r"(?i)(?-u:\b)({INS_CLASS}[ ]*:?[ ]*)([(\[])((?:[^()\[\]]|\([ivx]{{1,4}}\))*)([)\]])")).unwrap());
+static INS_BARE: Lazy<Regex> = Lazy::new(|| Regex::new(&format!(r"(?i)(?-u:\b)({INS_CLASS}[ ]*:?[ ]*)({INS_NUM}(?:{INS_SEP}{INS_NUM})*)([^a-zA-Z0-9%]|$)")).unwrap());
+static INS_ONE: Lazy<Regex> = Lazy::new(|| Regex::new(&format!(r"(?i)^([ ]*)({INS_NUM})([ ]*)$")).unwrap());
+static INS_SEP_RX: Lazy<Regex> = Lazy::new(|| Regex::new(&format!("(?i){INS_SEP}")).unwrap());
+
+fn ins_item(x: &str) -> String {
+    INS_ONE.replace(x, "${1}E${2}${3}").into_owned()
+}
+
+/// INS / E numbers written without the E (Indian, Codex and many Asian labels): "INS 471" → E471,
+/// and bare numbers in an additive class, "emulsifiers [322(i), 471]" → "emulsifiers [E322(i), E471]".
+/// Same rules as the page's `insNumbers`.
+pub fn ins_numbers(t: &str) -> String {
+    let t = INS_CODE.replace_all(t, "E${1}");
+    let t = INS_BRACKET.replace_all(&t, |c: &regex::Captures| {
+        format!("{}{}{}{}", &c[1], &c[2], c[3].split(',').map(ins_item).collect::<Vec<_>>().join(","), &c[4])
+    });
+    INS_BARE
+        .replace_all(&t, |c: &regex::Captures| {
+            let nums = &c[2];
+            let mut out = String::new();
+            let mut last = 0;
+            for m in INS_SEP_RX.find_iter(nums) {
+                out.push_str(&ins_item(&nums[last..m.start()]));
+                out.push_str(m.as_str());
+                last = m.end();
+            }
+            out.push_str(&ins_item(&nums[last..]));
+            format!("{}{}{}", &c[1], out, &c[3])
+        })
+        .into_owned()
+}
+
 pub fn neutralise(text: &str) -> String {
-    let mut t = format!(" {} ", norm(text));
+    let mut t = format!(" {} ", norm(&ins_numbers(text)));
     for (re, rep) in NEUTRALISE.iter() {
         t = re.replace_all(&t, *rep).into_owned();
     }
@@ -340,7 +382,8 @@ impl Engine {
 
     /// Split an ingredient list and classify every part, as the label checker does.
     pub fn analyze(&self, text: &str) -> Analysis {
-        let parts_txt: Vec<String> = split_ingredients(text).into_iter().take(400).collect();
+        let text = ins_numbers(text);
+        let parts_txt: Vec<String> = split_ingredients(&text).into_iter().take(400).collect();
         let mut all: Vec<usize> = Vec::new();
         let mut parts = Vec::new();
         let mut unknown: Vec<String> = Vec::new();

@@ -18,7 +18,11 @@ const extra = [
   "Chicken of the woods, lamb's lettuce, beefsteak tomatoes, butter beans, cocoa butter, coconut milk, cream of tartar",
   "Contains: milk, egg, fish (anchovy), shellfish", "E120, E904, E441; E322, E471", "Fish sauce (anchovy extract, salt, sugar)",
   "Omega-3 (from algal oil), vitamin D3 (lichen)", "Lactose-free milk, dairy-free cheese, no added sugar", "Pepsin, trypsin, pancreatin",
-  "100% pure honey", "aquafaba, chickpeas, tahini", "Beef stock, onion, carrot", "  ", "salt.\nsugar • oil | water; vinegar", "1.5% salt, 2.5 g sugar. Water."
+  "100% pure honey", "aquafaba, chickpeas, tahini", "Beef stock, onion, carrot", "  ", "salt.\nsugar • oil | water; vinegar", "1.5% salt, 2.5 g sugar. Water.",
+  "Refined wheat flour (maida), sugar, edible vegetable oil (palm), cashew (4%), butter (1.5%), invert sugar syrup, milk solids, raising agents [503(ii), 500(ii)], iodised salt, emulsifiers [322(i), 471], artificial flavours. May contain gluten, nuts.",
+  "Emulsifier: 471, 322 and 476; colour 150d", "Stabiliser (INS 412), acidity regulator 330", "Thickener 1442, preservative 211 & 202, sweetener 955 (sucralose)",
+  "Colours (INS 102, INS 110), emulsifier 471.", "Contains permitted natural colour 160b, artificial flavours", "Sodium 1500 mg, colours 150%, emulsifiers 471x",
+  "GELLING AGENT (E441), EMULSIFIER 471, Flavour Enhancer 627 & 631", "Ins no. 1422, INS:500(ii), ins 471a"
 ];
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage();

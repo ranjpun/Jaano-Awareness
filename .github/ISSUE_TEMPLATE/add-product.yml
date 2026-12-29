@@ -1,0 +1,57 @@
+name: Add a product
+description: Send in a product Jaano doesn't know yet. It is researched automatically and added after review.
+title: "Add product: "
+labels: ["product-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Copy the details exactly as they are printed on the pack. A photo of the ingredient list helps the review a lot.
+        After you submit, a bot researches the product (Open Food Facts, Jaano's ingredient reference) and replies here within a few minutes.
+  - type: input
+    id: name
+    attributes:
+      label: Product name
+      placeholder: Marie Gold biscuits
+    validations:
+      required: true
+  - type: input
+    id: brand
+    attributes:
+      label: Brand
+      placeholder: Britannia
+  - type: input
+    id: barcode
+    attributes:
+      label: Barcode
+      description: The 8 to 14 digit number under the bars. Leave empty if there isn't one.
+      placeholder: "8901063010574"
+  - type: input
+    id: country
+    attributes:
+      label: Country where you bought it
+      placeholder: India
+  - type: textarea
+    id: ingredients
+    attributes:
+      label: Ingredients, exactly as printed
+      description: The whole list, including anything in brackets and the "may contain" line.
+    validations:
+      required: true
+  - type: textarea
+    id: photo
+    attributes:
+      label: Photo of the ingredient list (optional)
+      description: Drag a photo here or paste it. It is only used to check the text above.
+  - type: textarea
+    id: research
+    attributes:
+      label: What the website found (filled in automatically)
+      description: Leave this as it is.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Permission
+      options:
+        - label: I copied this from the product myself, and Jaano may use it on its website.
+          required: true

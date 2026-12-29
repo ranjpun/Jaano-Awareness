@@ -3,11 +3,13 @@
 //!   cargo run -p jaano-build -- verified [--date YYYY-MM-DD]   rebuild the Verified Index
 //!   cargo run -p jaano-build -- cheese                         rebuild the cheese workbook + inline copy
 //!   cargo run -p jaano-build -- site [--out dist]              assemble the deployable site
-//!   cargo run -p jaano-build -- all                            all three
+//!   cargo run -p jaano-build -- all                            the first three
+//!   cargo run -p jaano-build -- submission --event e.json --report r.md [--apply]   research a product sent in through the issue form
 //!
 //! Run from the repository root (or anywhere inside it).
 
 mod cheese;
+mod submission;
 mod verified;
 
 use std::path::{Path, PathBuf};
@@ -140,13 +142,18 @@ fn main() {
         Some("verified") => verified::build(&root, &date),
         Some("cheese") => cheese::build(&root),
         Some("site") => site(&root, &out),
+        Some("submission") => {
+            let event = flag("--event").expect("--event <path to the GitHub event JSON>");
+            let report = flag("--report").unwrap_or_else(|| "submission-report.md".into());
+            std::process::exit(submission::run(&root, Path::new(&event), Path::new(&report), args.iter().any(|a| a == "--apply"), &date));
+        }
         Some("all") => {
             verified::build(&root, &date);
             cheese::build(&root);
             site(&root, &out);
         }
         _ => {
-            eprintln!("usage: jaano-build <verified|cheese|site|all> [--date YYYY-MM-DD] [--out dist]");
+            eprintln!("usage: jaano-build <verified|cheese|site|all|submission> [--date YYYY-MM-DD] [--out dist] [--event e.json --report r.md --apply]");
             std::process::exit(2);
         }
     }

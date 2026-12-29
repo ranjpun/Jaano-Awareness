@@ -7,6 +7,8 @@ license-file = "../../LICENSE"
 publish.workspace = true
 
 [dependencies]
+jaano-core = { path = "../jaano-core" }
+ureq = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["preserve_order"] }
 regex = "1"

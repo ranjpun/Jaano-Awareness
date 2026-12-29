@@ -79,6 +79,13 @@ static STOP: Lazy<HashSet<&'static str>> = Lazy::new(|| {
         "chips", "fries", "chocolate", "dark chocolate", "sponge", "margarine", "spread", "soap", "toothpaste", "lipstick", "lip gloss",
         "candles", "tallow candles", "gum base", "energy drink", "batter", "sucrose", "glucose", "saccharose", "dextrin", "fortified cereal",
         "fruit wax", "edible glitter", "lustre dust", "natural colour", "red colour", "pink colour", "mel", "chalk", "saline",
+        // qualifiers that come from bracketed parts of names, e.g. "Musk (natural)", "Calcium (bone meal)": on a label
+        // they mean something else ("natural flavour", "calcium 120 mg", "blood orange", "for topical use")
+        "natural", "animal", "animals", "calcium", "sodium", "potassium", "magnesium", "iron", "zinc", "dark", "dried", "fruit",
+        "flavoured", "fortified", "topical", "british", "blood", "powdered", "linear", "acidic", "capsules", "capsule", "bovine",
+        "equine", "human", "mixed", "synthetic", "liquid", "soft", "hard", "white", "yellow", "red", "green", "black",
+        "cosmetic", "cosmetics", "vaccine", "vaccines", "food", "foods", "supplement", "supplements", "pharmaceutical",
+        "unspecified", "mallow", "ceylon", "bengal", "plant", "vegetable", "microbial", "fish", "milk", "egg", "eggs",
     ]
     .into_iter()
     .collect()
@@ -129,7 +136,8 @@ fn terms_from(name: &str, aliases: &str) -> Vec<String> {
     let mut out: Vec<String> = Vec::new();
     for p in parts {
         let p = norm(&DROP_PAREN.replace_all(&p, ""));
-        if p.chars().count() < 3 || STOP.contains(p.as_str()) || p == "—" {
+        let unbalanced = p.matches('(').count() != p.matches(')').count();
+        if p.chars().count() < 3 || STOP.contains(p.as_str()) || p == "—" || unbalanced {
             continue;
         }
         if !out.contains(&p) {

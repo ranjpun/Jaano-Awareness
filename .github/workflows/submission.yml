@@ -1,0 +1,58 @@
+name: Product submissions
+
+# Someone sends a product in through the "Add a product" form (from the website or GitHub).
+# This researches it with the Rust builder, replies on the issue, and puts the product on a
+# branch submission/issue-N. Nothing goes live until the owner merges that branch.
+# The issue text is only ever read from the event file by the Rust program, never put into a shell.
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: submission-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  research:
+    if: contains(github.event.issue.labels.*.name, 'product-submission') && github.event.issue.state == 'open'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Research the submission
+        id: research
+        run: |
+          set +e
+          cargo run -q -p jaano-build --release --locked -- submission --event "$GITHUB_EVENT_PATH" --report "$RUNNER_TEMP/report.md" --apply
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Put it on a branch for review
+        if: steps.research.outputs.code == '0'
+        env:
+          N: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "submission/issue-$N"
+          git add data/community-products.json
+          git commit -m "Add community product from issue #$N"
+          git push -f origin "submission/issue-$N"
+          printf '\n**Ready for review.** [Open the pull request](https://github.com/%s/compare/main...submission/issue-%s?expand=1). Merging it puts the product on the website.\n' "$GITHUB_REPOSITORY" "$N" >> "$RUNNER_TEMP/report.md"
+
+      - name: Reply on the issue
+        if: always() && (steps.research.outputs.code == '0' || steps.research.outputs.code == '3')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/report.md" --edit-last 2>/dev/null \
+            || gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/report.md"

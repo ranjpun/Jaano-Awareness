@@ -1,6 +1,6 @@
 {
- "built": "2026-12-27",
- "count": 827,
+ "built": "2026-12-29",
+ "count": 828,
  "entries": [
   {
    "n": "E100 Curcumin",
@@ -46,7 +46,7 @@
     "e": "E100",
     "conf": "High",
     "from": "turmeric rhizome (Curcuma longa)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -61,8 +61,6 @@
     "e101",
     "e 101",
     "riboflavins",
-    "riboflavins (riboflavin",
-    "riboflavin-5'-phosphate)",
     "riboflavin color",
     "riboflavin",
     "riboflavin-5'-phosphate"
@@ -91,7 +89,7 @@
     "e": "E101",
     "conf": "Medium",
     "from": "microbial fermentation or chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -145,7 +143,7 @@
     "e": "E102",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -188,7 +186,7 @@
     "e": "E104",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -240,7 +238,7 @@
     "e": "E110",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -293,7 +291,7 @@
     "e": "E120",
     "conf": "High",
     "from": "female cochineal insects (Dactylopius coccus)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -340,7 +338,7 @@
     "e": "E122",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -381,7 +379,7 @@
     "e": "E123",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -426,7 +424,7 @@
     "e": "E124",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -477,7 +475,7 @@
     "e": "E127",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -527,7 +525,7 @@
     "e": "E129",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -579,7 +577,7 @@
     "e": "E131",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -630,7 +628,7 @@
     "e": "E132",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -679,7 +677,7 @@
     "e": "E133",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -719,7 +717,7 @@
     "e": "E140",
     "conf": "High",
     "from": "grass, lucerne (alfalfa), nettles",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -760,7 +758,7 @@
     "e": "E141",
     "conf": "High",
     "from": "grass, lucerne, nettles plus copper salts",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -805,7 +803,7 @@
     "e": "E142",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -851,7 +849,7 @@
     "e": "E150a",
     "conf": "High",
     "from": "sugars (glucose, sucrose)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -892,7 +890,7 @@
     "e": "E150b",
     "conf": "High",
     "from": "sugars with sulphite compounds",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -936,7 +934,7 @@
     "e": "E150c",
     "conf": "High",
     "from": "sugars with ammonium compounds",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -984,7 +982,7 @@
     "e": "E150d",
     "conf": "High",
     "from": "sugars with sulphite and ammonium compounds",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1032,7 +1030,7 @@
     "e": "E151",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1076,7 +1074,7 @@
     "e": "E153",
     "conf": "High",
     "from": "wood, cellulose, peat, coconut and other plant shells",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1117,7 +1115,7 @@
     "e": "E155",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1132,10 +1130,8 @@
     "e160a",
     "e 160a",
     "carotenes",
-    "carotenes (mixed carotenes",
     "beta-carotene",
     "blakeslea trispora",
-    "algal carotenes)",
     "carotene",
     "carotene color",
     "mixed carotenes",
@@ -1165,7 +1161,7 @@
     "e": "E160a",
     "conf": "Medium",
     "from": "carrots, palm oil, algae (Dunaliella), fungus (Blakeslea trispora) or synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1205,7 +1201,7 @@
     "e": "E160b(i)",
     "conf": "High",
     "from": "seeds of the achiote tree (Bixa orellana)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1243,7 +1239,7 @@
     "e": "E160b(ii)",
     "conf": "High",
     "from": "seeds of the achiote tree (Bixa orellana)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1293,7 +1289,7 @@
     "e": "E160c",
     "conf": "High",
     "from": "red pepper pods (Capsicum annuum)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1333,7 +1329,7 @@
     "e": "E160d",
     "conf": "High",
     "from": "tomatoes, fungus (Blakeslea trispora) or synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1380,7 +1376,7 @@
     "e": "E160e",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1427,7 +1423,7 @@
     "e": "E161b",
     "conf": "High",
     "from": "marigold petals (Tagetes erecta)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1467,7 +1463,7 @@
     "e": "E161g",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1509,7 +1505,7 @@
     "e": "E162",
     "conf": "High",
     "from": "red beetroot",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1545,7 +1541,7 @@
     "e": "E163",
     "conf": "High",
     "from": "grape skins, black carrot, red cabbage, elderberry and other fruit and vegetables",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1582,7 +1578,7 @@
     "e": "E170",
     "conf": "High",
     "from": "limestone and other mineral sources",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1632,7 +1628,7 @@
     "e": "E171",
     "conf": "High",
     "from": "mineral (ilmenite, rutile)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1673,7 +1669,7 @@
     "e": "E172",
     "conf": "High",
     "from": "synthetic mineral pigments",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1711,7 +1707,7 @@
     "e": "E173",
     "conf": "High",
     "from": "metal",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1752,7 +1748,7 @@
     "e": "E174",
     "conf": "High",
     "from": "metal",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1794,7 +1790,7 @@
     "e": "E175",
     "conf": "High",
     "from": "metal",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1838,7 +1834,7 @@
     "e": "E180",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1882,7 +1878,7 @@
     "e": "E200",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1926,7 +1922,7 @@
     "e": "E202",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -1966,7 +1962,7 @@
     "e": "E210",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2010,7 +2006,7 @@
     "e": "E211",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2050,7 +2046,7 @@
     "e": "E212",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2090,7 +2086,7 @@
     "e": "E213",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2132,7 +2128,7 @@
     "e": "E214",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2168,7 +2164,7 @@
     "e": "E215",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2207,7 +2203,7 @@
     "e": "E218",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2244,7 +2240,7 @@
     "e": "E219",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2289,7 +2285,7 @@
     "e": "E220",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2334,7 +2330,7 @@
     "e": "E221",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2380,7 +2376,7 @@
     "e": "E222",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2427,7 +2423,7 @@
     "e": "E223",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2472,7 +2468,7 @@
     "e": "E224",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2513,7 +2509,7 @@
     "e": "E226",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2555,7 +2551,7 @@
     "e": "E227",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2597,7 +2593,7 @@
     "e": "E228",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2637,7 +2633,7 @@
     "e": "E234",
     "conf": "Medium",
     "from": "bacterial fermentation (Lactococcus lactis)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2682,7 +2678,7 @@
     "e": "E235",
     "conf": "High",
     "from": "bacterial fermentation (Streptomyces natalensis)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2724,7 +2720,7 @@
     "e": "E239",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2772,7 +2768,7 @@
     "e": "E242",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2812,7 +2808,7 @@
     "e": "E243",
     "conf": "High",
     "from": "chemical synthesis from lauric acid (coconut/palm) and arginine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2848,7 +2844,7 @@
     "e": "E249",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2892,7 +2888,7 @@
     "e": "E250",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2936,7 +2932,7 @@
     "e": "E251",
     "conf": "High",
     "from": "mineral or synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -2980,7 +2976,7 @@
     "e": "E252",
     "conf": "High",
     "from": "mineral or synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3021,7 +3017,7 @@
     "e": "E260",
     "conf": "High",
     "from": "fermentation or synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3058,7 +3054,7 @@
     "e": "E261",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3094,7 +3090,7 @@
     "e": "E262",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3134,7 +3130,7 @@
     "e": "E263",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3176,7 +3172,7 @@
     "e": "E270",
     "conf": "High",
     "from": "bacterial fermentation of sugars or starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3217,7 +3213,7 @@
     "e": "E280",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3261,7 +3257,7 @@
     "e": "E281",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3308,7 +3304,7 @@
     "e": "E282",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3349,7 +3345,7 @@
     "e": "E283",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3391,7 +3387,7 @@
     "e": "E284",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3434,7 +3430,7 @@
     "e": "E285",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3475,7 +3471,7 @@
     "e": "E290",
     "conf": "High",
     "from": "fermentation by-product or industrial capture",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3517,7 +3513,7 @@
     "e": "E296",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3554,7 +3550,7 @@
     "e": "E297",
     "conf": "High",
     "from": "synthesis or fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3596,7 +3592,7 @@
     "e": "E300",
     "conf": "High",
     "from": "fermentation and synthesis from glucose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3641,7 +3637,7 @@
     "e": "E301",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3681,7 +3677,7 @@
     "e": "E302",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3696,8 +3692,6 @@
     "e304",
     "e 304",
     "fatty acid esters of ascorbic acid",
-    "fatty acid esters of ascorbic acid (ascorbyl palmitate",
-    "ascorbyl stearate)",
     "ascorbic acid esters of fatty acid",
     "ascorbyl palmitate",
     "ascorbyl stearate"
@@ -3730,7 +3724,7 @@
     "e": "E304",
     "conf": "Medium",
     "from": "ascorbic acid plus palmitic or stearic acid (palm oil or animal fat)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3778,7 +3772,7 @@
     "e": "E306",
     "conf": "High",
     "from": "vegetable oils (soy, sunflower, rapeseed)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3818,7 +3812,7 @@
     "e": "E307",
     "conf": "High",
     "from": "chemical synthesis or vegetable oil",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3859,7 +3853,7 @@
     "e": "E308",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3900,7 +3894,7 @@
     "e": "E309",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3941,7 +3935,7 @@
     "e": "E310",
     "conf": "High",
     "from": "gallic acid (tannins from galls) and propanol",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -3982,7 +3976,7 @@
     "e": "E315",
     "conf": "High",
     "from": "fermentation / synthesis from sugar",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4026,7 +4020,7 @@
     "e": "E316",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4073,7 +4067,7 @@
     "e": "E319",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4114,7 +4108,7 @@
     "e": "E320",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4157,7 +4151,7 @@
     "e": "E321",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4198,7 +4192,7 @@
     "e": "E322",
     "conf": "Medium",
     "from": "soya, sunflower, rapeseed; rarely egg yolk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4238,7 +4232,7 @@
     "e": "E325",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4278,7 +4272,7 @@
     "e": "E326",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4318,7 +4312,7 @@
     "e": "E327",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4362,7 +4356,7 @@
     "e": "E330",
     "conf": "High",
     "from": "fermentation (Aspergillus niger) of sugars",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4398,7 +4392,7 @@
     "e": "E331",
     "conf": "High",
     "from": "fermentation-derived citric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4434,7 +4428,7 @@
     "e": "E332",
     "conf": "High",
     "from": "fermentation-derived citric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4472,7 +4466,7 @@
     "e": "E333",
     "conf": "High",
     "from": "fermentation-derived citric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4519,7 +4513,7 @@
     "e": "E334",
     "conf": "High",
     "from": "wine-making by-products (grape)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4555,7 +4549,7 @@
     "e": "E335",
     "conf": "High",
     "from": "tartaric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4596,7 +4590,7 @@
     "e": "E336",
     "conf": "High",
     "from": "wine-making by-products",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4633,7 +4627,7 @@
     "e": "E337",
     "conf": "High",
     "from": "tartaric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4678,7 +4672,7 @@
     "e": "E338",
     "conf": "High",
     "from": "phosphate rock",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4723,7 +4717,7 @@
     "e": "E339",
     "conf": "High",
     "from": "phosphate rock",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4769,7 +4763,7 @@
     "e": "E340",
     "conf": "High",
     "from": "phosphate rock",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4815,7 +4809,7 @@
     "e": "E341",
     "conf": "High",
     "from": "phosphate rock",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4860,7 +4854,7 @@
     "e": "E343",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4896,7 +4890,7 @@
     "e": "E350",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4932,7 +4926,7 @@
     "e": "E351",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -4968,7 +4962,7 @@
     "e": "E352",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5004,7 +4998,7 @@
     "e": "E353",
     "conf": "High",
     "from": "tartaric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5040,7 +5034,7 @@
     "e": "E354",
     "conf": "High",
     "from": "tartaric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5077,7 +5071,7 @@
     "e": "E355",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5113,7 +5107,7 @@
     "e": "E356",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5149,7 +5143,7 @@
     "e": "E357",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5199,7 +5193,7 @@
     "e": "E363",
     "conf": "High",
     "from": "synthesis or fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5235,7 +5229,7 @@
     "e": "E380",
     "conf": "High",
     "from": "citric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5279,7 +5273,7 @@
     "e": "E385",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5320,7 +5314,7 @@
     "e": "E392",
     "conf": "High",
     "from": "rosemary leaves",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5360,7 +5354,7 @@
     "e": "E400",
     "conf": "High",
     "from": "brown seaweed",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5400,7 +5394,7 @@
     "e": "E401",
     "conf": "High",
     "from": "brown seaweed",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5440,7 +5434,7 @@
     "e": "E402",
     "conf": "High",
     "from": "brown seaweed",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5480,7 +5474,7 @@
     "e": "E403",
     "conf": "High",
     "from": "brown seaweed",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5520,7 +5514,7 @@
     "e": "E404",
     "conf": "High",
     "from": "brown seaweed",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5560,7 +5554,7 @@
     "e": "E405",
     "conf": "High",
     "from": "brown seaweed and propylene oxide",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5577,8 +5571,6 @@
     "agar",
     "gelose",
     "kanten",
-    "bengal",
-    "ceylon",
     "chinese or japanese isinglass",
     "agar-agar",
     "agar agar"
@@ -5607,7 +5599,7 @@
     "e": "E406",
     "conf": "High",
     "from": "red seaweed (Gelidium, Gracilaria)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5652,7 +5644,7 @@
     "e": "E407",
     "conf": "High",
     "from": "red seaweed (Chondrus, Eucheuma)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5692,7 +5684,7 @@
     "e": "E407a",
     "conf": "High",
     "from": "red seaweed (Eucheuma)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5736,7 +5728,7 @@
     "e": "E410",
     "conf": "High",
     "from": "carob seeds",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5774,7 +5766,7 @@
     "e": "E412",
     "conf": "High",
     "from": "guar beans (Cyamopsis tetragonoloba)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5815,7 +5807,7 @@
     "e": "E413",
     "conf": "High",
     "from": "Astragalus shrubs",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5860,7 +5852,7 @@
     "e": "E414",
     "conf": "High",
     "from": "Acacia trees",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5906,7 +5898,7 @@
     "e": "E415",
     "conf": "High",
     "from": "bacterial fermentation (Xanthomonas campestris)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5954,7 +5946,7 @@
     "e": "E416",
     "conf": "High",
     "from": "Sterculia trees",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -5998,7 +5990,7 @@
     "e": "E417",
     "conf": "High",
     "from": "tara seeds (Caesalpinia spinosa)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6046,7 +6038,7 @@
     "e": "E418",
     "conf": "High",
     "from": "bacterial fermentation (Sphingomonas elodea)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6061,8 +6053,6 @@
     "e420",
     "e 420",
     "sorbitol",
-    "sorbitol (sorbitol",
-    "sorbitol syrup)",
     "glucitol",
     "sorbitol syrup"
    ],
@@ -6086,7 +6076,7 @@
     "e": "E420",
     "conf": "High",
     "from": "glucose from starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6126,7 +6116,7 @@
     "e": "E421",
     "conf": "High",
     "from": "fructose / glucose or fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6178,7 +6168,7 @@
     "e": "E422",
     "conf": "Medium",
     "from": "vegetable oils, animal fats or biodiesel by-product",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6214,7 +6204,7 @@
     "e": "E423",
     "conf": "High",
     "from": "acacia gum",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6250,7 +6240,7 @@
     "e": "E424",
     "conf": "High",
     "from": "bacterial fermentation (Alcaligenes faecalis)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6265,8 +6255,6 @@
     "e425",
     "e 425",
     "konjac",
-    "konjac (konjac gum",
-    "konjac glucomannan)",
     "konjac gum",
     "konjac glucomannan"
    ],
@@ -6290,7 +6278,7 @@
     "e": "E425",
     "conf": "High",
     "from": "konjac tuber (Amorphophallus konjac)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6326,7 +6314,7 @@
     "e": "E426",
     "conf": "High",
     "from": "soybean fibre",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6362,7 +6350,7 @@
     "e": "E427",
     "conf": "High",
     "from": "Cassia tora seeds",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6403,7 +6391,7 @@
     "e": "E431",
     "conf": "Medium",
     "from": "stearic acid (plant or animal) and ethylene oxide",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6447,7 +6435,7 @@
     "e": "E432",
     "conf": "Medium",
     "from": "sorbitol, lauric acid (usually coconut/palm) and ethylene oxide",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6492,7 +6480,7 @@
     "e": "E433",
     "conf": "Medium",
     "from": "sorbitol, oleic acid (plant or animal) and ethylene oxide",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6537,7 +6525,7 @@
     "e": "E434",
     "conf": "Medium",
     "from": "sorbitol, palmitic acid and ethylene oxide",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6582,7 +6570,7 @@
     "e": "E435",
     "conf": "Medium",
     "from": "sorbitol, stearic acid and ethylene oxide",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6627,7 +6615,7 @@
     "e": "E436",
     "conf": "Medium",
     "from": "sorbitol, stearic acid and ethylene oxide",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6642,8 +6630,6 @@
     "e440",
     "e 440",
     "pectins",
-    "pectins (pectin",
-    "amidated pectin)",
     "pectin",
     "amidated pectin"
    ],
@@ -6671,7 +6657,7 @@
     "e": "E440",
     "conf": "High",
     "from": "citrus peel, apple pomace",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6718,7 +6704,7 @@
     "e": "E442",
     "conf": "Medium",
     "from": "edible fats and oils (usually rapeseed) and glycerol",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6758,7 +6744,7 @@
     "e": "E444",
     "conf": "High",
     "from": "sucrose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6802,7 +6788,7 @@
     "e": "E445",
     "conf": "High",
     "from": "pine wood rosin and glycerol",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6839,7 +6825,7 @@
     "e": "E450",
     "conf": "High",
     "from": "phosphate rock",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6881,7 +6867,7 @@
     "e": "E451",
     "conf": "High",
     "from": "phosphate rock",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6922,7 +6908,7 @@
     "e": "E452",
     "conf": "High",
     "from": "phosphate rock",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6963,7 +6949,7 @@
     "e": "E459",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -6978,12 +6964,9 @@
     "e460",
     "e 460",
     "cellulose",
-    "cellulose (microcrystalline",
-    "powdered)",
     "cellulose powder to prevent caking",
     "cellulose powder added to prevent caking",
-    "microcrystalline",
-    "powdered"
+    "microcrystalline"
    ],
    "kl": "none",
    "kn": "No animal involved.",
@@ -7009,7 +6992,7 @@
     "e": "E460",
     "conf": "High",
     "from": "wood pulp, cotton",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7050,7 +7033,7 @@
     "e": "E461",
     "conf": "High",
     "from": "wood pulp cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7087,7 +7070,7 @@
     "e": "E462",
     "conf": "High",
     "from": "wood pulp cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7124,7 +7107,7 @@
     "e": "E463",
     "conf": "High",
     "from": "wood pulp cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7139,8 +7122,6 @@
     "e464",
     "e 464",
     "hydroxypropyl methyl cellulose",
-    "hydroxypropyl methyl cellulose (hpmc",
-    "hypromellose)",
     "hypromellose",
     "hydroxypropyl methylcellulose",
     "hpmc",
@@ -7175,7 +7156,7 @@
     "e": "E464",
     "conf": "High",
     "from": "wood pulp cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7212,7 +7193,7 @@
     "e": "E465",
     "conf": "High",
     "from": "wood pulp cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7259,7 +7240,7 @@
     "e": "E466",
     "conf": "High",
     "from": "wood pulp cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7298,7 +7279,7 @@
     "e": "E468",
     "conf": "High",
     "from": "wood pulp cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7336,7 +7317,7 @@
     "e": "E469",
     "conf": "High",
     "from": "cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7351,7 +7332,6 @@
     "e470a",
     "e 470a",
     "sodium, potassium and calcium salts of fatty acids",
-    "sodium",
     "potassium and calcium salts of fatty acids",
     "sodium/potassium and calcium salts of fatty acids"
    ],
@@ -7379,7 +7359,7 @@
     "e": "E470a",
     "conf": "Medium",
     "from": "vegetable or animal fats",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7420,7 +7400,7 @@
     "e": "E470b",
     "conf": "Medium",
     "from": "vegetable or animal fats",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7475,7 +7455,7 @@
     "e": "E471",
     "conf": "Medium",
     "from": "vegetable oils or animal fats",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7516,7 +7496,7 @@
     "e": "E472a",
     "conf": "Medium",
     "from": "fats (plant or animal) and acetic acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7557,7 +7537,7 @@
     "e": "E472b",
     "conf": "Medium",
     "from": "fats (plant or animal) and lactic acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7598,7 +7578,7 @@
     "e": "E472c",
     "conf": "Medium",
     "from": "fats (plant or animal) and citric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7639,7 +7619,7 @@
     "e": "E472d",
     "conf": "Medium",
     "from": "fats (plant or animal) and tartaric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7684,7 +7664,7 @@
     "e": "E472e",
     "conf": "Medium",
     "from": "fats (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7725,7 +7705,7 @@
     "e": "E472f",
     "conf": "Medium",
     "from": "fats (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7776,7 +7756,7 @@
     "e": "E473",
     "conf": "Medium",
     "from": "sucrose and fatty acids (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7821,7 +7801,7 @@
     "e": "E474",
     "conf": "Medium",
     "from": "sucrose and fats (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7862,7 +7842,7 @@
     "e": "E475",
     "conf": "Medium",
     "from": "glycerol and fatty acids (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7903,7 +7883,7 @@
     "e": "E476",
     "conf": "High",
     "from": "castor oil and glycerol",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7944,7 +7924,7 @@
     "e": "E477",
     "conf": "Medium",
     "from": "propylene glycol and fatty acids (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -7986,7 +7966,7 @@
     "e": "E479b",
     "conf": "Medium",
     "from": "soya bean oil and mono-/diglycerides",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8035,7 +8015,7 @@
     "e": "E481",
     "conf": "Medium",
     "from": "stearic acid (plant or animal) and lactic acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8079,7 +8059,7 @@
     "e": "E482",
     "conf": "Medium",
     "from": "stearic acid (plant or animal) and lactic acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8120,7 +8100,7 @@
     "e": "E483",
     "conf": "Medium",
     "from": "stearyl alcohol (plant or animal fat) and tartaric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8168,7 +8148,7 @@
     "e": "E491",
     "conf": "Medium",
     "from": "sorbitol and stearic acid (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8212,7 +8192,7 @@
     "e": "E492",
     "conf": "Medium",
     "from": "sorbitol and stearic acid (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8252,7 +8232,7 @@
     "e": "E493",
     "conf": "Medium",
     "from": "sorbitol and lauric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8296,7 +8276,7 @@
     "e": "E494",
     "conf": "Medium",
     "from": "sorbitol and oleic acid (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8340,7 +8320,7 @@
     "e": "E495",
     "conf": "Medium",
     "from": "sorbitol and palmitic acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8376,7 +8356,7 @@
     "e": "E499",
     "conf": "High",
     "from": "soya bean oil distillate",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8417,7 +8397,7 @@
     "e": "E500",
     "conf": "High",
     "from": "mineral / synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8453,7 +8433,7 @@
     "e": "E501",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8489,7 +8469,7 @@
     "e": "E503",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8525,7 +8505,7 @@
     "e": "E504",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8566,7 +8546,7 @@
     "e": "E507",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8607,7 +8587,7 @@
     "e": "E508",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8651,7 +8631,7 @@
     "e": "E509",
     "conf": "High",
     "from": "mineral / synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8691,7 +8671,7 @@
     "e": "E511",
     "conf": "High",
     "from": "sea water / mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8728,7 +8708,7 @@
     "e": "E512",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8766,7 +8746,7 @@
     "e": "E513",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8802,7 +8782,7 @@
     "e": "E514",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8840,7 +8820,7 @@
     "e": "E515",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8884,7 +8864,7 @@
     "e": "E516",
     "conf": "High",
     "from": "mineral (gypsum)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8921,7 +8901,7 @@
     "e": "E517",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8958,7 +8938,7 @@
     "e": "E520",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -8996,7 +8976,7 @@
     "e": "E521",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9035,7 +9015,7 @@
     "e": "E522",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9072,7 +9052,7 @@
     "e": "E523",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9113,7 +9093,7 @@
     "e": "E524",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9153,7 +9133,7 @@
     "e": "E525",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9190,7 +9170,7 @@
     "e": "E526",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9233,7 +9213,7 @@
     "e": "E527",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9269,7 +9249,7 @@
     "e": "E528",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9309,7 +9289,7 @@
     "e": "E529",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9350,7 +9330,7 @@
     "e": "E530",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9386,7 +9366,7 @@
     "e": "E534",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9423,7 +9403,7 @@
     "e": "E535",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9460,7 +9440,7 @@
     "e": "E536",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9497,7 +9477,7 @@
     "e": "E538",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9512,8 +9492,7 @@
     "e541",
     "e 541",
     "sodium aluminium phosphate, acidic",
-    "sodium aluminium phosphate",
-    "acidic"
+    "sodium aluminium phosphate"
    ],
    "kl": "none",
    "kn": "No animal involved.",
@@ -9535,7 +9514,7 @@
     "e": "E541",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9576,7 +9555,7 @@
     "e": "E551",
     "conf": "High",
     "from": "mineral / synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9612,7 +9591,7 @@
     "e": "E552",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9651,7 +9630,7 @@
     "e": "E553a",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9689,7 +9668,7 @@
     "e": "E553b",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9727,7 +9706,7 @@
     "e": "E554",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9763,7 +9742,7 @@
     "e": "E555",
     "conf": "High",
     "from": "mineral (mica)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9802,7 +9781,7 @@
     "e": "E556",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9839,7 +9818,7 @@
     "e": "E559",
     "conf": "High",
     "from": "mineral (clay)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9854,9 +9833,7 @@
     "e570",
     "e 570",
     "fatty acids",
-    "fatty acids (stearic",
     "palmitic",
-    "oleic and others)",
     "linear fatty acids",
     "caprylic acid",
     "capric acid",
@@ -9896,7 +9873,7 @@
     "e": "E570",
     "conf": "Medium",
     "from": "vegetable oils or animal fats (tallow, lard)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9933,7 +9910,7 @@
     "e": "E574",
     "conf": "High",
     "from": "fermentation of glucose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -9975,7 +9952,7 @@
     "e": "E575",
     "conf": "High",
     "from": "fermentation of glucose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10011,7 +9988,7 @@
     "e": "E576",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10047,7 +10024,7 @@
     "e": "E577",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10087,7 +10064,7 @@
     "e": "E578",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10128,7 +10105,7 @@
     "e": "E579",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10169,7 +10146,7 @@
     "e": "E585",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10211,7 +10188,7 @@
     "e": "E586",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10252,7 +10229,7 @@
     "e": "E620",
     "conf": "High",
     "from": "bacterial fermentation of sugar or starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10299,7 +10276,7 @@
     "e": "E621",
     "conf": "High",
     "from": "bacterial fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10340,7 +10317,7 @@
     "e": "E622",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10380,7 +10357,7 @@
     "e": "E623",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10420,7 +10397,7 @@
     "e": "E624",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10460,7 +10437,7 @@
     "e": "E625",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10497,7 +10474,7 @@
     "e": "E626",
     "conf": "Medium",
     "from": "yeast extract or fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10538,7 +10515,7 @@
     "e": "E627",
     "conf": "Medium",
     "from": "yeast extract or fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10575,7 +10552,7 @@
     "e": "E628",
     "conf": "Medium",
     "from": "yeast or fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10611,7 +10588,7 @@
     "e": "E629",
     "conf": "Medium",
     "from": "yeast or fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10647,7 +10624,7 @@
     "e": "E630",
     "conf": "Medium",
     "from": "fermentation, or meat and fish (historically)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10688,7 +10665,7 @@
     "e": "E631",
     "conf": "Medium",
     "from": "fermentation, or meat and fish",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10725,7 +10702,7 @@
     "e": "E632",
     "conf": "Medium",
     "from": "fermentation, or meat and fish",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10761,7 +10738,7 @@
     "e": "E633",
     "conf": "Medium",
     "from": "fermentation, or meat and fish",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10798,7 +10775,7 @@
     "e": "E634",
     "conf": "Medium",
     "from": "mixture of inosinate and guanylate",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10839,7 +10816,7 @@
     "e": "E635",
     "conf": "Medium",
     "from": "mixture of E627 and E631",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10875,7 +10852,7 @@
     "e": "E640",
     "conf": "Medium",
     "from": "chemical synthesis; historically gelatine hydrolysis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10912,7 +10889,7 @@
     "e": "E650",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -10949,7 +10926,7 @@
     "e": "E900",
     "conf": "High",
     "from": "silicon (synthetic)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11004,7 +10981,7 @@
     "e": "E901",
     "conf": "High",
     "from": "honeybee comb wax",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11044,7 +11021,7 @@
     "e": "E902",
     "conf": "High",
     "from": "candelilla shrub",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11089,7 +11066,7 @@
     "e": "E903",
     "conf": "High",
     "from": "carnauba palm leaves",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11134,7 +11111,7 @@
     "e": "E904",
     "conf": "High",
     "from": "lac insect secretion (Kerria lacca)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11177,7 +11154,7 @@
     "e": "E905",
     "conf": "High",
     "from": "petroleum",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11215,7 +11192,7 @@
     "e": "E907",
     "conf": "High",
     "from": "petrochemical",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11255,7 +11232,7 @@
     "e": "E914",
     "conf": "High",
     "from": "petrochemical",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11304,7 +11281,7 @@
     "e": "E920",
     "conf": "Medium",
     "from": "duck or chicken feathers, hog hair, human hair, or bacterial fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11341,7 +11318,7 @@
     "e": "E927b",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11378,7 +11355,7 @@
     "e": "E938",
     "conf": "High",
     "from": "air",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11415,7 +11392,7 @@
     "e": "E939",
     "conf": "High",
     "from": "natural gas",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11456,7 +11433,7 @@
     "e": "E941",
     "conf": "High",
     "from": "air",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11497,7 +11474,7 @@
     "e": "E942",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11533,7 +11510,7 @@
     "e": "E943a",
     "conf": "High",
     "from": "petroleum",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11569,7 +11546,7 @@
     "e": "E943b",
     "conf": "High",
     "from": "petroleum",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11605,7 +11582,7 @@
     "e": "E944",
     "conf": "High",
     "from": "petroleum",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11642,7 +11619,7 @@
     "e": "E948",
     "conf": "High",
     "from": "air",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11678,7 +11655,7 @@
     "e": "E949",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11723,7 +11700,7 @@
     "e": "E950",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11775,7 +11752,7 @@
     "e": "E951",
     "conf": "High",
     "from": "amino acids (phenylalanine, aspartic acid) by fermentation and synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11814,7 +11791,7 @@
     "e": "E952",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11854,7 +11831,7 @@
     "e": "E953",
     "conf": "High",
     "from": "beet sugar",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11902,7 +11879,7 @@
     "e": "E954",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11942,7 +11919,7 @@
     "e": "E955",
     "conf": "High",
     "from": "sucrose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -11982,7 +11959,7 @@
     "e": "E957",
     "conf": "High",
     "from": "katemfe fruit (Thaumatococcus daniellii)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12025,7 +12002,7 @@
     "e": "E959",
     "conf": "High",
     "from": "citrus peel flavonoids",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12061,7 +12038,7 @@
     "e": "E960a",
     "conf": "High",
     "from": "stevia leaves",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12098,7 +12075,7 @@
     "e": "E960b",
     "conf": "High",
     "from": "yeast fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12113,8 +12090,6 @@
     "e960c",
     "e 960c",
     "enzymatically produced steviol glycosides",
-    "enzymatically produced steviol glycosides (rebaudioside m",
-    "am)",
     "rebaudioside m"
    ],
    "kl": "none",
@@ -12137,7 +12112,7 @@
     "e": "E960c",
     "conf": "High",
     "from": "stevia leaf extract and enzymes",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12173,7 +12148,7 @@
     "e": "E960d",
     "conf": "High",
     "from": "stevia and starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12209,7 +12184,7 @@
     "e": "E961",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12252,7 +12227,7 @@
     "e": "E962",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12288,7 +12263,7 @@
     "e": "E964",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12303,8 +12278,6 @@
     "e965",
     "e 965",
     "maltitols",
-    "maltitols (maltitol",
-    "maltitol syrup)",
     "maltitol",
     "maltitol syrup"
    ],
@@ -12336,7 +12309,7 @@
     "e": "E965",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12378,7 +12351,7 @@
     "e": "E966",
     "conf": "High",
     "from": "lactose from milk whey",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12418,7 +12391,7 @@
     "e": "E967",
     "conf": "High",
     "from": "birch or corn cob xylose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12465,7 +12438,7 @@
     "e": "E968",
     "conf": "High",
     "from": "fermentation of glucose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12501,7 +12474,7 @@
     "e": "E969",
     "conf": "High",
     "from": "chemical synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12543,7 +12516,7 @@
     "e": "E999",
     "conf": "High",
     "from": "quillaia tree bark",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12583,7 +12556,7 @@
     "e": "E1103",
     "conf": "High",
     "from": "yeast (Saccharomyces cerevisiae)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12629,7 +12602,7 @@
     "e": "E1105",
     "conf": "High",
     "from": "hen egg white",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -12667,7 +12640,7 @@
     "e": "E1200",
     "conf": "High",
     "from": "glucose, sorbitol, citric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12704,7 +12677,7 @@
     "e": "E1201",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12742,7 +12715,7 @@
     "e": "E1202",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12781,7 +12754,7 @@
     "e": "E1203",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12795,8 +12768,7 @@
    "kw": [
     "e1204",
     "e 1204",
-    "pullulan",
-    "linear"
+    "pullulan"
    ],
    "kl": "none",
    "kn": "No animal involved.",
@@ -12818,7 +12790,7 @@
     "e": "E1204",
     "conf": "High",
     "from": "fungal fermentation (Aureobasidium pullulans)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12858,7 +12830,7 @@
     "e": "E1205",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12894,7 +12866,7 @@
     "e": "E1206",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12930,7 +12902,7 @@
     "e": "E1207",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -12966,7 +12938,7 @@
     "e": "E1208",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13003,7 +12975,7 @@
     "e": "E1209",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13039,7 +13011,7 @@
     "e": "E1404",
     "conf": "High",
     "from": "maize, potato, wheat or tapioca starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13075,7 +13047,7 @@
     "e": "E1410",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13111,7 +13083,7 @@
     "e": "E1412",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13147,7 +13119,7 @@
     "e": "E1413",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13183,7 +13155,7 @@
     "e": "E1414",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13223,7 +13195,7 @@
     "e": "E1420",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13259,7 +13231,7 @@
     "e": "E1422",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13295,7 +13267,7 @@
     "e": "E1440",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13331,7 +13303,7 @@
     "e": "E1442",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13367,7 +13339,7 @@
     "e": "E1450",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13403,7 +13375,7 @@
     "e": "E1451",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13439,7 +13411,7 @@
     "e": "E1452",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13481,7 +13453,7 @@
     "e": "E1505",
     "conf": "High",
     "from": "citric acid and ethanol",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13522,7 +13494,7 @@
     "e": "E1517",
     "conf": "Medium",
     "from": "glycerol (plant or animal) and acetic acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13565,7 +13537,7 @@
     "e": "E1518",
     "conf": "Medium",
     "from": "glycerol (plant or animal) and acetic acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13604,7 +13576,7 @@
     "e": "E1519",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13656,7 +13628,7 @@
     "e": "E1520",
     "conf": "High",
     "from": "petrochemical",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13696,7 +13668,7 @@
     "e": "E1521",
     "conf": "High",
     "from": "petrochemical",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13744,7 +13716,7 @@
     "e": "",
     "conf": "High",
     "from": "cow's milk whey",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13792,7 +13764,7 @@
     "e": "",
     "conf": "Medium",
     "from": "stearic acid from palm/cottonseed oil or from beef, pork or mutton tallow",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13831,7 +13803,7 @@
     "e": "",
     "conf": "Medium",
     "from": "plant oils or animal fats (cow, pig, sheep)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13866,7 +13838,7 @@
     "e": "",
     "conf": "Medium",
     "from": "stearic acid (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13901,7 +13873,7 @@
     "e": "",
     "conf": "Medium",
     "from": "stearic acid (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13936,7 +13908,7 @@
     "e": "",
     "conf": "Medium",
     "from": "stearic acid (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -13967,7 +13939,7 @@
     "e": "",
     "conf": "Medium",
     "from": "stearyl alcohol (plant or animal fat) and fumaric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14014,7 +13986,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine or porcine skin and bone collagen; sometimes fish",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14053,7 +14025,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine, porcine or fish collagen",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14094,7 +14066,7 @@
     "e": "",
     "conf": "High",
     "from": "pig collagen",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14130,7 +14102,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine gelatin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14161,7 +14133,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine gelatin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14200,7 +14172,7 @@
     "e": "",
     "conf": "High",
     "from": "secretion of the lac insect (Kerria lacca)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14234,7 +14206,7 @@
     "e": "",
     "conf": "High",
     "from": "cochineal insects",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14269,7 +14241,7 @@
     "e": "",
     "conf": "High",
     "from": "honeybee comb",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14316,7 +14288,7 @@
     "e": "",
     "conf": "High",
     "from": "sheep's wool grease",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14352,7 +14324,7 @@
     "e": "",
     "conf": "Medium",
     "from": "lanolin (sheep wool) or plant-derived synthetic",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14388,7 +14360,7 @@
     "e": "",
     "conf": "Medium",
     "from": "lanolin from sheep's wool; lichen for vegan D3",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14419,7 +14391,7 @@
     "e": "",
     "conf": "High",
     "from": "yeast or fungi (ergosterol)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14452,7 +14424,7 @@
     "e": "",
     "conf": "Medium",
     "from": "rooster combs or bacterial fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14483,7 +14455,7 @@
     "e": "",
     "conf": "High",
     "from": "cartilage of cattle, pigs, sharks or chickens",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14515,7 +14487,7 @@
     "e": "",
     "conf": "Medium",
     "from": "crustacean shells or corn fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14551,7 +14523,7 @@
     "e": "",
     "conf": "High",
     "from": "pig intestinal mucosa",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14563,8 +14535,6 @@
    "g": "no",
    "t": "Porcine heparin used to keep lines open.",
    "kw": [
-    "heparin (flush",
-    "lock solutions and catheter coatings)",
     "heparin lock flush",
     "heparinised saline",
     "flush / lock solutions and catheter coatings"
@@ -14585,7 +14555,7 @@
     "e": "",
     "conf": "High",
     "from": "pig intestinal mucosa",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14616,7 +14586,7 @@
     "e": "",
     "conf": "High",
     "from": "salmon sperm (milt)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14653,7 +14623,7 @@
     "e": "",
     "conf": "High",
     "from": "pig pancreas",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14683,7 +14653,7 @@
     "e": "",
     "conf": "High",
     "from": "pig stomach lining",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14696,8 +14666,6 @@
    "t": "Used to grow cells in some flu, rotavirus, chickenpox and polio vaccines and removed afterwards.",
    "kw": [
     "trypsin",
-    "trypsin (porcine",
-    "vaccine manufacture)",
     "porcine trypsin",
     "porcine",
     "vaccine manufacture"
@@ -14718,7 +14686,7 @@
     "e": "",
     "conf": "High",
     "from": "pig pancreas",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14751,7 +14719,7 @@
     "e": "",
     "conf": "High",
     "from": "pig thyroid glands",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14765,8 +14733,7 @@
    "kw": [
     "conjugated oestrogens",
     "premarin",
-    "conjugated estrogens",
-    "equine"
+    "conjugated estrogens"
    ],
    "kl": "depends",
    "kn": "Depends on the source the maker used: plant, mineral, synthetic or microbial versions involve no animal; animal versions come from slaughtered animals.",
@@ -14784,7 +14751,7 @@
     "e": "",
     "conf": "Medium",
     "from": "pregnant mares' urine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14798,8 +14765,7 @@
    "kw": [
     "porcine insulin",
     "bovine insulin",
-    "hypurin",
-    "animal"
+    "hypurin"
    ],
    "kl": "yes",
    "kn": "Comes from slaughtered or killed animals, fish or insects.",
@@ -14817,7 +14783,7 @@
     "e": "",
     "conf": "High",
     "from": "pig or cow pancreas",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14852,7 +14818,7 @@
     "e": "",
     "conf": "Medium",
     "from": "donated human plasma, or recombinant (yeast, rice)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14883,7 +14849,7 @@
     "e": "",
     "conf": "High",
     "from": "cow blood",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14919,7 +14885,7 @@
     "e": "",
     "conf": "High",
     "from": "blood of calf fetuses at slaughter",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -14955,7 +14921,7 @@
     "e": "",
     "conf": "High",
     "from": "hen's eggs",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -14991,7 +14957,7 @@
     "e": "",
     "conf": "High",
     "from": "fertilised chicken eggs",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -15004,8 +14970,6 @@
    "g": "no",
    "t": "Oil-in-water adjuvant in some flu vaccines; the shark-liver source is standard.",
    "kw": [
-    "squalene (mf59",
-    "as03 adjuvants)",
     "mf59",
     "as03 adjuvants"
    ],
@@ -15029,7 +14993,7 @@
     "e": "",
     "conf": "High",
     "from": "shark liver oil (most commercial); some from olive or amaranth",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15066,7 +15030,7 @@
     "e": "",
     "conf": "High",
     "from": "egg yolk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -15099,7 +15063,7 @@
     "e": "",
     "conf": "High",
     "from": "soybeans",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15131,7 +15095,7 @@
     "e": "",
     "conf": "High",
     "from": "soybeans",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15163,7 +15127,7 @@
     "e": "",
     "conf": "Medium",
     "from": "synthetic or semi-synthetic (glycerophosphocholine from egg or soy, plus stearic acid)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15193,7 +15157,7 @@
     "e": "",
     "conf": "High",
     "from": "lactose from milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15224,7 +15188,7 @@
     "e": "",
     "conf": "High",
     "from": "lactose from milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15255,7 +15219,7 @@
     "e": "",
     "conf": "High",
     "from": "lactose hydrolysis (milk) or plant gums",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15288,7 +15252,7 @@
     "e": "",
     "conf": "High",
     "from": "cow's milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15320,7 +15284,7 @@
     "e": "",
     "conf": "High",
     "from": "cow's milk whey",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15352,7 +15316,7 @@
     "e": "",
     "conf": "High",
     "from": "cow's milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15390,7 +15354,7 @@
     "e": "",
     "conf": "High",
     "from": "sheep's wool grease",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15422,7 +15386,7 @@
     "e": "",
     "conf": "Medium",
     "from": "palm or coconut oil; historically sperm whale oil (spermaceti); rarely tallow",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15458,7 +15422,7 @@
     "e": "",
     "conf": "Medium",
     "from": "palm or coconut oil, or tallow",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15493,7 +15457,7 @@
     "e": "",
     "conf": "Medium",
     "from": "plant oils or tallow",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15524,7 +15488,7 @@
     "e": "",
     "conf": "Medium",
     "from": "glycerol and stearic acid (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15555,7 +15519,7 @@
     "e": "",
     "conf": "High",
     "from": "rapeseed (behenic acid) and glycerol",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15586,7 +15550,7 @@
     "e": "",
     "conf": "Medium",
     "from": "palmitic/stearic acid (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15618,7 +15582,7 @@
     "e": "",
     "conf": "Medium",
     "from": "vegetable oils, animal fats or synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15649,7 +15613,7 @@
     "e": "",
     "conf": "Medium",
     "from": "olive, sunflower or tallow",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15680,7 +15644,7 @@
     "e": "",
     "conf": "High",
     "from": "myristic acid (coconut/palm) and isopropanol",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15711,7 +15675,7 @@
     "e": "",
     "conf": "Medium",
     "from": "palmitic acid (palm or tallow)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15745,7 +15709,7 @@
     "e": "",
     "conf": "Medium",
     "from": "sorbitol, ethylene oxide and oleic acid (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15773,7 +15737,7 @@
     "e": "",
     "conf": "Medium",
     "from": "sorbitol, ethylene oxide and lauric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15803,7 +15767,7 @@
     "e": "",
     "conf": "Medium",
     "from": "sorbitol and oleic acid (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15835,7 +15799,7 @@
     "e": "",
     "conf": "High",
     "from": "castor oil and ethylene oxide",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15867,7 +15831,7 @@
     "e": "",
     "conf": "High",
     "from": "castor oil",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15898,7 +15862,7 @@
     "e": "",
     "conf": "Medium",
     "from": "stearic acid (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15933,7 +15897,7 @@
     "e": "",
     "conf": "High",
     "from": "petrochemical",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15964,7 +15928,7 @@
     "e": "",
     "conf": "Medium",
     "from": "cetostearyl alcohol (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -15996,7 +15960,7 @@
     "e": "",
     "conf": "High",
     "from": "lauryl alcohol from coconut or palm, or petrochemical",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16027,7 +15991,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16061,7 +16025,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16093,7 +16057,7 @@
     "e": "",
     "conf": "High",
     "from": "wood pulp",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16124,7 +16088,7 @@
     "e": "",
     "conf": "High",
     "from": "wood pulp",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16155,7 +16119,7 @@
     "e": "",
     "conf": "High",
     "from": "wood pulp and silica",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16187,7 +16151,7 @@
     "e": "",
     "conf": "High",
     "from": "wood pulp cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16218,7 +16182,7 @@
     "e": "",
     "conf": "High",
     "from": "cellulose and phthalic anhydride",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16249,7 +16213,7 @@
     "e": "",
     "conf": "High",
     "from": "cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16279,7 +16243,7 @@
     "e": "",
     "conf": "High",
     "from": "cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16310,7 +16274,7 @@
     "e": "",
     "conf": "High",
     "from": "cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16338,7 +16302,7 @@
     "e": "",
     "conf": "High",
     "from": "cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16369,7 +16333,7 @@
     "e": "",
     "conf": "High",
     "from": "cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16401,7 +16365,7 @@
     "e": "",
     "conf": "High",
     "from": "cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16433,7 +16397,7 @@
     "e": "",
     "conf": "High",
     "from": "cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16463,7 +16427,7 @@
     "e": "",
     "conf": "High",
     "from": "cellulose and acetic acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16495,7 +16459,7 @@
     "e": "",
     "conf": "High",
     "from": "cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16525,7 +16489,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16555,7 +16519,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16587,7 +16551,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16617,7 +16581,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16648,7 +16612,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16680,7 +16644,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16712,7 +16676,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16743,7 +16707,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16774,7 +16738,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16787,8 +16751,7 @@
    "t": "Vegetarian capsule material.",
    "kw": [
     "plantcaps",
-    "pullulan capsule",
-    "capsules"
+    "pullulan capsule"
    ],
    "kl": "none",
    "kn": "No animal involved.",
@@ -16806,7 +16769,7 @@
     "e": "",
     "conf": "High",
     "from": "fungal fermentation of starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16836,7 +16799,7 @@
     "e": "",
     "conf": "High",
     "from": "red seaweed",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16867,7 +16830,7 @@
     "e": "",
     "conf": "High",
     "from": "maize",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16897,7 +16860,7 @@
     "e": "",
     "conf": "High",
     "from": "potato",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16931,7 +16894,7 @@
     "e": "",
     "conf": "High",
     "from": "wheat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16961,7 +16924,7 @@
     "e": "",
     "conf": "High",
     "from": "rice",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -16993,7 +16956,7 @@
     "e": "",
     "conf": "High",
     "from": "maize or potato starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17025,7 +16988,7 @@
     "e": "",
     "conf": "High",
     "from": "potato or maize starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17055,7 +17018,7 @@
     "e": "",
     "conf": "High",
     "from": "maize or wheat starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17086,7 +17049,7 @@
     "e": "",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17119,7 +17082,7 @@
     "e": "",
     "conf": "High",
     "from": "maize or wheat starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17151,7 +17114,7 @@
     "e": "",
     "conf": "Medium",
     "from": "cane or beet",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17183,7 +17146,7 @@
     "e": "",
     "conf": "Medium",
     "from": "sucrose and maize starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17213,7 +17176,7 @@
     "e": "",
     "conf": "High",
     "from": "fructose or glucose hydrogenation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17243,7 +17206,7 @@
     "e": "",
     "conf": "High",
     "from": "glucose hydrogenation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17271,7 +17234,7 @@
     "e": "",
     "conf": "High",
     "from": "birch or corn xylose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17299,7 +17262,7 @@
     "e": "",
     "conf": "High",
     "from": "beet sugar",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17327,7 +17290,7 @@
     "e": "",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17355,7 +17318,7 @@
     "e": "",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17386,7 +17349,7 @@
     "e": "",
     "conf": "High",
     "from": "starch (enzymatic)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17417,7 +17380,7 @@
     "e": "",
     "conf": "High",
     "from": "maize or sucrose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17452,7 +17415,7 @@
     "e": "",
     "conf": "Medium",
     "from": "sucrose (cane may be bone-char refined)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17484,7 +17447,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17512,7 +17475,7 @@
     "e": "",
     "conf": "High",
     "from": "sucrose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17540,7 +17503,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17568,7 +17531,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17596,7 +17559,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17624,7 +17587,7 @@
     "e": "",
     "conf": "High",
     "from": "citrus",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17657,7 +17620,7 @@
     "e": "",
     "conf": "High",
     "from": "liquorice root",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17685,7 +17648,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17716,7 +17679,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17746,7 +17709,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17777,7 +17740,7 @@
     "e": "",
     "conf": "High",
     "from": "synthetic mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17805,7 +17768,7 @@
     "e": "",
     "conf": "Medium",
     "from": "limestone, or oyster/egg shell in some supplements",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17837,7 +17800,7 @@
     "e": "",
     "conf": "High",
     "from": "phosphate rock",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17867,7 +17830,7 @@
     "e": "",
     "conf": "Medium",
     "from": "phosphate rock, or bone ash in some supplements",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17897,7 +17860,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17925,7 +17888,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17956,7 +17919,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -17984,7 +17947,7 @@
     "e": "",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18012,7 +17975,7 @@
     "e": "",
     "conf": "High",
     "from": "grapes",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18042,7 +18005,7 @@
     "e": "",
     "conf": "High",
     "from": "fermentation-derived citric acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18072,7 +18035,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18100,7 +18063,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18132,7 +18095,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18168,7 +18131,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18199,7 +18162,7 @@
     "e": "",
     "conf": "High",
     "from": "fermentation or synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18230,7 +18193,7 @@
     "e": "",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18261,7 +18224,7 @@
     "e": "",
     "conf": "Medium",
     "from": "synthesis; historically gelatin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18292,7 +18255,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis or fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18320,7 +18283,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18350,7 +18313,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18382,7 +18345,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18414,7 +18377,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18450,7 +18413,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18481,7 +18444,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18515,7 +18478,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18550,7 +18513,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18585,7 +18548,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18620,7 +18583,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18651,7 +18614,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18683,7 +18646,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18717,7 +18680,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18749,7 +18712,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18781,7 +18744,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18811,7 +18774,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis or vegetable oil",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18839,7 +18802,7 @@
     "e": "",
     "conf": "Medium",
     "from": "ascorbic acid and palmitic acid (palm or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18871,7 +18834,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18903,7 +18866,7 @@
     "e": "",
     "conf": "High",
     "from": "petrochemical",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18938,7 +18901,7 @@
     "e": "",
     "conf": "High",
     "from": "fermentation or petrochemical",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -18969,7 +18932,7 @@
     "e": "",
     "conf": "High",
     "from": "petrochemical",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19000,7 +18963,7 @@
     "e": "",
     "conf": "High",
     "from": "wood pulp by-product",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19032,7 +18995,7 @@
     "e": "",
     "conf": "High",
     "from": "water",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19068,7 +19031,7 @@
     "e": "",
     "conf": "High",
     "from": "soybeans",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19104,7 +19067,7 @@
     "e": "",
     "conf": "High",
     "from": "peanuts",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19139,7 +19102,7 @@
     "e": "",
     "conf": "High",
     "from": "sesame seeds",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19174,7 +19137,7 @@
     "e": "",
     "conf": "High",
     "from": "castor beans",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19207,7 +19170,7 @@
     "e": "",
     "conf": "High",
     "from": "coconut or palm kernel oil",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19237,7 +19200,7 @@
     "e": "",
     "conf": "High",
     "from": "olives",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19268,7 +19231,7 @@
     "e": "",
     "conf": "High",
     "from": "cotton seeds",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19306,7 +19269,7 @@
     "e": "",
     "conf": "High",
     "from": "fish",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19336,7 +19299,7 @@
     "e": "",
     "conf": "High",
     "from": "cod liver",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19369,7 +19332,7 @@
     "e": "",
     "conf": "Medium",
     "from": "hydrogenated vegetable fats; occasionally animal",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19400,7 +19363,7 @@
     "e": "",
     "conf": "High",
     "from": "cocoa beans",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19432,7 +19395,7 @@
     "e": "",
     "conf": "High",
     "from": "petroleum",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19463,7 +19426,7 @@
     "e": "",
     "conf": "High",
     "from": "petroleum",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19494,7 +19457,7 @@
     "e": "",
     "conf": "High",
     "from": "petroleum",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19522,7 +19485,7 @@
     "e": "",
     "conf": "High",
     "from": "carnauba palm",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19550,7 +19513,7 @@
     "e": "",
     "conf": "High",
     "from": "candelilla shrub",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19578,7 +19541,7 @@
     "e": "",
     "conf": "High",
     "from": "petroleum",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19610,7 +19573,7 @@
     "e": "",
     "conf": "Medium",
     "from": "cetostearyl alcohol (plant or animal) and SLS",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19640,7 +19603,7 @@
     "e": "",
     "conf": "Medium",
     "from": "olive oil or shark liver",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19673,7 +19636,7 @@
     "e": "",
     "conf": "High",
     "from": "silicon (synthetic)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19703,7 +19666,7 @@
     "e": "",
     "conf": "High",
     "from": "synthetic silicone",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19735,7 +19698,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19763,7 +19726,7 @@
     "e": "",
     "conf": "High",
     "from": "bacterial fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19791,7 +19754,7 @@
     "e": "",
     "conf": "High",
     "from": "guar seeds",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19821,7 +19784,7 @@
     "e": "",
     "conf": "High",
     "from": "acacia trees",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19849,7 +19812,7 @@
     "e": "",
     "conf": "High",
     "from": "Astragalus",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19877,7 +19840,7 @@
     "e": "",
     "conf": "High",
     "from": "brown seaweed",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19905,7 +19868,7 @@
     "e": "",
     "conf": "High",
     "from": "brown seaweed",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19933,7 +19896,7 @@
     "e": "",
     "conf": "High",
     "from": "red seaweed",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19961,7 +19924,7 @@
     "e": "",
     "conf": "High",
     "from": "citrus or apple",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -19992,7 +19955,7 @@
     "e": "",
     "conf": "High",
     "from": "crustacean shells (shrimp, crab); some fungal",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20023,7 +19986,7 @@
     "e": "",
     "conf": "High",
     "from": "maize",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20051,7 +20014,7 @@
     "e": "",
     "conf": "High",
     "from": "bacterial fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20079,7 +20042,7 @@
     "e": "",
     "conf": "Medium",
     "from": "glycerol (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20107,7 +20070,7 @@
     "e": "",
     "conf": "High",
     "from": "citric acid and ethanol",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20138,7 +20101,7 @@
     "e": "",
     "conf": "High",
     "from": "castor oil (sebacic acid)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20169,7 +20132,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20201,7 +20164,7 @@
     "e": "",
     "conf": "Medium",
     "from": "HPMC/PVA plus PEG, talc, colours; some grades contain lactose or carmine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20233,7 +20196,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20265,7 +20228,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20297,7 +20260,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20325,7 +20288,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20353,7 +20316,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20381,7 +20344,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20411,7 +20374,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20441,7 +20404,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20472,7 +20435,7 @@
     "e": "",
     "conf": "High",
     "from": "sugar",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20500,7 +20463,7 @@
     "e": "",
     "conf": "Medium",
     "from": "synthesis or algae; often in gelatin beadlets",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20530,7 +20493,7 @@
     "e": "",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20561,7 +20524,7 @@
     "e": "",
     "conf": "High",
     "from": "bacterial fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20592,7 +20555,7 @@
     "e": "",
     "conf": "Medium",
     "from": "synthesis (palmitic acid plant or animal); historically fish liver oil",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20624,7 +20587,7 @@
     "e": "",
     "conf": "High",
     "from": "microalgae (Schizochytrium)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20652,7 +20615,7 @@
     "e": "",
     "conf": "High",
     "from": "hen egg white",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -20684,7 +20647,7 @@
     "e": "",
     "conf": "High",
     "from": "fungal or yeast fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20715,7 +20678,7 @@
     "e": "",
     "conf": "Medium",
     "from": "bovine or ovine testes; recombinant human versions exist",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20746,7 +20709,7 @@
     "e": "",
     "conf": "High",
     "from": "bacterial fermentation (Clostridium histolyticum)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20759,8 +20722,7 @@
    "t": "Animal-derived unless human or recombinant.",
    "kw": [
     "thrombin",
-    "bovine thrombin",
-    "topical"
+    "bovine thrombin"
    ],
    "kl": "yes",
    "kn": "Comes from slaughtered or killed animals, fish or insects.",
@@ -20778,7 +20740,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine plasma",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20809,7 +20771,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine lung",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20840,7 +20802,7 @@
     "e": "",
     "conf": "High",
     "from": "synthetic peptide with salmon sequence",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20871,7 +20833,7 @@
     "e": "",
     "conf": "High",
     "from": "recombinant (yeast)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20902,7 +20864,7 @@
     "e": "",
     "conf": "Medium",
     "from": "bovine bile (semi-synthesis) or plant-sterol synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20933,7 +20895,7 @@
     "e": "",
     "conf": "High",
     "from": "cow bile",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20967,7 +20929,7 @@
     "e": "",
     "conf": "Medium",
     "from": "bovine bile or synthetic",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -20998,7 +20960,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine neck ligaments",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21030,7 +20992,7 @@
     "e": "",
     "conf": "High",
     "from": "feathers, horns, hooves, wool",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21062,7 +21024,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine or porcine hide, fish skin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21094,7 +21056,7 @@
     "e": "",
     "conf": "High",
     "from": "silkworm cocoons",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21122,7 +21084,7 @@
     "e": "",
     "conf": "High",
     "from": "cochineal insects",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21155,7 +21117,7 @@
     "e": "",
     "conf": "Medium",
     "from": "fish scales, or synthetic",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21187,7 +21149,7 @@
     "e": "",
     "conf": "High",
     "from": "beef or mutton fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21218,7 +21180,7 @@
     "e": "",
     "conf": "High",
     "from": "cattle bile",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21252,7 +21214,7 @@
     "e": "",
     "conf": "High",
     "from": "cattle bone",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21283,7 +21245,7 @@
     "e": "",
     "conf": "High",
     "from": "oyster shells",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21313,7 +21275,7 @@
     "e": "",
     "conf": "High",
     "from": "marine coral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21344,7 +21306,7 @@
     "e": "",
     "conf": "High",
     "from": "pearl oysters",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21374,7 +21336,7 @@
     "e": "",
     "conf": "High",
     "from": "honeybees",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21405,7 +21367,7 @@
     "e": "",
     "conf": "High",
     "from": "honeybees",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21435,7 +21397,7 @@
     "e": "",
     "conf": "High",
     "from": "honeybees",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21466,7 +21428,7 @@
     "e": "",
     "conf": "High",
     "from": "honeybees",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21477,12 +21439,7 @@
    "v": "maybe",
    "g": "maybe",
    "t": "Unspecified lecithin can be egg-derived.",
-   "kw": [
-    "lecithin (pharmaceutical",
-    "unspecified)",
-    "pharmaceutical",
-    "unspecified"
-   ],
+   "kw": [],
    "kl": "depends",
    "kn": "Depends on the source the maker used: plant, mineral, synthetic or microbial versions involve no animal; animal versions come from slaughtered animals.",
    "o": "Soy, sunflower or egg yolk",
@@ -21499,7 +21456,7 @@
     "e": "",
     "conf": "Medium",
     "from": "soy, sunflower or egg yolk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21529,7 +21486,7 @@
     "e": "",
     "conf": "High",
     "from": "cow's milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21560,7 +21517,7 @@
     "e": "",
     "conf": "High",
     "from": "cow's milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21573,8 +21530,7 @@
    "t": "First milk.",
    "kw": [
     "colostrum",
-    "bovine colostrum",
-    "bovine"
+    "bovine colostrum"
    ],
    "kl": "no",
    "kn": "Taken from living animals; no animal is killed to obtain it.",
@@ -21592,7 +21548,7 @@
     "e": "",
     "conf": "High",
     "from": "cow's milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21622,7 +21578,7 @@
     "e": "",
     "conf": "High",
     "from": "cow's milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21653,7 +21609,7 @@
     "e": "",
     "conf": "High",
     "from": "mint or synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21684,7 +21640,7 @@
     "e": "",
     "conf": "High",
     "from": "peppermint",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21714,12 +21670,12 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
    "n": "Flavours (pharmaceutical, unspecified)",
-   "aka": "flavour, flavouring, artificial flavour, natural flavour",
+   "aka": "pharmaceutical flavour, flavouring agent",
    "c": "excip",
    "s": "Flavours (pharmaceutical, unspecified) is made from plant, synthetic or animal. It can be plant, synthetic or animal-derived. Ask the maker or look for a vegan/vegetarian claim.",
    "v": "maybe",
@@ -21727,9 +21683,8 @@
    "t": "Proprietary flavour mixes can include dairy or animal-derived components and are rarely itemised.",
    "kw": [
     "flavours",
-    "flavours (pharmaceutical",
-    "artificial flavour",
-    "natural flavour"
+    "pharmaceutical flavour",
+    "flavouring agent"
    ],
    "kl": "depends",
    "kn": "Depends on the source the maker used: plant, mineral, synthetic or microbial versions involve no animal; animal versions come from slaughtered animals.",
@@ -21747,7 +21702,7 @@
     "e": "",
     "conf": "Medium",
     "from": "plant, synthetic or animal",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21777,7 +21732,7 @@
     "e": "",
     "conf": "Medium",
     "from": "synthetic or natural",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21809,7 +21764,7 @@
     "e": "",
     "conf": "Medium",
     "from": "synthetic or natural",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21846,7 +21801,7 @@
     "e": "",
     "conf": "High",
     "from": "cellulose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21876,7 +21831,7 @@
     "e": "",
     "conf": "Medium",
     "from": "fermentation or rooster comb",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21907,7 +21862,7 @@
     "e": "",
     "conf": "High",
     "from": "sheep's wool",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21941,7 +21896,7 @@
     "e": "",
     "conf": "High",
     "from": "sheep's wool",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -21973,7 +21928,7 @@
     "e": "",
     "conf": "High",
     "from": "porcine gelatin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22005,7 +21960,7 @@
     "e": "",
     "conf": "High",
     "from": "sheep or cattle intestine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22038,7 +21993,7 @@
     "e": "",
     "conf": "High",
     "from": "pig or cow tissue",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22051,8 +22006,6 @@
    "t": "Animal bone mineral; synthetic hydroxyapatite exists.",
    "kw": [
     "hydroxyapatite",
-    "hydroxyapatite (bone graft",
-    "bovine)",
     "bio-oss",
     "xenograft",
     "bone graft"
@@ -22073,7 +22026,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine bone",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22107,7 +22060,7 @@
     "e": "",
     "conf": "High",
     "from": "bacterial fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22138,7 +22091,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22171,7 +22124,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22199,7 +22152,7 @@
     "e": "",
     "conf": "High",
     "from": "fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22227,7 +22180,7 @@
     "e": "",
     "conf": "High",
     "from": "glucose",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22255,7 +22208,7 @@
     "e": "",
     "conf": "Medium",
     "from": "cane or beet",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22286,7 +22239,7 @@
     "e": "",
     "conf": "High",
     "from": "yeast",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22324,7 +22277,7 @@
     "e": "",
     "conf": "Medium",
     "from": "monkey kidney cell line (Vero) or human cell lines",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22337,9 +22290,7 @@
    "t": "Synthetic lipids (cholesterol listed separately).",
    "kw": [
     "lipid nanoparticle lipids",
-    "lipid nanoparticle lipids (alc-0315",
     "sm-102",
-    "peg-lipids)",
     "ionisable lipid",
     "peg2000-dmg",
     "alc-0315",
@@ -22361,7 +22312,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22392,7 +22343,7 @@
     "e": "",
     "conf": "High",
     "from": "synthetic",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22423,7 +22374,7 @@
     "e": "",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22451,7 +22402,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22481,7 +22432,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22512,7 +22463,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22543,7 +22494,7 @@
     "e": "",
     "conf": "High",
     "from": "mineral",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22575,7 +22526,7 @@
     "e": "",
     "conf": "Medium",
     "from": "wood, coconut shell or peat; historically bone",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22609,7 +22560,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine or porcine collagen",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22639,7 +22590,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine or porcine collagen",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22670,7 +22621,7 @@
     "e": "",
     "conf": "Medium",
     "from": "hydrogenated vegetable oils and PEG; fatty acid source can vary",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22701,7 +22652,7 @@
     "e": "",
     "conf": "High",
     "from": "coconut / palm kernel MCT and PEG",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22732,7 +22683,7 @@
     "e": "",
     "conf": "High",
     "from": "coconut / palm fatty acids",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22763,7 +22714,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22793,7 +22744,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22823,7 +22774,7 @@
     "e": "",
     "conf": "Medium",
     "from": "oleic acid (plant or animal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22856,7 +22807,7 @@
     "e": "",
     "conf": "High",
     "from": "starch",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22889,7 +22840,7 @@
     "e": "",
     "conf": "High",
     "from": "plant sugars",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22919,7 +22870,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine or porcine collagen",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22950,7 +22901,7 @@
     "e": "",
     "conf": "High",
     "from": "lac insect",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22985,7 +22936,7 @@
     "e": "",
     "conf": "Medium",
     "from": "lanolin or lichen",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -22998,6 +22949,7 @@
    "t": "US law (21 CFR 101.22) lets 'natural flavor' come from meat, seafood, poultry, eggs or dairy; EU law allows vegetable, animal or microbial source material. Only 'natural vegetable flavouring' or a vegan claim rules out animals.",
    "kw": [
     "natural flavouring",
+    "natural flavour",
     "natural flavor",
     "natural flavors"
    ],
@@ -23025,7 +22977,51 @@
     "e": "",
     "conf": "Medium",
     "from": "plant, microbial or animal material",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "n": "Artificial flavouring",
+   "aka": "artificial flavour, artificial flavours, artificial flavor, artificial flavors, artificial flavouring substances, nature-identical flavouring, flavours, flavour",
+   "c": "hidden",
+   "s": "Artificial flavouring is made from synthetic flavouring substances, sometimes mixed with carriers or solvents of any origin. It can be plant, synthetic or animal-derived. Ask the maker or look for a vegan/vegetarian claim.",
+   "v": "maybe",
+   "g": "maybe",
+   "t": "Made by chemical synthesis, so the flavouring substances themselves are rarely animal-derived, but the flavour mix can carry dairy- or animal-derived carriers and makers seldom itemise them. A vegan or vegetarian claim on the pack settles it.",
+   "kw": [
+    "artificial flavouring",
+    "artificial flavour",
+    "artificial flavours",
+    "artificial flavor",
+    "artificial flavors",
+    "artificial flavouring substances",
+    "nature-identical flavouring"
+   ],
+   "kl": "depends",
+   "kn": "Depends on the source the maker used: plant, mineral, synthetic or microbial versions involve no animal; animal versions come from slaughtered animals.",
+   "o": "Synthetic flavouring substances, sometimes mixed with carriers or solvents of any origin",
+   "h": "Made by chemical synthesis, so the flavouring substances themselves are rarely animal-derived, but the flavour mix can carry dairy- or animal-derived carriers and makers seldom itemise them. A vegan or vegetarian claim on the pack settles it.",
+   "sources": [
+    {
+     "label": "US FDA 21 CFR 101.22: natural flavor may include meat, seafood, poultry, eggs or dairy",
+     "url": "https://www.ecfr.gov/current/title-21/section-101.22"
+    },
+    {
+     "label": "EU Reg. 1334/2008 on flavourings (source materials may be vegetable, animal or microbial)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2008/1334/oj"
+    },
+    {
+     "label": "Vegetarian Resource Group: Guide to Food Ingredients",
+     "url": "https://www.vrg.org/ingredients/index.php"
+    }
+   ],
+   "vi": {
+    "cat": "Flavourings",
+    "fn": "Flavouring",
+    "e": "",
+    "conf": "Medium",
+    "from": "synthetic flavouring substances, sometimes mixed with carriers or solvents of any origin",
+    "date": "2026-12-29"
    }
   },
   {
@@ -23057,7 +23053,7 @@
     "e": "",
     "conf": "Medium",
     "from": "synthetic, plant or animal carriers",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23089,7 +23085,7 @@
     "e": "",
     "conf": "High",
     "from": "wood smoke condensate",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23125,7 +23121,7 @@
     "e": "",
     "conf": "Medium",
     "from": "beef extract or vegetable proteins",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23161,7 +23157,7 @@
     "e": "",
     "conf": "Medium",
     "from": "chicken fat/extract or plant-based reaction flavours",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23193,7 +23189,7 @@
     "e": "",
     "conf": "Medium",
     "from": "cheese (possibly animal rennet), whey, or synthetic",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23225,7 +23221,7 @@
     "e": "",
     "conf": "Medium",
     "from": "dairy or synthetic",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23256,7 +23252,7 @@
     "e": "",
     "conf": "High",
     "from": "beaver castor sacs",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23293,7 +23289,7 @@
     "e": "",
     "conf": "High",
     "from": "skin, bones and connective tissue of cattle, pigs or fish",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23325,7 +23321,7 @@
     "e": "",
     "conf": "High",
     "from": "dried fish swim bladders",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23338,9 +23334,7 @@
    "t": "EU wine labels must declare egg and milk allergens from fining (Reg. 1169/2011 rules); gelatin and isinglass need no declaration.",
    "kw": [
     "wine finings",
-    "wine finings (casein",
     "albumen",
-    "gelatin)",
     "egg white fining",
     "casein fining",
     "gelatin fining"
@@ -23365,7 +23359,7 @@
     "e": "",
     "conf": "Medium",
     "from": "egg, milk, gelatin, isinglass or bentonite/pea protein",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23397,7 +23391,7 @@
     "e": "",
     "conf": "Medium",
     "from": "isinglass finings in traditional cask ale",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23429,7 +23423,7 @@
     "e": "",
     "conf": "Medium",
     "from": "cattle bones",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23459,7 +23453,7 @@
     "e": "",
     "conf": "Medium",
     "from": "cane sugar possibly filtered through bone char",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23487,7 +23481,7 @@
     "e": "",
     "conf": "Medium",
     "from": "refined sugar plus molasses",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23515,7 +23509,7 @@
     "e": "",
     "conf": "Medium",
     "from": "refined sugar",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23546,7 +23540,7 @@
     "e": "",
     "conf": "High",
     "from": "cochineal insects",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23578,7 +23572,7 @@
     "e": "",
     "conf": "High",
     "from": "lac insect resin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23606,7 +23600,7 @@
     "e": "",
     "conf": "High",
     "from": "honeybees",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23636,7 +23630,7 @@
     "e": "",
     "conf": "High",
     "from": "sheep's wool",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23666,7 +23660,7 @@
     "e": "",
     "conf": "Medium",
     "from": "feathers or hair, or fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23700,7 +23694,7 @@
     "e": "",
     "conf": "Medium",
     "from": "vegetable or animal fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23728,7 +23722,7 @@
     "e": "",
     "conf": "Medium",
     "from": "vegetable or animal fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23760,7 +23754,7 @@
     "e": "",
     "conf": "Medium",
     "from": "vegetable or animal fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23792,7 +23786,7 @@
     "e": "",
     "conf": "Medium",
     "from": "plant or tallow",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23820,7 +23814,7 @@
     "e": "",
     "conf": "Medium",
     "from": "soy, sunflower or egg yolk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23852,7 +23846,7 @@
     "e": "",
     "conf": "High",
     "from": "pig fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23885,7 +23879,7 @@
     "e": "",
     "conf": "High",
     "from": "cattle or sheep fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23917,7 +23911,7 @@
     "e": "",
     "conf": "High",
     "from": "fat around cattle kidneys",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23950,7 +23944,7 @@
     "e": "",
     "conf": "High",
     "from": "poultry fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -23981,7 +23975,7 @@
     "e": "",
     "conf": "High",
     "from": "meat fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24012,7 +24006,7 @@
     "e": "",
     "conf": "High",
     "from": "slaughtered animals",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24044,7 +24038,7 @@
     "e": "",
     "conf": "High",
     "from": "cow or buffalo milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24077,7 +24071,7 @@
     "e": "",
     "conf": "High",
     "from": "milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24109,7 +24103,7 @@
     "e": "",
     "conf": "Medium",
     "from": "cheese by-product (animal, microbial or FPC rennet)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24140,7 +24134,7 @@
     "e": "",
     "conf": "Medium",
     "from": "cheese whey",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24170,7 +24164,7 @@
     "e": "",
     "conf": "High",
     "from": "milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24198,7 +24192,7 @@
     "e": "",
     "conf": "High",
     "from": "milk whey",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24228,7 +24222,7 @@
     "e": "",
     "conf": "High",
     "from": "milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24259,7 +24253,7 @@
     "e": "",
     "conf": "High",
     "from": "milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24290,7 +24284,7 @@
     "e": "",
     "conf": "Medium",
     "from": "cheese (rennet type unknown)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24321,7 +24315,7 @@
     "e": "",
     "conf": "Medium",
     "from": "calf stomach, microbial or FPC",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24354,7 +24348,7 @@
     "e": "",
     "conf": "High",
     "from": "stomach of young calves, lambs or kids",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24382,7 +24376,7 @@
     "e": "",
     "conf": "High",
     "from": "pig stomach",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24414,7 +24408,7 @@
     "e": "",
     "conf": "Medium",
     "from": "calf, kid or lamb glands, or microbial",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24449,7 +24443,7 @@
     "e": "",
     "conf": "High",
     "from": "hen's eggs",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -24485,7 +24479,7 @@
     "e": "",
     "conf": "High",
     "from": "hen's eggs",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -24522,7 +24516,7 @@
     "e": "",
     "conf": "High",
     "from": "hen's eggs",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -24554,7 +24548,7 @@
     "e": "",
     "conf": "High",
     "from": "hen's eggs",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -24583,7 +24577,7 @@
     "e": "",
     "conf": "High",
     "from": "egg white",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -24617,7 +24611,7 @@
     "e": "",
     "conf": "High",
     "from": "egg",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -24651,7 +24645,7 @@
     "e": "",
     "conf": "High",
     "from": "egg yolk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -24684,7 +24678,7 @@
     "e": "",
     "conf": "High",
     "from": "egg yolks and milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -24718,7 +24712,7 @@
     "e": "",
     "conf": "High",
     "from": "egg yolk and butter",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -24751,7 +24745,7 @@
     "e": "",
     "conf": "High",
     "from": "egg white",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -24765,8 +24759,7 @@
    "t": "Vegan marshmallows use agar or carrageenan.",
    "kw": [
     "marshmallow",
-    "marshmallows",
-    "mallow"
+    "marshmallows"
    ],
    "kl": "yes",
    "kn": "Comes from slaughtered or killed animals, fish or insects.",
@@ -24784,7 +24777,7 @@
     "e": "",
     "conf": "High",
     "from": "gelatine (most), egg white (some)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24818,7 +24811,7 @@
     "e": "",
     "conf": "High",
     "from": "gelatine; sometimes beeswax, shellac, carmine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24852,7 +24845,7 @@
     "e": "",
     "conf": "High",
     "from": "gelatine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24882,7 +24875,7 @@
     "e": "",
     "conf": "High",
     "from": "gelatine and cream",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24913,7 +24906,7 @@
     "e": "",
     "conf": "Medium",
     "from": "gelatine (some), cream cheese",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24945,7 +24938,7 @@
     "e": "",
     "conf": "Medium",
     "from": "egg white, cream, sometimes gelatine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -24977,7 +24970,7 @@
     "e": "",
     "conf": "Medium",
     "from": "milk; some add gelatine or carmine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25008,7 +25001,7 @@
     "e": "",
     "conf": "High",
     "from": "meat stock gelatine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25041,7 +25034,7 @@
     "e": "",
     "conf": "High",
     "from": "fermented anchovies",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25075,7 +25068,7 @@
     "e": "",
     "conf": "High",
     "from": "fermented shrimp",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25105,7 +25098,7 @@
     "e": "",
     "conf": "High",
     "from": "oyster extract",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25136,7 +25129,7 @@
     "e": "",
     "conf": "High",
     "from": "anchovies",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25168,7 +25161,7 @@
     "e": "",
     "conf": "High",
     "from": "fish",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25199,7 +25192,7 @@
     "e": "",
     "conf": "High",
     "from": "anchovy, parmesan, egg",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25230,7 +25223,7 @@
     "e": "",
     "conf": "High",
     "from": "Parmigiano Reggiano / Pecorino (animal rennet)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25262,7 +25255,7 @@
     "e": "",
     "conf": "High",
     "from": "calf rennet (PDO rule)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25294,7 +25287,7 @@
     "e": "",
     "conf": "High",
     "from": "bonito fish flakes",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25325,7 +25318,7 @@
     "e": "",
     "conf": "High",
     "from": "dried skipjack tuna",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25355,7 +25348,7 @@
     "e": "",
     "conf": "Medium",
     "from": "fish sauce, salted shrimp",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25387,7 +25380,7 @@
     "e": "",
     "conf": "Medium",
     "from": "shrimp paste in most commercial pastes",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25417,7 +25410,7 @@
     "e": "",
     "conf": "High",
     "from": "dried scallops, shrimp, ham",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25448,7 +25441,7 @@
     "e": "",
     "conf": "High",
     "from": "soybeans, sugar, garlic",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25482,7 +25475,7 @@
     "e": "",
     "conf": "Medium",
     "from": "meat extract or vegetable",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25513,7 +25506,7 @@
     "e": "",
     "conf": "Medium",
     "from": "meat juices or vegetable",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25546,7 +25539,7 @@
     "e": "",
     "conf": "High",
     "from": "meat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25576,7 +25569,7 @@
     "e": "",
     "conf": "High",
     "from": "animal bones",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25607,7 +25600,7 @@
     "e": "",
     "conf": "High",
     "from": "chicken",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25638,7 +25631,7 @@
     "e": "",
     "conf": "Medium",
     "from": "lard in many traditional recipes",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25669,7 +25662,7 @@
     "e": "",
     "conf": "Medium",
     "from": "lard in some recipes",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25702,7 +25695,7 @@
     "e": "",
     "conf": "Medium",
     "from": "lard or butter",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25733,7 +25726,7 @@
     "e": "",
     "conf": "Medium",
     "from": "yoghurt, milk, egg, ghee",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25763,7 +25756,7 @@
     "e": "",
     "conf": "High",
     "from": "egg and butter",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -25794,7 +25787,7 @@
     "e": "",
     "conf": "High",
     "from": "egg",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -25826,7 +25819,7 @@
     "e": "",
     "conf": "Medium",
     "from": "egg, milk; some fried in lard; L-cysteine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25854,7 +25847,7 @@
     "e": "",
     "conf": "Medium",
     "from": "E471, L-cysteine, milk powder, honey",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25885,7 +25878,7 @@
     "e": "",
     "conf": "Medium",
     "from": "L-cysteine, egg (some)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25899,8 +25892,7 @@
    "kw": [
     "crisps / chips",
     "crisps",
-    "potato chips",
-    "flavoured"
+    "potato chips"
    ],
    "kl": "depends",
    "kn": "Depends on the source the maker used: plant, mineral, synthetic or microbial versions involve no animal; animal versions come from slaughtered animals.",
@@ -25918,7 +25910,7 @@
     "e": "",
     "conf": "Medium",
     "from": "cheese, whey, lactose, meat flavourings",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25948,7 +25940,7 @@
     "e": "",
     "conf": "Medium",
     "from": "beef tallow frying or beef flavouring",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -25979,7 +25971,7 @@
     "e": "",
     "conf": "Medium",
     "from": "egg in noodles, meat or fish in seasoning",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26009,7 +26001,7 @@
     "e": "",
     "conf": "Medium",
     "from": "egg (some), cheese",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26020,9 +26012,7 @@
    "v": "maybe",
    "g": "maybe",
    "t": "Dried durum pasta is usually egg-free.",
-   "kw": [
-    "dried"
-   ],
+   "kw": [],
    "kl": "depends",
    "kn": "Depends on the source the maker used: plant, mineral, synthetic or microbial versions involve no animal; animal versions come from slaughtered animals.",
    "o": "Durum wheat; some contain egg",
@@ -26039,7 +26029,7 @@
     "e": "",
     "conf": "Medium",
     "from": "durum wheat; some contain egg",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26050,9 +26040,7 @@
    "v": "maybe",
    "g": "maybe",
    "t": "'May contain milk' warnings and milk fat are common.",
-   "kw": [
-    "dark"
-   ],
+   "kw": [],
    "kl": "depends",
    "kn": "Depends on the source the maker used: plant, mineral, synthetic or microbial versions involve no animal; animal versions come from slaughtered animals.",
    "o": "Cocoa, sugar; may contain milk fat",
@@ -26069,7 +26057,7 @@
     "e": "",
     "conf": "Medium",
     "from": "cocoa, sugar; may contain milk fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26099,7 +26087,7 @@
     "e": "",
     "conf": "High",
     "from": "milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26129,7 +26117,7 @@
     "e": "",
     "conf": "High",
     "from": "milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26162,7 +26150,7 @@
     "e": "",
     "conf": "High",
     "from": "butter, cream, condensed milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26194,7 +26182,7 @@
     "e": "",
     "conf": "Medium",
     "from": "milk, cream, egg yolk; some gelatine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26224,7 +26212,7 @@
     "e": "",
     "conf": "Medium",
     "from": "fruit, sugar; some use egg white or gelatine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26256,7 +26244,7 @@
     "e": "",
     "conf": "Medium",
     "from": "lanolin or lichen",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26286,7 +26274,7 @@
     "e": "",
     "conf": "High",
     "from": "fish oil (unless algal)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26314,7 +26302,7 @@
     "e": "",
     "conf": "Medium",
     "from": "synthetic, sometimes on gelatin beadlets",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26344,7 +26332,7 @@
     "e": "",
     "conf": "Medium",
     "from": "gelatin carrier",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26374,7 +26362,7 @@
     "e": "",
     "conf": "High",
     "from": "gelatin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26402,7 +26390,7 @@
     "e": "",
     "conf": "High",
     "from": "honeybees",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26430,7 +26418,7 @@
     "e": "",
     "conf": "High",
     "from": "honeybees",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26460,7 +26448,7 @@
     "e": "",
     "conf": "High",
     "from": "honeybees",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26490,7 +26478,7 @@
     "e": "",
     "conf": "High",
     "from": "honeybees",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26518,7 +26506,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine, porcine or fish skin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26549,7 +26537,7 @@
     "e": "",
     "conf": "High",
     "from": "cattle bones",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26560,9 +26548,7 @@
    "v": "no",
    "g": "no",
    "t": "Supplement form.",
-   "kw": [
-    "calcium"
-   ],
+   "kw": [],
    "kl": "yes",
    "kn": "Comes from slaughtered or killed animals, fish or insects.",
    "o": "Cattle bones",
@@ -26579,7 +26565,7 @@
     "e": "",
     "conf": "High",
     "from": "cattle bones",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26607,7 +26593,7 @@
     "e": "",
     "conf": "High",
     "from": "feathers, hair",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26635,7 +26621,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine ligaments",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26665,7 +26651,7 @@
     "e": "",
     "conf": "Medium",
     "from": "sperm whale",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26679,8 +26665,7 @@
    "kw": [
     "musk",
     "deer musk",
-    "civet",
-    "natural"
+    "civet"
    ],
    "kl": "yes",
    "kn": "Comes from slaughtered or killed animals, fish or insects.",
@@ -26698,7 +26683,7 @@
     "e": "",
     "conf": "High",
     "from": "musk deer, civet cats",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26726,7 +26711,7 @@
     "e": "",
     "conf": "Medium",
     "from": "shark liver or olive",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26754,7 +26739,7 @@
     "e": "",
     "conf": "Medium",
     "from": "fish scales or synthetic",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26782,7 +26767,7 @@
     "e": "",
     "conf": "Medium",
     "from": "plant or animal fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26812,7 +26797,7 @@
     "e": "",
     "conf": "Medium",
     "from": "palm oil or animal fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26843,7 +26828,7 @@
     "e": "",
     "conf": "Medium",
     "from": "plant or animal fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26875,7 +26860,7 @@
     "e": "",
     "conf": "High",
     "from": "meat, bones, skin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26906,7 +26891,7 @@
     "e": "",
     "conf": "High",
     "from": "soy, wheat, maize",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26936,7 +26921,7 @@
     "e": "",
     "conf": "Medium",
     "from": "fermentation, meat or fish",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26969,7 +26954,7 @@
     "e": "",
     "conf": "High",
     "from": "pig, sheep or cattle intestines",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -26999,7 +26984,7 @@
     "e": "",
     "conf": "High",
     "from": "bovine hide collagen",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27033,7 +27018,7 @@
     "e": "",
     "conf": "High",
     "from": "meat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27066,7 +27051,7 @@
     "e": "",
     "conf": "High",
     "from": "meat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27096,7 +27081,7 @@
     "e": "",
     "conf": "Medium",
     "from": "bacon or soy imitation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27128,7 +27113,7 @@
     "e": "",
     "conf": "High",
     "from": "pig skin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27158,7 +27143,7 @@
     "e": "",
     "conf": "High",
     "from": "duck or goose liver",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27190,7 +27175,7 @@
     "e": "",
     "conf": "High",
     "from": "liver and meat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27223,7 +27208,7 @@
     "e": "",
     "conf": "High",
     "from": "blood and fat",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27253,7 +27238,7 @@
     "e": "",
     "conf": "High",
     "from": "sheep offal",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27288,7 +27273,7 @@
     "e": "",
     "conf": "High",
     "from": "fish eggs",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27319,7 +27304,7 @@
     "e": "",
     "conf": "High",
     "from": "cod roe",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27351,7 +27336,7 @@
     "e": "",
     "conf": "High",
     "from": "fish paste, often egg white",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27381,7 +27366,7 @@
     "e": "",
     "conf": "High",
     "from": "fish skin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27409,7 +27394,7 @@
     "e": "",
     "conf": "High",
     "from": "fish",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27437,7 +27422,7 @@
     "e": "",
     "conf": "High",
     "from": "crustacean shells",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27465,7 +27450,7 @@
     "e": "",
     "conf": "Medium",
     "from": "shellfish or fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27498,7 +27483,7 @@
     "e": "",
     "conf": "High",
     "from": "insects",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27531,7 +27516,7 @@
     "e": "",
     "conf": "Medium",
     "from": "silver; traditionally beaten between animal-gut membranes",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27562,7 +27547,7 @@
     "e": "",
     "conf": "High",
     "from": "milk set with acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27592,7 +27577,7 @@
     "e": "",
     "conf": "Medium",
     "from": "milk; some use rennet",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27622,7 +27607,7 @@
     "e": "",
     "conf": "Medium",
     "from": "milk; some add rennet or gelatine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27652,7 +27637,7 @@
     "e": "",
     "conf": "Medium",
     "from": "whey from other cheese (rennet type follows the source)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27683,7 +27668,7 @@
     "e": "",
     "conf": "Medium",
     "from": "rennet type varies",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27715,7 +27700,7 @@
     "e": "",
     "conf": "Medium",
     "from": "traditionally animal rennet",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27746,7 +27731,7 @@
     "e": "",
     "conf": "Medium",
     "from": "animal, microbial or FPC rennet",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27777,7 +27762,7 @@
     "e": "",
     "conf": "Medium",
     "from": "fungal protein, often egg white and milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27808,7 +27793,7 @@
     "e": "",
     "conf": "Medium",
     "from": "may contain egg, cheese or milk",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27840,7 +27825,7 @@
     "e": "",
     "conf": "Medium",
     "from": "may contain egg white or dairy",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27872,7 +27857,7 @@
     "e": "",
     "conf": "High",
     "from": "egg",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -27903,7 +27888,7 @@
     "e": "",
     "conf": "High",
     "from": "egg, mascarpone",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -27935,7 +27920,7 @@
     "e": "",
     "conf": "High",
     "from": "egg",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -27967,7 +27952,7 @@
     "e": "",
     "conf": "Medium",
     "from": "milk, condensed milk, butter",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -27999,7 +27984,7 @@
     "e": "",
     "conf": "Medium",
     "from": "beef suet or vegetable suet",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28030,7 +28015,7 @@
     "e": "",
     "conf": "Medium",
     "from": "suet",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28043,8 +28028,7 @@
    "t": "Beef or vegetable suet.",
    "kw": [
     "dumplings",
-    "suet dumplings",
-    "british"
+    "suet dumplings"
    ],
    "kl": "depends",
    "kn": "Depends on the source the maker used: plant, mineral, synthetic or microbial versions involve no animal; animal versions come from slaughtered animals.",
@@ -28062,7 +28046,7 @@
     "e": "",
     "conf": "Medium",
     "from": "suet",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28092,7 +28076,7 @@
     "e": "",
     "conf": "High",
     "from": "egg, milk; often cooked in beef dripping",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -28126,7 +28110,7 @@
     "e": "",
     "conf": "Medium",
     "from": "fried in shared oil",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28157,7 +28141,7 @@
     "e": "",
     "conf": "High",
     "from": "egg (often)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -28188,7 +28172,7 @@
     "e": "",
     "conf": "Medium",
     "from": "egg or milk in some; shared fryer with fish",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28220,7 +28204,7 @@
     "e": "",
     "conf": "Medium",
     "from": "may contain anchovy or fish",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28251,7 +28235,7 @@
     "e": "",
     "conf": "Medium",
     "from": "coagulant not always named",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28284,7 +28268,7 @@
     "e": "",
     "conf": "High",
     "from": "mould enzymes (Rhizomucor miehei)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28316,7 +28300,7 @@
     "e": "",
     "conf": "High",
     "from": "genetically engineered microorganisms",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28349,7 +28333,7 @@
     "e": "",
     "conf": "High",
     "from": "cardoon thistle (Cynara cardunculus)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28380,7 +28364,7 @@
     "e": "",
     "conf": "Medium",
     "from": "microbial; historically animal blood plasma",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28393,8 +28377,7 @@
    "t": "In some processed meats.",
    "kw": [
     "blood albumin",
-    "plasma protein",
-    "blood"
+    "plasma protein"
    ],
    "kl": "yes",
    "kn": "Comes from slaughtered or killed animals, fish or insects.",
@@ -28412,7 +28395,7 @@
     "e": "",
     "conf": "High",
     "from": "animal blood",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28443,7 +28426,7 @@
     "e": "",
     "conf": "High",
     "from": "animal blood",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28474,7 +28457,7 @@
     "e": "",
     "conf": "High",
     "from": "animal blood",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28505,7 +28488,7 @@
     "e": "",
     "conf": "High",
     "from": "genetically engineered yeast",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28535,7 +28518,7 @@
     "e": "",
     "conf": "High",
     "from": "gelatine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28565,7 +28548,7 @@
     "e": "",
     "conf": "Medium",
     "from": "vitamin D3 from lanolin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28578,8 +28561,7 @@
    "t": "Plain juice is vegan.",
    "kw": [
     "orange juice",
-    "juice with omega-3",
-    "fortified"
+    "juice with omega-3"
    ],
    "kl": "depends",
    "kn": "Depends on the source the maker used: plant, mineral, synthetic or microbial versions involve no animal; animal versions come from slaughtered animals.",
@@ -28597,7 +28579,7 @@
     "e": "",
     "conf": "Medium",
     "from": "fish oil omega-3, D3",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28629,7 +28611,7 @@
     "e": "",
     "conf": "Medium",
     "from": "taurine (synthetic), colours, D3",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28659,7 +28641,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28690,7 +28672,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28721,7 +28703,7 @@
     "e": "",
     "conf": "High",
     "from": "synthesis or fermentation",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28752,7 +28734,7 @@
     "e": "",
     "conf": "High",
     "from": "gelatine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28782,7 +28764,7 @@
     "e": "",
     "conf": "Medium",
     "from": "gum base may contain lanolin, gelatine, stearic acid",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28815,7 +28797,7 @@
     "e": "",
     "conf": "High",
     "from": "sodium caseinate (milk protein)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28843,7 +28825,7 @@
     "e": "",
     "conf": "Medium",
     "from": "vegetable oils; some contain whey, buttermilk, fish oil, D3",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28874,7 +28856,7 @@
     "e": "",
     "conf": "High",
     "from": "vegetable oils",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28904,7 +28886,7 @@
     "e": "",
     "conf": "High",
     "from": "hen's eggs",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    },
    "eo": 1
   },
@@ -28936,7 +28918,7 @@
     "e": "",
     "conf": "High",
     "from": "starch, aquafaba, flax",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28967,7 +28949,7 @@
     "e": "",
     "conf": "High",
     "from": "chickpeas",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -28997,7 +28979,7 @@
     "e": "",
     "conf": "High",
     "from": "red seaweed",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -29027,7 +29009,7 @@
     "e": "",
     "conf": "High",
     "from": "red seaweed",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -29057,7 +29039,7 @@
     "e": "",
     "conf": "High",
     "from": "fruit",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -29085,7 +29067,7 @@
     "e": "",
     "conf": "Medium",
     "from": "plant, mineral or insect (carmine)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -29115,7 +29097,7 @@
     "e": "",
     "conf": "Medium",
     "from": "beetroot, anthocyanins, or carmine",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -29146,7 +29128,7 @@
     "e": "",
     "conf": "Medium",
     "from": "mica, shellac or carmine in some",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -29158,8 +29140,7 @@
    "g": "maybe",
    "t": "Apples and citrus are often waxed with shellac.",
    "kw": [
-    "wax coating",
-    "fruit"
+    "wax coating"
    ],
    "kl": "depends",
    "kn": "Depends on the source the maker used: plant, mineral, synthetic or microbial versions involve no animal; animal versions come from slaughtered animals.",
@@ -29177,7 +29158,7 @@
     "e": "",
     "conf": "Medium",
     "from": "shellac, beeswax, carnauba or synthetic waxes",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -29208,7 +29189,7 @@
     "e": "",
     "conf": "Medium",
     "from": "paraffin, soy, beeswax or tallow",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -29236,7 +29217,7 @@
     "e": "",
     "conf": "Medium",
     "from": "vegetable oils or tallow",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -29264,7 +29245,7 @@
     "e": "",
     "conf": "Medium",
     "from": "carmine, beeswax, lanolin",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -29292,7 +29273,7 @@
     "e": "",
     "conf": "Medium",
     "from": "glycerine (plant or animal); some contain calcium from bone (rare)",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   },
   {
@@ -29323,7 +29304,7 @@
     "e": "",
     "conf": "High",
     "from": "soy, tamarind",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
    }
   }
  ]

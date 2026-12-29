@@ -180,13 +180,36 @@ Data © Open Food Facts contributors (ODbL), © OpenStreetMap contributors (ODbL
 
 ## Verified Index (v5)
 
-827 entries, each with how it's made, what it's made from, whether an animal is killed, a confidence level and cited sources:
+828 entries, each with how it's made, what it's made from, whether an animal is killed, a confidence level and cited sources:
 
 - **332 food additives**: every E-number on the EU Union list (Reg. 1333/2008 Annex II), with specifications from Reg. 231/2012. EFSA re-evaluation opinions and Wikipedia links come from the Open Food Facts additives taxonomy (ODbL).
 - **292 medicine excipients and vaccine components**, sourced from NHS SPS, UKMi, the EMA excipients annex, the FDA Inactive Ingredient Database, UKHSA, the CDC Pink Book and the Gloucestershire NHS drugs-of-animal-origin guide.
-- **203 hidden-source ingredients**: natural flavourings, finings, bone char, gelatine desserts, fish sauces and the like, sourced from the VRG Guide to Food Ingredients, 21 CFR 101.22 and EU Reg. 1334/2008.
+- **204 hidden-source ingredients**: natural flavourings, finings, bone char, gelatine desserts, fish sauces and the like, sourced from the VRG Guide to Food Ingredients, 21 CFR 101.22 and EU Reg. 1334/2008.
 
 Where Open Food Facts and this index disagree, the stricter verdict is used. Edit the TSV files in `tools/verified/`, then run `cargo run -p jaano-build -- verified`. That writes `data/verified-index.json` and inlines the index into `index.html`.
+
+## The buy decision
+
+Every product (barcode, product search, medicines, your own additions) opens with a one-line decision for the visitor's own profile: **Good to buy**, **Don't buy**, **Check before you buy** or **Can't tell yet** (for medicines: Suitable, Not suitable, Ask your pharmacist first). Under it are only the facts that decided it:
+
+- the ingredients that don't fit their diet, or whose source isn't stated (strict mode counts those as a no);
+- their own allergens, contained or "may contain";
+- disagreement with Open Food Facts' own ingredient analysis (never called safe when the two disagree);
+- how much there was to go on (no ingredient list means no "Good to buy");
+- the health rating, ultra-processing and flagged additives, as information.
+
+INS numbers written without the E, as on Indian and Codex labels (`emulsifiers [322(i), 471]`, `INS 412`), are read as E-numbers in both engines.
+
+## Adding products (community research)
+
+The Label checker has an **Add a product** form. The browser:
+
+1. checks the ingredient list with the engine and shows the buy decision;
+2. validates the barcode's check digit and looks the product up in Open Food Facts, comparing its ingredient list with the visitor's (a mismatch or a different verdict is flagged); without a barcode it searches by name and offers matches;
+3. researches every ingredient Jaano doesn't know in the Open Food Facts ingredient database and adds what it learns to this device's index;
+4. saves the product on the device, so searching finds it.
+
+**Send it in** opens the GitHub form `.github/ISSUE_TEMPLATE/add-product.yml`, already filled in (a free GitHub account is needed; a photo of the label can be attached). `.github/workflows/submission.yml` then runs `jaano-build submission`, which reads the issue only from the event file, validates it, researches it again (engine verdict, Open Food Facts, duplicates), replies on the issue and puts the product on a branch `submission/issue-N`. **Nothing goes live until the owner merges that branch**; the site then loads it from `data/community-products.json`. Verdicts are never stored: the page works them out from the ingredient text with its current rules.
 
 ## Search engines
 
